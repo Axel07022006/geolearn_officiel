@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "foundation-history-1",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle date célèbre l’indépendance de la Fédération de Malaya ?",
+      "en": "Which date marks the independence of the Federation of Malaya?"
+    },
+    "back": {
+      "fr": "Le 31 août 1957.",
+      "en": "31 August 1957."
+    },
+    "options": [
+      {
+        "fr": "Le 31 août 1957.",
+        "en": "31 August 1957."
+      },
+      {
+        "fr": "Le 16 septembre 1963.",
+        "en": "16 September 1963."
+      },
+      {
+        "fr": "Le 1er février 1948.",
+        "en": "1 February 1948."
+      },
+      {
+        "fr": "Le 1er avril 1946.",
+        "en": "1 April 1946."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-2",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle date correspond à la formation de la Malaisie ?",
+      "en": "Which date marks the formation of Malaysia?"
+    },
+    "back": {
+      "fr": "Le 16 septembre 1963.",
+      "en": "16 September 1963."
+    },
+    "options": [
+      {
+        "fr": "Le 16 septembre 1963.",
+        "en": "16 September 1963."
+      },
+      {
+        "fr": "Le 31 août 1957.",
+        "en": "31 August 1957."
+      },
+      {
+        "fr": "Le 9 août 1965.",
+        "en": "9 August 1965."
+      },
+      {
+        "fr": "Le 1er février 1974.",
+        "en": "1 February 1974."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-3",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel projet administratif britannique est mis en place en 1946 ?",
+      "en": "Which British administrative scheme was introduced in 1946?"
+    },
+    "back": {
+      "fr": "La Malayan Union.",
+      "en": "The Malayan Union."
+    },
+    "options": [
+      {
+        "fr": "La Malayan Union.",
+        "en": "The Malayan Union."
+      },
+      {
+        "fr": "Les États malais fédérés de 1896.",
+        "en": "The Federated Malay States of 1896."
+      },
+      {
+        "fr": "La Fédération de Malaisie de 1963.",
+        "en": "The Federation of Malaysia of 1963."
+      },
+      {
+        "fr": "Le territoire fédéral de Putrajaya.",
+        "en": "The Federal Territory of Putrajaya."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-4",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle organisation remplace la Malayan Union en 1948 ?",
+      "en": "Which organisation replaced the Malayan Union in 1948?"
+    },
+    "back": {
+      "fr": "La Fédération de Malaya.",
+      "en": "The Federation of Malaya."
+    },
+    "options": [
+      {
+        "fr": "La Fédération de Malaya.",
+        "en": "The Federation of Malaya."
+      },
+      {
+        "fr": "La Compagnie britannique des Indes orientales.",
+        "en": "The British East India Company."
+      },
+      {
+        "fr": "Le sultanat de Melaka.",
+        "en": "The Melaka Sultanate."
+      },
+      {
+        "fr": "La dynastie Brooke.",
+        "en": "The Brooke dynasty."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-5",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle puissance occupe la Malaya pendant la Seconde Guerre mondiale ?",
+      "en": "Which power occupied Malaya during the Second World War?"
+    },
+    "back": {
+      "fr": "Le Japon.",
+      "en": "Japan."
+    },
+    "options": [
+      {
+        "fr": "Le Japon.",
+        "en": "Japan."
+      },
+      {
+        "fr": "Le Portugal.",
+        "en": "Portugal."
+      },
+      {
+        "fr": "Les Pays-Bas.",
+        "en": "The Netherlands."
+      },
+      {
+        "fr": "L’Espagne.",
+        "en": "Spain."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-6",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel mot malais signifie « indépendance » ?",
+      "en": "Which Malay word means “independence”?"
+    },
+    "back": {
+      "fr": "Merdeka.",
+      "en": "Merdeka."
+    },
+    "options": [
+      {
+        "fr": "Merdeka.",
+        "en": "Merdeka."
+      },
+      {
+        "fr": "Negeri.",
+        "en": "Negeri."
+      },
+      {
+        "fr": "Sungai.",
+        "en": "Sungai."
+      },
+      {
+        "fr": "Pulau.",
+        "en": "Pulau."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-7",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel groupe colonial réunissait Penang, Melaka et Singapour ?",
+      "en": "Which colonial group included Penang, Melaka and Singapore?"
+    },
+    "back": {
+      "fr": "Les Établissements des détroits.",
+      "en": "The Straits Settlements."
+    },
+    "options": [
+      {
+        "fr": "Les Établissements des détroits.",
+        "en": "The Straits Settlements."
+      },
+      {
+        "fr": "Les États malais fédérés.",
+        "en": "The Federated Malay States."
+      },
+      {
+        "fr": "Le Bornéo du Nord.",
+        "en": "North Borneo."
+      },
+      {
+        "fr": "Le royaume de Siam.",
+        "en": "The Kingdom of Siam."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-8",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "En quelle année Singapour quitte-t-elle la Malaisie ?",
+      "en": "In which year did Singapore leave Malaysia?"
+    },
+    "back": {
+      "fr": "1965.",
+      "en": "1965."
+    },
+    "options": [
+      {
+        "fr": "1965.",
+        "en": "1965."
+      },
+      {
+        "fr": "1957.",
+        "en": "1957."
+      },
+      {
+        "fr": "1948.",
+        "en": "1948."
+      },
+      {
+        "fr": "1974.",
+        "en": "1974."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-9",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel accord de 1963 organise la création de la Malaisie ?",
+      "en": "Which 1963 agreement set out the formation of Malaysia?"
+    },
+    "back": {
+      "fr": "Le Malaysia Agreement.",
+      "en": "The Malaysia Agreement."
+    },
+    "options": [
+      {
+        "fr": "Le Malaysia Agreement.",
+        "en": "The Malaysia Agreement."
+      },
+      {
+        "fr": "Le traité de Pangkor.",
+        "en": "The Pangkor Treaty."
+      },
+      {
+        "fr": "Le traité anglo-siamois.",
+        "en": "The Anglo-Siamese Treaty."
+      },
+      {
+        "fr": "Le traité de Versailles.",
+        "en": "The Treaty of Versailles."
+      }
+    ]
+  },
+  {
+    "id": "foundation-history-10",
+    "category": "history",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "L’indépendance de Malaya et la formation de la Malaisie ont-elles lieu la même année ?",
+      "en": "Did Malaya’s independence and Malaysia’s formation happen in the same year?"
+    },
+    "back": {
+      "fr": "Non : 1957 pour l’indépendance et 1963 pour la formation.",
+      "en": "No: independence was in 1957 and formation in 1963."
+    },
+    "options": [
+      {
+        "fr": "Non : 1957 pour l’indépendance et 1963 pour la formation.",
+        "en": "No: independence was in 1957 and formation in 1963."
+      },
+      {
+        "fr": "Oui, les deux ont lieu en 1957.",
+        "en": "Yes, both happened in 1957."
+      },
+      {
+        "fr": "Oui, les deux ont lieu en 1963.",
+        "en": "Yes, both happened in 1963."
+      },
+      {
+        "fr": "Non : l’indépendance date de 1963 et la formation de 1957.",
+        "en": "No: independence was in 1963 and formation in 1957."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-1",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "De quel type de climat bénéficie principalement la Malaisie ?",
+      "en": "What type of climate does Malaysia mainly have?"
+    },
+    "back": {
+      "fr": "Un climat tropical chaud et humide.",
+      "en": "A hot, humid tropical climate."
+    },
+    "options": [
+      {
+        "fr": "Un climat tropical chaud et humide.",
+        "en": "A hot, humid tropical climate."
+      },
+      {
+        "fr": "Un climat polaire.",
+        "en": "A polar climate."
+      },
+      {
+        "fr": "Un climat désertique sec.",
+        "en": "A dry desert climate."
+      },
+      {
+        "fr": "Un climat méditerranéen.",
+        "en": "A Mediterranean climate."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-2",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel rôle jouent les calaos en transportant les graines ?",
+      "en": "What role do hornbills play when carrying seeds?"
+    },
+    "back": {
+      "fr": "Ils contribuent à la dispersion des graines.",
+      "en": "They help disperse seeds."
+    },
+    "options": [
+      {
+        "fr": "Ils contribuent à la dispersion des graines.",
+        "en": "They help disperse seeds."
+      },
+      {
+        "fr": "Ils transforment les graines en corail.",
+        "en": "They turn seeds into coral."
+      },
+      {
+        "fr": "Ils empêchent toute régénération forestière.",
+        "en": "They prevent all forest regeneration."
+      },
+      {
+        "fr": "Ils produisent du sel marin.",
+        "en": "They produce sea salt."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-3",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Les coraux sont-ils des animaux ou des plantes ?",
+      "en": "Are corals animals or plants?"
+    },
+    "back": {
+      "fr": "Des animaux.",
+      "en": "Animals."
+    },
+    "options": [
+      {
+        "fr": "Des animaux.",
+        "en": "Animals."
+      },
+      {
+        "fr": "Des plantes à fleurs.",
+        "en": "Flowering plants."
+      },
+      {
+        "fr": "Des champignons.",
+        "en": "Fungi."
+      },
+      {
+        "fr": "Des roches sans origine vivante.",
+        "en": "Rocks with no living origin."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-4",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Dans quel milieu les palétuviers poussent-ils ?",
+      "en": "In which habitat do mangrove trees grow?"
+    },
+    "back": {
+      "fr": "Dans les zones côtières soumises aux marées.",
+      "en": "In coastal areas influenced by tides."
+    },
+    "options": [
+      {
+        "fr": "Dans les zones côtières soumises aux marées.",
+        "en": "In coastal areas influenced by tides."
+      },
+      {
+        "fr": "Sur les glaciers.",
+        "en": "On glaciers."
+      },
+      {
+        "fr": "Dans la toundra arctique.",
+        "en": "In Arctic tundra."
+      },
+      {
+        "fr": "Au sommet des dunes désertiques.",
+        "en": "On top of desert dunes."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-5",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel rôle les mangroves peuvent-elles jouer pour les jeunes poissons ?",
+      "en": "What role can mangroves play for young fish?"
+    },
+    "back": {
+      "fr": "Elles servent de zones de refuge et de croissance.",
+      "en": "They provide shelter and nursery habitat."
+    },
+    "options": [
+      {
+        "fr": "Elles servent de zones de refuge et de croissance.",
+        "en": "They provide shelter and nursery habitat."
+      },
+      {
+        "fr": "Elles remplacent l’eau par du sable sec.",
+        "en": "They replace water with dry sand."
+      },
+      {
+        "fr": "Elles empêchent tout développement de poissons.",
+        "en": "They prevent all fish development."
+      },
+      {
+        "fr": "Elles produisent des glaciers.",
+        "en": "They produce glaciers."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-6",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Que désigne la canopée d’une forêt tropicale ?",
+      "en": "What is the canopy of a tropical forest?"
+    },
+    "back": {
+      "fr": "La couche supérieure formée par les cimes des arbres.",
+      "en": "The upper layer formed by treetops."
+    },
+    "options": [
+      {
+        "fr": "La couche supérieure formée par les cimes des arbres.",
+        "en": "The upper layer formed by treetops."
+      },
+      {
+        "fr": "Le sous-sol rocheux.",
+        "en": "The rocky subsoil."
+      },
+      {
+        "fr": "Le fond d’une rivière.",
+        "en": "A riverbed."
+      },
+      {
+        "fr": "Une réserve souterraine de pétrole.",
+        "en": "An underground oil reserve."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-7",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Que signifie la conservation « in situ » ?",
+      "en": "What does “in situ” conservation mean?"
+    },
+    "back": {
+      "fr": "Protéger les espèces dans leur milieu naturel.",
+      "en": "Protecting species in their natural habitat."
+    },
+    "options": [
+      {
+        "fr": "Protéger les espèces dans leur milieu naturel.",
+        "en": "Protecting species in their natural habitat."
+      },
+      {
+        "fr": "Conserver uniquement des photographies.",
+        "en": "Keeping only photographs."
+      },
+      {
+        "fr": "Déplacer toutes les espèces dans un musée.",
+        "en": "Moving all species into a museum."
+      },
+      {
+        "fr": "Remplacer les forêts par des routes.",
+        "en": "Replacing forests with roads."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-8",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Pourquoi la fragmentation des forêts pose-t-elle problème ?",
+      "en": "Why is forest fragmentation a problem?"
+    },
+    "back": {
+      "fr": "Elle sépare les habitats et peut isoler les populations animales.",
+      "en": "It separates habitats and can isolate animal populations."
+    },
+    "options": [
+      {
+        "fr": "Elle sépare les habitats et peut isoler les populations animales.",
+        "en": "It separates habitats and can isolate animal populations."
+      },
+      {
+        "fr": "Elle relie automatiquement toutes les populations.",
+        "en": "It automatically connects all populations."
+      },
+      {
+        "fr": "Elle supprime le besoin de corridors écologiques.",
+        "en": "It removes the need for wildlife corridors."
+      },
+      {
+        "fr": "Elle transforme les forêts en récifs coralliens.",
+        "en": "It turns forests into coral reefs."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-9",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel comportement aide à préserver les récifs pendant la plongée ?",
+      "en": "Which behaviour helps protect reefs while diving?"
+    },
+    "back": {
+      "fr": "Observer sans toucher ni casser les coraux.",
+      "en": "Observe without touching or breaking coral."
+    },
+    "options": [
+      {
+        "fr": "Observer sans toucher ni casser les coraux.",
+        "en": "Observe without touching or breaking coral."
+      },
+      {
+        "fr": "Prélever un corail comme souvenir.",
+        "en": "Take coral as a souvenir."
+      },
+      {
+        "fr": "S’appuyer sur les coraux pour se reposer.",
+        "en": "Rest your weight on coral."
+      },
+      {
+        "fr": "Nourrir les poissons avec des emballages.",
+        "en": "Feed fish with packaging."
+      }
+    ]
+  },
+  {
+    "id": "foundation-nature-10",
+    "category": "nature",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "À quel groupe appartiennent les orangs-outans ?",
+      "en": "Which group do orangutans belong to?"
+    },
+    "back": {
+      "fr": "Aux grands singes.",
+      "en": "Great apes."
+    },
+    "options": [
+      {
+        "fr": "Aux grands singes.",
+        "en": "Great apes."
+      },
+      {
+        "fr": "Aux marsupiaux.",
+        "en": "Marsupials."
+      },
+      {
+        "fr": "Aux reptiles.",
+        "en": "Reptiles."
+      },
+      {
+        "fr": "Aux oiseaux.",
+        "en": "Birds."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-1",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelles sont les deux grandes parties géographiques de la Malaisie ?",
+      "en": "What are Malaysia’s two main geographical parts?"
+    },
+    "back": {
+      "fr": "La Malaisie péninsulaire et la Malaisie orientale.",
+      "en": "Peninsular Malaysia and East Malaysia."
+    },
+    "options": [
+      {
+        "fr": "La Malaisie péninsulaire et la Malaisie orientale.",
+        "en": "Peninsular Malaysia and East Malaysia."
+      },
+      {
+        "fr": "Le nord de Java et le sud de Sumatra.",
+        "en": "Northern Java and southern Sumatra."
+      },
+      {
+        "fr": "Luzon et Mindanao.",
+        "en": "Luzon et Mindanao."
+      },
+      {
+        "fr": "La Thaïlande et le Cambodge.",
+        "en": "Thailand and Cambodia."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-2",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle mer sépare ces deux grandes parties du pays ?",
+      "en": "Which sea separates the country’s two main parts?"
+    },
+    "back": {
+      "fr": "La mer de Chine méridionale.",
+      "en": "The South China Sea."
+    },
+    "options": [
+      {
+        "fr": "La mer de Chine méridionale.",
+        "en": "The South China Sea."
+      },
+      {
+        "fr": "La mer Rouge.",
+        "en": "The Red Sea."
+      },
+      {
+        "fr": "La mer Méditerranée.",
+        "en": "The Mediterranean Sea."
+      },
+      {
+        "fr": "La mer Baltique.",
+        "en": "The Baltic Sea."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-3",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "La Malaisie se situe-t-elle au nord ou au sud de l’équateur ?",
+      "en": "Is Malaysia north or south of the Equator?"
+    },
+    "back": {
+      "fr": "Au nord de l’équateur.",
+      "en": "North of the Equator."
+    },
+    "options": [
+      {
+        "fr": "Au nord de l’équateur.",
+        "en": "North of the Equator."
+      },
+      {
+        "fr": "Au sud de l’équateur.",
+        "en": "South of the Equator."
+      },
+      {
+        "fr": "Entièrement sur le pôle Nord.",
+        "en": "Entirely at the North Pole."
+      },
+      {
+        "fr": "Entièrement sur le pôle Sud.",
+        "en": "Entirely at the South Pole."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-4",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Dans quelle région de l’Asie se trouve la Malaisie ?",
+      "en": "In which part of Asia is Malaysia located?"
+    },
+    "back": {
+      "fr": "En Asie du Sud-Est.",
+      "en": "Southeast Asia."
+    },
+    "options": [
+      {
+        "fr": "En Asie du Sud-Est.",
+        "en": "Southeast Asia."
+      },
+      {
+        "fr": "En Asie centrale.",
+        "en": "Central Asia."
+      },
+      {
+        "fr": "En Asie du Nord.",
+        "en": "North Asia."
+      },
+      {
+        "fr": "Au Moyen-Orient.",
+        "en": "The Middle East."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-5",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quels trois pays se partagent l’île de Bornéo ?",
+      "en": "Which three countries share the island of Borneo?"
+    },
+    "back": {
+      "fr": "La Malaisie, l’Indonésie et le Brunei.",
+      "en": "Malaysia, Indonesia and Brunei."
+    },
+    "options": [
+      {
+        "fr": "La Malaisie, l’Indonésie et le Brunei.",
+        "en": "Malaysia, Indonesia and Brunei."
+      },
+      {
+        "fr": "La Malaisie, la Thaïlande et le Vietnam.",
+        "en": "Malaysia, Thailand and Vietnam."
+      },
+      {
+        "fr": "L’Indonésie, Singapour et le Japon.",
+        "en": "Indonesia, Singapore and Japan."
+      },
+      {
+        "fr": "Le Brunei, la Chine et l’Inde.",
+        "en": "Brunei, China and India."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-6",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Que signifie « pulau » dans de nombreux noms de lieux ?",
+      "en": "What does “pulau” mean in many place names?"
+    },
+    "back": {
+      "fr": "Île.",
+      "en": "Island."
+    },
+    "options": [
+      {
+        "fr": "Île.",
+        "en": "Island."
+      },
+      {
+        "fr": "Rivière.",
+        "en": "River."
+      },
+      {
+        "fr": "Montagne.",
+        "en": "Mountain."
+      },
+      {
+        "fr": "Vallée.",
+        "en": "Valley."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-7",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Que signifie « sungai » dans un nom de lieu ?",
+      "en": "What does “sungai” mean in a place name?"
+    },
+    "back": {
+      "fr": "Rivière.",
+      "en": "River."
+    },
+    "options": [
+      {
+        "fr": "Rivière.",
+        "en": "River."
+      },
+      {
+        "fr": "Île.",
+        "en": "Island."
+      },
+      {
+        "fr": "Palais.",
+        "en": "Palace."
+      },
+      {
+        "fr": "Marché.",
+        "en": "Market."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-8",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Que signifie « gunung » dans un nom de lieu ?",
+      "en": "What does “gunung” mean in a place name?"
+    },
+    "back": {
+      "fr": "Montagne.",
+      "en": "Mountain."
+    },
+    "options": [
+      {
+        "fr": "Montagne.",
+        "en": "Mountain."
+      },
+      {
+        "fr": "Plage.",
+        "en": "Beach."
+      },
+      {
+        "fr": "Ville.",
+        "en": "City."
+      },
+      {
+        "fr": "Détroit.",
+        "en": "Strait."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-9",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle coordonnée mesure la position au nord ou au sud de l’équateur ?",
+      "en": "Which coordinate measures position north or south of the Equator?"
+    },
+    "back": {
+      "fr": "La latitude.",
+      "en": "Latitude."
+    },
+    "options": [
+      {
+        "fr": "La latitude.",
+        "en": "Latitude."
+      },
+      {
+        "fr": "La longitude.",
+        "en": "Longitude."
+      },
+      {
+        "fr": "L’altitude.",
+        "en": "Altitude."
+      },
+      {
+        "fr": "La profondeur.",
+        "en": "Depth."
+      }
+    ]
+  },
+  {
+    "id": "foundation-geography-10",
+    "category": "geography",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Sur une carte orientée avec le nord en haut, où se trouve l’est ?",
+      "en": "On a north-up map, where is east?"
+    },
+    "back": {
+      "fr": "À droite.",
+      "en": "On the right."
+    },
+    "options": [
+      {
+        "fr": "À droite.",
+        "en": "On the right."
+      },
+      {
+        "fr": "À gauche.",
+        "en": "On the left."
+      },
+      {
+        "fr": "En haut.",
+        "en": "At the top."
+      },
+      {
+        "fr": "En bas.",
+        "en": "At the bottom."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-1",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle langue est la langue nationale de la Malaisie ?",
+      "en": "What is Malaysia’s national language?"
+    },
+    "back": {
+      "fr": "Le malais, ou Bahasa Melayu.",
+      "en": "Malay, or Bahasa Melayu."
+    },
+    "options": [
+      {
+        "fr": "Le malais, ou Bahasa Melayu.",
+        "en": "Malay, or Bahasa Melayu."
+      },
+      {
+        "fr": "Le portugais.",
+        "en": "Portuguese."
+      },
+      {
+        "fr": "Le japonais.",
+        "en": "Japanese."
+      },
+      {
+        "fr": "Le néerlandais.",
+        "en": "Dutch."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-2",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qu’est-ce qu’un ketupat ?",
+      "en": "What is ketupat?"
+    },
+    "back": {
+      "fr": "Du riz cuit dans une enveloppe de feuilles tressées.",
+      "en": "Rice cooked in a woven leaf casing."
+    },
+    "options": [
+      {
+        "fr": "Du riz cuit dans une enveloppe de feuilles tressées.",
+        "en": "Rice cooked in a woven leaf casing."
+      },
+      {
+        "fr": "Un poisson grillé.",
+        "en": "Grilled fish."
+      },
+      {
+        "fr": "Une soupe de nouilles.",
+        "en": "Noodle soup."
+      },
+      {
+        "fr": "Un gâteau à étages.",
+        "en": "A layered cake."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-3",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Comment prépare-t-on traditionnellement le lemang ?",
+      "en": "How is lemang traditionally prepared?"
+    },
+    "back": {
+      "fr": "Avec du riz gluant et du lait de coco cuits dans du bambou.",
+      "en": "With glutinous rice and coconut milk cooked in bamboo."
+    },
+    "options": [
+      {
+        "fr": "Avec du riz gluant et du lait de coco cuits dans du bambou.",
+        "en": "With glutinous rice and coconut milk cooked in bamboo."
+      },
+      {
+        "fr": "Avec des nouilles sautées à la poêle.",
+        "en": "With noodles stir-fried in a pan."
+      },
+      {
+        "fr": "Avec du poisson fermenté dans du sel.",
+        "en": "With fish fermented in salt."
+      },
+      {
+        "fr": "Avec du pain cuit sur une plaque.",
+        "en": "With bread cooked on a griddle."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-4",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel type d’instrument est le kompang ?",
+      "en": "What kind of instrument is the kompang?"
+    },
+    "back": {
+      "fr": "Un tambour sur cadre.",
+      "en": "A frame drum."
+    },
+    "options": [
+      {
+        "fr": "Un tambour sur cadre.",
+        "en": "A frame drum."
+      },
+      {
+        "fr": "Un instrument à cordes.",
+        "en": "A string instrument."
+      },
+      {
+        "fr": "Une flûte.",
+        "en": "A flute."
+      },
+      {
+        "fr": "Un orgue à bouche.",
+        "en": "A mouth organ."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-5",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qu’est-ce qu’un pantun ?",
+      "en": "What is a pantun?"
+    },
+    "back": {
+      "fr": "Une forme de poésie malaise, souvent en quatrains.",
+      "en": "A form of Malay poetry, often in quatrains."
+    },
+    "options": [
+      {
+        "fr": "Une forme de poésie malaise, souvent en quatrains.",
+        "en": "A form of Malay poetry, often in quatrains."
+      },
+      {
+        "fr": "Un type de bateau.",
+        "en": "A type of boat."
+      },
+      {
+        "fr": "Une technique de poterie.",
+        "en": "A pottery technique."
+      },
+      {
+        "fr": "Un jeu de toupie.",
+        "en": "A spinning-top game."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-6",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Avec quoi joue-t-on au congkak ?",
+      "en": "What is used to play congkak?"
+    },
+    "back": {
+      "fr": "Un plateau à cavités et des graines ou jetons.",
+      "en": "A board with holes and seeds or counters."
+    },
+    "options": [
+      {
+        "fr": "Un plateau à cavités et des graines ou jetons.",
+        "en": "A board with holes and seeds or counters."
+      },
+      {
+        "fr": "Des cerfs-volants.",
+        "en": "Kites."
+      },
+      {
+        "fr": "Des chevaux tressés.",
+        "en": "Woven horse figures."
+      },
+      {
+        "fr": "Des marionnettes de théâtre d’ombres.",
+        "en": "Shadow puppets."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-7",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qu’est-ce que le silat ?",
+      "en": "What is silat?"
+    },
+    "back": {
+      "fr": "Un art martial traditionnel.",
+      "en": "A traditional martial art."
+    },
+    "options": [
+      {
+        "fr": "Un art martial traditionnel.",
+        "en": "A traditional martial art."
+      },
+      {
+        "fr": "Un dessert au lait de coco.",
+        "en": "A coconut milk dessert."
+      },
+      {
+        "fr": "Un instrument de bambou.",
+        "en": "A bamboo instrument."
+      },
+      {
+        "fr": "Une méthode de teinture.",
+        "en": "A dyeing method."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-8",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle fête marque la fin du mois de Ramadan ?",
+      "en": "Which festival marks the end of Ramadan?"
+    },
+    "back": {
+      "fr": "Hari Raya Aidilfitri.",
+      "en": "Hari Raya Aidilfitri."
+    },
+    "options": [
+      {
+        "fr": "Hari Raya Aidilfitri.",
+        "en": "Hari Raya Aidilfitri."
+      },
+      {
+        "fr": "Deepavali.",
+        "en": "Deepavali."
+      },
+      {
+        "fr": "Kaamatan.",
+        "en": "Kaamatan."
+      },
+      {
+        "fr": "Gawai Dayak.",
+        "en": "Gawai Dayak."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-9",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "À quelle expression associe-t-on généralement Deepavali ?",
+      "en": "Which expression is commonly associated with Deepavali?"
+    },
+    "back": {
+      "fr": "La fête des lumières.",
+      "en": "The festival of lights."
+    },
+    "options": [
+      {
+        "fr": "La fête des lumières.",
+        "en": "The festival of lights."
+      },
+      {
+        "fr": "La fête de la récolte du riz kadazandusun.",
+        "en": "The Kadazandusun rice harvest festival."
+      },
+      {
+        "fr": "La fête nationale de la Malaisie.",
+        "en": "Malaysia’s national day."
+      },
+      {
+        "fr": "La fête de la fondation de Putrajaya.",
+        "en": "The celebration of Putrajaya’s founding."
+      }
+    ]
+  },
+  {
+    "id": "foundation-culture-10",
+    "category": "culture",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qu’est-ce qu’un baju kurung ?",
+      "en": "What is a baju kurung?"
+    },
+    "back": {
+      "fr": "Une tenue traditionnelle associant une tunique et une jupe.",
+      "en": "A traditional outfit combining a tunic and skirt."
+    },
+    "options": [
+      {
+        "fr": "Une tenue traditionnelle associant une tunique et une jupe.",
+        "en": "A traditional outfit combining a tunic and skirt."
+      },
+      {
+        "fr": "Un instrument à percussion.",
+        "en": "A percussion instrument."
+      },
+      {
+        "fr": "Une maison sur pilotis.",
+        "en": "A stilt house."
+      },
+      {
+        "fr": "Un plat de riz fermenté.",
+        "en": "A fermented rice dish."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-1",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Combien d’États composent la Malaisie ?",
+      "en": "How many states make up Malaysia?"
+    },
+    "back": {
+      "fr": "13.",
+      "en": "13."
+    },
+    "options": [
+      {
+        "fr": "13.",
+        "en": "13."
+      },
+      {
+        "fr": "11.",
+        "en": "11."
+      },
+      {
+        "fr": "14.",
+        "en": "14."
+      },
+      {
+        "fr": "16.",
+        "en": "16."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-2",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Combien de territoires fédéraux compte la Malaisie ?",
+      "en": "How many federal territories does Malaysia have?"
+    },
+    "back": {
+      "fr": "3.",
+      "en": "3."
+    },
+    "options": [
+      {
+        "fr": "3.",
+        "en": "3."
+      },
+      {
+        "fr": "2.",
+        "en": "2."
+      },
+      {
+        "fr": "4.",
+        "en": "4."
+      },
+      {
+        "fr": "5.",
+        "en": "5."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-3",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel titre porte le chef de l’État fédéral malaisien ?",
+      "en": "What title does Malaysia’s federal head of state hold?"
+    },
+    "back": {
+      "fr": "Yang di-Pertuan Agong.",
+      "en": "Yang di-Pertuan Agong."
+    },
+    "options": [
+      {
+        "fr": "Yang di-Pertuan Agong.",
+        "en": "Yang di-Pertuan Agong."
+      },
+      {
+        "fr": "Premier.",
+        "en": "Premier."
+      },
+      {
+        "fr": "Menteri Besar.",
+        "en": "Menteri Besar."
+      },
+      {
+        "fr": "Kapitan Cina.",
+        "en": "Kapitan Cina."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-4",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qui dirige le gouvernement fédéral malaisien ?",
+      "en": "Who heads Malaysia’s federal government?"
+    },
+    "back": {
+      "fr": "Le Premier ministre.",
+      "en": "The prime minister."
+    },
+    "options": [
+      {
+        "fr": "Le Premier ministre.",
+        "en": "The prime minister."
+      },
+      {
+        "fr": "Le gouverneur de Penang.",
+        "en": "The governor of Penang."
+      },
+      {
+        "fr": "Le maire de Kuala Lumpur.",
+        "en": "The mayor of Kuala Lumpur."
+      },
+      {
+        "fr": "Le chef de la police d’un district.",
+        "en": "A district police chief."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-5",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Comment s’appelle la chambre basse du Parlement ?",
+      "en": "What is the lower house of Parliament called?"
+    },
+    "back": {
+      "fr": "Dewan Rakyat.",
+      "en": "Dewan Rakyat."
+    },
+    "options": [
+      {
+        "fr": "Dewan Rakyat.",
+        "en": "Dewan Rakyat."
+      },
+      {
+        "fr": "Dewan Negara.",
+        "en": "Dewan Negara."
+      },
+      {
+        "fr": "Dewan Bandaraya.",
+        "en": "Dewan Bandaraya."
+      },
+      {
+        "fr": "Dewan Bahasa dan Pustaka.",
+        "en": "Dewan Bahasa dan Pustaka."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-6",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Comment s’appelle la chambre haute du Parlement ?",
+      "en": "What is the upper house of Parliament called?"
+    },
+    "back": {
+      "fr": "Dewan Negara.",
+      "en": "Dewan Negara."
+    },
+    "options": [
+      {
+        "fr": "Dewan Negara.",
+        "en": "Dewan Negara."
+      },
+      {
+        "fr": "Dewan Rakyat.",
+        "en": "Dewan Rakyat."
+      },
+      {
+        "fr": "Dewan Bandaraya.",
+        "en": "Dewan Bandaraya."
+      },
+      {
+        "fr": "Dewan Bahasa dan Pustaka.",
+        "en": "Dewan Bahasa dan Pustaka."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-7",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel système politique associe un monarque constitutionnel et un Parlement en Malaisie ?",
+      "en": "Which political system combines a constitutional monarch and a Parliament in Malaysia?"
+    },
+    "back": {
+      "fr": "Une monarchie constitutionnelle avec démocratie parlementaire.",
+      "en": "A constitutional monarchy with parliamentary democracy."
+    },
+    "options": [
+      {
+        "fr": "Une monarchie constitutionnelle avec démocratie parlementaire.",
+        "en": "A constitutional monarchy with parliamentary democracy."
+      },
+      {
+        "fr": "Une monarchie absolue sans Parlement.",
+        "en": "An absolute monarchy without a Parliament."
+      },
+      {
+        "fr": "Une république présidentielle.",
+        "en": "A presidential republic."
+      },
+      {
+        "fr": "Une confédération de pays indépendants.",
+        "en": "A confederation of independent countries."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-8",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Combien de souverains des États malais participent au choix du roi fédéral ?",
+      "en": "How many rulers of the Malay states take part in choosing the federal king?"
+    },
+    "back": {
+      "fr": "9.",
+      "en": "9."
+    },
+    "options": [
+      {
+        "fr": "9.",
+        "en": "9."
+      },
+      {
+        "fr": "13.",
+        "en": "13."
+      },
+      {
+        "fr": "3.",
+        "en": "3."
+      },
+      {
+        "fr": "16.",
+        "en": "16."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-9",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Que représentent les quatorze bandes du drapeau malaisien ?",
+      "en": "What do the fourteen stripes on Malaysia’s flag represent?"
+    },
+    "back": {
+      "fr": "Les treize États et le gouvernement fédéral.",
+      "en": "The thirteen states and the federal government."
+    },
+    "options": [
+      {
+        "fr": "Les treize États et le gouvernement fédéral.",
+        "en": "The thirteen states and the federal government."
+      },
+      {
+        "fr": "Quatorze territoires fédéraux.",
+        "en": "Fourteen federal territories."
+      },
+      {
+        "fr": "Quatorze capitales nationales.",
+        "en": "Fourteen national capitals."
+      },
+      {
+        "fr": "Les quatorze îles de Langkawi.",
+        "en": "Langkawi’s fourteen islands."
+      }
+    ]
+  },
+  {
+    "id": "foundation-states-10",
+    "category": "states",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Comment appelle-t-on généralement une assemblée législative d’État ?",
+      "en": "What is a state legislative assembly generally called?"
+    },
+    "back": {
+      "fr": "Dewan Undangan Negeri.",
+      "en": "Dewan Undangan Negeri."
+    },
+    "options": [
+      {
+        "fr": "Dewan Undangan Negeri.",
+        "en": "Dewan Undangan Negeri."
+      },
+      {
+        "fr": "Dewan Bandaraya Kuala Lumpur.",
+        "en": "Dewan Bandaraya Kuala Lumpur."
+      },
+      {
+        "fr": "Bank Negara Malaysia.",
+        "en": "Bank Negara Malaysia."
+      },
+      {
+        "fr": "Perbadanan Putrajaya.",
+        "en": "Perbadanan Putrajaya."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-1",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qui est couramment surnommé le père de l’indépendance de la Malaisie ?",
+      "en": "Who is commonly called Malaysia’s Father of Independence?"
+    },
+    "back": {
+      "fr": "Tunku Abdul Rahman.",
+      "en": "Tunku Abdul Rahman."
+    },
+    "options": [
+      {
+        "fr": "Tunku Abdul Rahman.",
+        "en": "Tunku Abdul Rahman."
+      },
+      {
+        "fr": "Hussein Onn.",
+        "en": "Hussein Onn."
+      },
+      {
+        "fr": "Mahathir Mohamad.",
+        "en": "Mahathir Mohamad."
+      },
+      {
+        "fr": "Abdullah Ahmad Badawi.",
+        "en": "Abdullah Ahmad Badawi."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-2",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qui devient le deuxième Premier ministre de Malaisie ?",
+      "en": "Who became Malaysia’s second prime minister?"
+    },
+    "back": {
+      "fr": "Tun Abdul Razak.",
+      "en": "Tun Abdul Razak."
+    },
+    "options": [
+      {
+        "fr": "Tun Abdul Razak.",
+        "en": "Tun Abdul Razak."
+      },
+      {
+        "fr": "Hussein Onn.",
+        "en": "Hussein Onn."
+      },
+      {
+        "fr": "Tunku Abdul Rahman.",
+        "en": "Tunku Abdul Rahman."
+      },
+      {
+        "fr": "Mahathir Mohamad.",
+        "en": "Mahathir Mohamad."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-3",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Qui devient le troisième Premier ministre de Malaisie ?",
+      "en": "Who became Malaysia’s third prime minister?"
+    },
+    "back": {
+      "fr": "Hussein Onn.",
+      "en": "Hussein Onn."
+    },
+    "options": [
+      {
+        "fr": "Hussein Onn.",
+        "en": "Hussein Onn."
+      },
+      {
+        "fr": "Tun Abdul Razak.",
+        "en": "Tun Abdul Razak."
+      },
+      {
+        "fr": "Tunku Abdul Rahman.",
+        "en": "Tunku Abdul Rahman."
+      },
+      {
+        "fr": "Abdullah Ahmad Badawi.",
+        "en": "Abdullah Ahmad Badawi."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-4",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle profession Mahathir Mohamad exerce-t-il avant sa carrière politique ?",
+      "en": "What profession did Mahathir Mohamad practise before his political career?"
+    },
+    "back": {
+      "fr": "Médecin.",
+      "en": "Medical doctor."
+    },
+    "options": [
+      {
+        "fr": "Médecin.",
+        "en": "Medical doctor."
+      },
+      {
+        "fr": "Architecte.",
+        "en": "Architect."
+      },
+      {
+        "fr": "Navigateur.",
+        "en": "Navigator."
+      },
+      {
+        "fr": "Joueur de squash professionnel.",
+        "en": "Professional squash player."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-5",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle actrice malaisienne reçoit l’Oscar de la meilleure actrice en 2023 ?",
+      "en": "Which Malaysian actress won the Academy Award for Best Actress in 2023?"
+    },
+    "back": {
+      "fr": "Michelle Yeoh.",
+      "en": "Michelle Yeoh."
+    },
+    "options": [
+      {
+        "fr": "Michelle Yeoh.",
+        "en": "Michelle Yeoh."
+      },
+      {
+        "fr": "Nicol David.",
+        "en": "Nicol David."
+      },
+      {
+        "fr": "Zeti Akhtar Aziz.",
+        "en": "Zeti Akhtar Aziz."
+      },
+      {
+        "fr": "Yuna.",
+        "en": "Yuna."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-6",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Dans quel sport Nicol David a-t-elle remporté huit titres mondiaux ?",
+      "en": "In which sport did Nicol David win eight world titles?"
+    },
+    "back": {
+      "fr": "Le squash.",
+      "en": "Squash."
+    },
+    "options": [
+      {
+        "fr": "Le squash.",
+        "en": "Squash."
+      },
+      {
+        "fr": "Le badminton.",
+        "en": "Badminton."
+      },
+      {
+        "fr": "La natation.",
+        "en": "Swimming."
+      },
+      {
+        "fr": "Le cyclisme.",
+        "en": "Cycling."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-7",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Dans quel sport Lee Chong Wei est-il connu ?",
+      "en": "Which sport is Lee Chong Wei known for?"
+    },
+    "back": {
+      "fr": "Le badminton.",
+      "en": "Badminton."
+    },
+    "options": [
+      {
+        "fr": "Le badminton.",
+        "en": "Badminton."
+      },
+      {
+        "fr": "Le squash.",
+        "en": "Squash."
+      },
+      {
+        "fr": "Le football.",
+        "en": "Football."
+      },
+      {
+        "fr": "Le cyclisme.",
+        "en": "Cycling."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-8",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quelle institution Zeti Akhtar Aziz a-t-elle dirigée comme gouverneure de 2000 à 2016 ?",
+      "en": "Which institution did Zeti Akhtar Aziz lead as governor from 2000 to 2016?"
+    },
+    "back": {
+      "fr": "Bank Negara Malaysia.",
+      "en": "Bank Negara Malaysia."
+    },
+    "options": [
+      {
+        "fr": "Bank Negara Malaysia.",
+        "en": "Bank Negara Malaysia."
+      },
+      {
+        "fr": "Le Parlement malaisien.",
+        "en": "The Malaysian Parliament."
+      },
+      {
+        "fr": "La mairie de Kuala Lumpur.",
+        "en": "Kuala Lumpur City Hall."
+      },
+      {
+        "fr": "Le parc national de Bako.",
+        "en": "Bako National Park."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-9",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Dans quel domaine Usman Awang est-il célèbre ?",
+      "en": "What is Usman Awang famous for?"
+    },
+    "back": {
+      "fr": "La poésie et la littérature.",
+      "en": "Poetry and literature."
+    },
+    "options": [
+      {
+        "fr": "La poésie et la littérature.",
+        "en": "Poetry and literature."
+      },
+      {
+        "fr": "Le badminton.",
+        "en": "Badminton."
+      },
+      {
+        "fr": "La construction navale.",
+        "en": "Shipbuilding."
+      },
+      {
+        "fr": "La recherche spatiale.",
+        "en": "Space research."
+      }
+    ]
+  },
+  {
+    "id": "foundation-figures-10",
+    "category": "figures",
+    "state": null,
+    "area": "both",
+    "scope": "national",
+    "front": {
+      "fr": "Quel dessinateur malaisien a créé The Kampung Boy ?",
+      "en": "Which Malaysian cartoonist created The Kampung Boy?"
+    },
+    "back": {
+      "fr": "Lat.",
+      "en": "Lat."
+    },
+    "options": [
+      {
+        "fr": "Lat.",
+        "en": "Lat."
+      },
+      {
+        "fr": "P. Ramlee.",
+        "en": "P. Ramlee."
+      },
+      {
+        "fr": "Usman Awang.",
+        "en": "Usman Awang."
+      },
+      {
+        "fr": "Zheng He.",
+        "en": "Zheng He."
+      }
+    ]
+  }
+]

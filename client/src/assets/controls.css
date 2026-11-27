@@ -1,0 +1,91 @@
+:root {
+  --control-gold: #e2b85e;
+  --control-gold-hover: #edc675;
+  --control-sand: #f4ead7;
+  --control-sand-hover: #faefda;
+  --control-ink: #2f2117;
+  --control-shadow: #221910;
+}
+
+/* Apparence commune */
+:is(.btn, .pill, .tab, .join__skip, .lang button, .nav-link) {
+  --control-fill: var(--control-sand);
+  --control-hover: var(--control-sand-hover);
+  --control-edge: #c1a681;
+  --control-text: var(--control-ink);
+
+  border: 1px solid var(--control-edge);
+  border-radius: 8px;
+  background: var(--control-fill);
+  color: var(--control-text);
+  box-shadow: 0 3px 0 var(--control-shadow);
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+/* Boutons principaux */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  font-weight: 700;
+}
+:is(.btn, .btn--solid, .btn--outline) {
+  --control-fill: var(--control-gold);
+  --control-hover: var(--control-gold-hover);
+  --control-edge: #a97730;
+}
+
+/* Petits contrôles */
+.pill, .tab, .join__skip, .lang button {
+  padding: 7px 12px;
+  font-weight: 600;
+}
+.tab { margin-bottom: 0; }
+.lang button { min-width: 34px; padding: 5px 7px; }
+
+/* Menu */
+.nav-link {
+  --control-fill: #264538;
+  --control-hover: #345646;
+  --control-edge: #426051;
+  --control-text: #f4ead7;
+  text-align: left;
+}
+
+/* Sélection */
+:is(.pill, .tab, .lang button, .nav-link).is-active {
+  --control-fill: var(--control-gold);
+  --control-hover: var(--control-gold-hover);
+  --control-edge: #a97730;
+  --control-text: var(--control-ink);
+  font-weight: 700;
+}
+
+/* Survol et clic */
+@media (hover: hover) and (pointer: fine) {
+  :is(.btn, .pill, .tab, .join__skip, .lang button, .nav-link):not(:disabled):hover {
+    background: var(--control-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 0 var(--control-shadow), 0 9px 14px #0003;
+  }
+}
+:is(.btn, .pill, .tab, .join__skip, .lang button, .nav-link):not(:disabled):active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--control-shadow);
+}
+:is(.btn, .pill, .tab, .join__skip, .lang button, .nav-link):disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+/* Liens d’authentification */
+.auth-switch { color: #79531f; text-underline-offset: 3px; }
+
+/* Réduction des animations */
+@media (prefers-reduced-motion: reduce) {
+  :is(.btn, .pill, .tab, .join__skip, .lang button, .nav-link):is(:hover, :active) {
+    transform: none;
+  }
+}

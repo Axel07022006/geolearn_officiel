@@ -1,0 +1,15 @@
+{
+  "name": "geolearn",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "migrate:auth": "npm --prefix server run migrate:auth",
+    "migrate:player": "npm --prefix server run migrate:player",
+    "make-admin": "npm --prefix server run make-admin"
+  }
+}

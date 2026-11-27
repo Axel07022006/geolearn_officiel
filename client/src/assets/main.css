@@ -1,0 +1,169 @@
+:root {
+  --forest: #173d2e;
+  --green: #1f7a57;
+  --green-hover: #186548;
+  --sage: #d3dfd3;
+  --cream: #f3ecdd;
+  --card: #fffbf2;
+  --line: #ece6d6;
+  --ink: #1d3a2e;
+  --muted: #5b6b62;
+  --gold: #8a6a14;
+  --dot: #e2b43a;
+  --parchment: #f3ead4;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.5;
+}
+h1, h2 { margin: 0; font-family: var(--font-display); font-weight: 600; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--dot); outline-offset: 2px; }
+
+/* Structure */
+.app { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; }
+.app__main { min-width: 0; padding: 48px 52px; }
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 28px 16px 24px;
+  background: var(--forest);
+  color: #fff;
+}
+.sidebar__nav { display: flex; flex-direction: column; gap: 14px; }
+.sidebar__footer { display: flex; flex-direction: column; gap: 14px; margin-top: auto; }
+.nav-link { display: flex; align-items: center; gap: 14px; padding: 12px 16px; font-weight: 500; }
+.lang { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 0; font-size: 13px; }
+
+/* Logo */
+.brand { display: flex; flex-direction: column; gap: 4px; padding: 3px 2px 6px; }
+.brand__row { display: flex; align-items: center; gap: 11px; }
+.brand__mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #b8aa71;
+  border-radius: 12px;
+  background: #284b39;
+  color: #2f2117;
+  box-shadow: 0 3px 0 #221910;
+}
+.brand__mark svg { display: block; }
+.brand__name { color: #faf3e5; font: 600 25px/1.1 var(--font-display); }
+.brand__name em { color: var(--control-gold, #e2b85e); font-style: normal; }
+
+/* Titres et accueil */
+.page-head h1 { font-size: clamp(32px, 4vw, 44px); line-height: 1.1; }
+.page-head p { margin: 10px 0 28px; color: var(--muted); font-size: 18px; }
+.home__header h1 {
+  margin: 0;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: clamp(42px, 5.2vw, 68px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+.home__grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
+.notice { margin: 0 0 16px; padding: 10px 14px; border: 1px solid #ecd48a; border-radius: 10px; background: #fff4d6; }
+
+/* Carte */
+.map-card, .state-card, .join {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+}
+.map-card { padding: 20px 20px 16px; }
+.map { display: block; width: 100%; height: auto; }
+.map__state {
+  fill: var(--sage);
+  fill-rule: evenodd;
+  stroke: #fff;
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: fill .15s;
+}
+.map__state:hover { fill: #b9ceba; }
+.map__state.is-selected, .map__state.is-selected:hover { fill: var(--green); }
+.map__dot {
+  fill: var(--dot);
+  stroke: #fff;
+  stroke-width: 1.5;
+  cursor: pointer;
+  filter: drop-shadow(0 1px 1px #173d2e59);
+}
+.map__dot.is-selected { fill: var(--green); stroke: var(--dot); stroke-width: 3; }
+.map__state:focus-visible, .map__dot:focus-visible { outline: none; stroke: var(--dot); stroke-width: 3; }
+.map__region { font-size: 13px; fill: var(--muted); letter-spacing: .02em; }
+.map__tooltip rect { fill: var(--forest); }
+.map__tooltip text { fill: #fff; font-size: 14px; font-weight: 500; }
+.map__legend { display: flex; align-items: center; gap: 10px; margin: 8px 6px 0; color: var(--muted); font-size: 14px; }
+.map__legend-dot { flex: none; width: 11px; height: 11px; border-radius: 50%; background: var(--dot); }
+
+/* Fiche d’un État */
+.state-card { padding: 26px 24px; }
+.state-card__eyebrow { margin: 0 0 8px; color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+.state-card__name { margin-bottom: 12px; font-size: 32px; }
+.state-card__text { margin: 0 0 16px; color: #3b4f45; }
+.state-card__meta { margin: 0 0 20px; color: var(--gold); font-size: 15px; font-weight: 500; }
+.state-card__choose { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+.state-card__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.state-card__actions .btn { flex: 1; min-width: 110px; }
+
+/* Bandeau d’inscription */
+.join { margin-top: 28px; padding: 30px 24px 22px; text-align: center; }
+.join__title { margin-bottom: 18px; font-size: 26px; }
+.join__actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.join__skip { margin-top: 18px; font-size: 14px; }
+
+/* Filtres et onglets */
+.pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+.pill, .tab { font-size: 14px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .home__grid { grid-template-columns: 1fr; }
+  .app__main { padding: 32px 28px; }
+}
+@media (max-width: 800px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
+    padding: 14px 16px;
+  }
+  .sidebar__nav { order: 3; flex-direction: row; width: 100%; overflow-x: auto; gap: 12px; padding: 4px 4px 10px; }
+  .sidebar__footer { flex-direction: row; align-items: center; gap: 6px; margin: 0 0 0 auto; }
+  .nav-link { gap: 8px; padding: 10px 12px; white-space: nowrap; }
+  .app__main { padding: 24px 16px 40px; }
+  .map-card { padding: 12px; }
+  .join__title { font-size: 22px; }
+}
+@media (max-width: 480px) {
+  .sidebar__footer .nav-link span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

@@ -1,0 +1,6722 @@
+{
+  "region-perlis-history-1": [
+    {
+      "fr": "Perak Museum",
+      "en": "Perak Museum"
+    },
+    {
+      "fr": "Muzium Negara",
+      "en": "Muzium Negara"
+    },
+    {
+      "fr": "Paddy Museum",
+      "en": "Paddy Museum"
+    }
+  ],
+  "region-perlis-history-2": [
+    {
+      "fr": "1641",
+      "en": "1641"
+    },
+    {
+      "fr": "1786",
+      "en": "1786"
+    },
+    {
+      "fr": "1846",
+      "en": "1846"
+    }
+  ],
+  "region-perlis-history-3": [
+    {
+      "fr": "Kelantan",
+      "en": "Kelantan"
+    },
+    {
+      "fr": "Terengganu",
+      "en": "Terengganu"
+    },
+    {
+      "fr": "Pahang",
+      "en": "Pahang"
+    }
+  ],
+  "region-perlis-history-4": [
+    {
+      "fr": "L’exploitation de l’or",
+      "en": "Gold mining"
+    },
+    {
+      "fr": "L’exploitation du cuivre",
+      "en": "Copper mining"
+    },
+    {
+      "fr": "L’exploitation du charbon",
+      "en": "Coal mining"
+    }
+  ],
+  "region-perlis-history-5": [
+    {
+      "fr": "Malaysia Agreement",
+      "en": "Malaysia Agreement"
+    },
+    {
+      "fr": "Pangkor Treaty",
+      "en": "Pangkor Treaty"
+    },
+    {
+      "fr": "Anglo-Dutch Treaty",
+      "en": "Anglo-Dutch Treaty"
+    }
+  ],
+  "region-perlis-nature-1": [
+    {
+      "fr": "KL Forest Eco Park",
+      "en": "KL Forest Eco Park"
+    },
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    },
+    {
+      "fr": "Kepong Metropolitan Park",
+      "en": "Kepong Metropolitan Park"
+    }
+  ],
+  "region-perlis-nature-2": [
+    {
+      "fr": "Un lac volcanique",
+      "en": "A volcanic lake"
+    },
+    {
+      "fr": "Une forêt de mangrove",
+      "en": "A mangrove forest"
+    },
+    {
+      "fr": "Une dune côtière",
+      "en": "A coastal sand dune"
+    }
+  ],
+  "region-perlis-nature-3": [
+    {
+      "fr": "Lac Temengor",
+      "en": "Lake Temengor"
+    },
+    {
+      "fr": "Lac Chini",
+      "en": "Lake Chini"
+    },
+    {
+      "fr": "Lac Putrajaya",
+      "en": "Lake Putrajaya"
+    }
+  ],
+  "region-perlis-nature-4": [
+    {
+      "fr": "Des vignobles",
+      "en": "Vineyards"
+    },
+    {
+      "fr": "Des plantations de thé",
+      "en": "Tea plantations"
+    },
+    {
+      "fr": "Des oliveraies",
+      "en": "Olive groves"
+    }
+  ],
+  "region-perlis-nature-5": [
+    {
+      "fr": "Le durian",
+      "en": "Durian"
+    },
+    {
+      "fr": "Le ramboutan",
+      "en": "Rambutan"
+    },
+    {
+      "fr": "L’ananas",
+      "en": "Pineapple"
+    }
+  ],
+  "region-perlis-geography-1": [
+    {
+      "fr": "Singapour",
+      "en": "Singapore"
+    },
+    {
+      "fr": "Brunei",
+      "en": "Brunei"
+    },
+    {
+      "fr": "Portugal",
+      "en": "Portugal"
+    }
+  ],
+  "region-perlis-geography-2": [
+    {
+      "fr": "Perak",
+      "en": "Perak"
+    },
+    {
+      "fr": "Kelantan",
+      "en": "Kelantan"
+    },
+    {
+      "fr": "Terengganu",
+      "en": "Terengganu"
+    }
+  ],
+  "region-perlis-geography-3": [
+    {
+      "fr": "Au nord-est de la péninsule",
+      "en": "In the north-east of the peninsula"
+    },
+    {
+      "fr": "Au sud-est de la péninsule",
+      "en": "In the south-east of the peninsula"
+    },
+    {
+      "fr": "Au sud-ouest de la péninsule",
+      "en": "In the south-west of the peninsula"
+    }
+  ],
+  "region-perlis-geography-4": [
+    {
+      "fr": "Padang Besar",
+      "en": "Padang Besar"
+    },
+    {
+      "fr": "Sungai Petani",
+      "en": "Sungai Petani"
+    },
+    {
+      "fr": "Cyberjaya",
+      "en": "Cyberjaya"
+    }
+  ],
+  "region-perlis-geography-5": [
+    {
+      "fr": "Sungai Petani",
+      "en": "Sungai Petani"
+    },
+    {
+      "fr": "Cyberjaya",
+      "en": "Cyberjaya"
+    },
+    {
+      "fr": "Port Swettenham",
+      "en": "Port Swettenham"
+    }
+  ],
+  "region-perlis-culture-1": [
+    {
+      "fr": "Musang King",
+      "en": "Musang King"
+    },
+    {
+      "fr": "MD2",
+      "en": "MD2"
+    },
+    {
+      "fr": "D24",
+      "en": "D24"
+    }
+  ],
+  "region-perlis-culture-2": [
+    {
+      "fr": "Du poisson séché au soleil",
+      "en": "Sun-dried fish"
+    },
+    {
+      "fr": "Du poisson fermenté",
+      "en": "Fermented fish"
+    },
+    {
+      "fr": "Du poisson cuit à la vapeur",
+      "en": "Steamed fish"
+    }
+  ],
+  "region-perlis-culture-3": [
+    {
+      "fr": "Nasi lemak",
+      "en": "Nasi lemak"
+    },
+    {
+      "fr": "Roti canai",
+      "en": "Roti canai"
+    },
+    {
+      "fr": "Char kuey teow",
+      "en": "Char kuey teow"
+    }
+  ],
+  "region-perlis-culture-4": [
+    {
+      "fr": "Muzium Negara",
+      "en": "Muzium Negara"
+    },
+    {
+      "fr": "Paddy Museum",
+      "en": "Paddy Museum"
+    },
+    {
+      "fr": "Pinang Peranakan Mansion",
+      "en": "Pinang Peranakan Mansion"
+    }
+  ],
+  "region-perlis-culture-5": [
+    {
+      "fr": "La culture japonaise",
+      "en": "Japanese culture"
+    },
+    {
+      "fr": "La culture portugaise",
+      "en": "Portuguese culture"
+    },
+    {
+      "fr": "La culture néerlandaise",
+      "en": "Dutch culture"
+    }
+  ],
+  "region-perlis-states-1": [
+    {
+      "fr": "Port Swettenham",
+      "en": "Port Swettenham"
+    },
+    {
+      "fr": "Kota Tinggi",
+      "en": "Kota Tinggi"
+    },
+    {
+      "fr": "Arau",
+      "en": "Arau"
+    }
+  ],
+  "region-perlis-states-2": [
+    {
+      "fr": "Kota Tinggi",
+      "en": "Kota Tinggi"
+    },
+    {
+      "fr": "Kangar",
+      "en": "Kangar"
+    },
+    {
+      "fr": "Alor Setar",
+      "en": "Alor Setar"
+    }
+  ],
+  "region-perlis-states-3": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-perlis-states-4": [
+    {
+      "fr": "C’est le plus grand",
+      "en": "It is the largest"
+    },
+    {
+      "fr": "C’est le deuxième plus grand",
+      "en": "It is the second largest"
+    },
+    {
+      "fr": "C’est le troisième plus grand",
+      "en": "It is the third largest"
+    }
+  ],
+  "region-perlis-states-5": [
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Sultan",
+      "en": "Sultan"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-perlis-figures-1": [
+    {
+      "fr": "Hussein Onn",
+      "en": "Hussein Onn"
+    },
+    {
+      "fr": "Tun Jugah",
+      "en": "Tun Jugah"
+    },
+    {
+      "fr": "Antanom",
+      "en": "Antanom"
+    }
+  ],
+  "region-perlis-figures-2": [
+    {
+      "fr": "Tun Jugah",
+      "en": "Tun Jugah"
+    },
+    {
+      "fr": "Antanom",
+      "en": "Antanom"
+    },
+    {
+      "fr": "Agnes Newton Keith",
+      "en": "Agnes Newton Keith"
+    }
+  ],
+  "region-perlis-figures-3": [
+    {
+      "fr": "Antanom",
+      "en": "Antanom"
+    },
+    {
+      "fr": "Agnes Newton Keith",
+      "en": "Agnes Newton Keith"
+    },
+    {
+      "fr": "Donald Stephens",
+      "en": "Donald Stephens"
+    }
+  ],
+  "region-perlis-figures-4": [
+    {
+      "fr": "Agnes Newton Keith",
+      "en": "Agnes Newton Keith"
+    },
+    {
+      "fr": "Donald Stephens",
+      "en": "Donald Stephens"
+    },
+    {
+      "fr": "Albert Kwok",
+      "en": "Albert Kwok"
+    }
+  ],
+  "region-perlis-figures-5": [
+    {
+      "fr": "Un gouverneur portugais de Melaka",
+      "en": "A Portuguese governor of Melaka"
+    },
+    {
+      "fr": "Un amiral chinois de la dynastie Ming",
+      "en": "A Chinese admiral of the Ming dynasty"
+    },
+    {
+      "fr": "Un architecte des tours Petronas",
+      "en": "An architect of the Petronas Towers"
+    }
+  ],
+  "region-kedah-history-1": [
+    {
+      "fr": "Vallée de Lenggong",
+      "en": "Lenggong Valley"
+    },
+    {
+      "fr": "Vallée de Kinta",
+      "en": "Kinta Valley"
+    },
+    {
+      "fr": "Vallée de Klang",
+      "en": "Klang Valley"
+    }
+  ],
+  "region-kedah-history-2": [
+    {
+      "fr": "Des fortifications portugaises",
+      "en": "Portuguese fortifications"
+    },
+    {
+      "fr": "Des palais de la dynastie Brooke",
+      "en": "Brooke dynasty palaces"
+    },
+    {
+      "fr": "Des gares britanniques",
+      "en": "British railway stations"
+    }
+  ],
+  "region-kedah-history-3": [
+    {
+      "fr": "Fort Cornwallis",
+      "en": "Fort Cornwallis"
+    },
+    {
+      "fr": "Bukit Puteri",
+      "en": "Bukit Puteri"
+    },
+    {
+      "fr": "Fort Lukut",
+      "en": "Fort Lukut"
+    }
+  ],
+  "region-kedah-history-4": [
+    {
+      "fr": "Muzium Negara",
+      "en": "Muzium Negara"
+    },
+    {
+      "fr": "Paddy Museum",
+      "en": "Paddy Museum"
+    },
+    {
+      "fr": "Pinang Peranakan Mansion",
+      "en": "Pinang Peranakan Mansion"
+    }
+  ],
+  "region-kedah-history-5": [
+    {
+      "fr": "Pangkor Treaty",
+      "en": "Pangkor Treaty"
+    },
+    {
+      "fr": "Anglo-Dutch Treaty",
+      "en": "Anglo-Dutch Treaty"
+    },
+    {
+      "fr": "Malaysia Agreement",
+      "en": "Malaysia Agreement"
+    }
+  ],
+  "region-kedah-nature-1": [
+    {
+      "fr": "Tioman",
+      "en": "Tioman"
+    },
+    {
+      "fr": "Sipadan",
+      "en": "Sipadan"
+    },
+    {
+      "fr": "Pangkor",
+      "en": "Pangkor"
+    }
+  ],
+  "region-kedah-nature-2": [
+    {
+      "fr": "Une forêt alpine",
+      "en": "Alpine forest"
+    },
+    {
+      "fr": "Une steppe aride",
+      "en": "Arid steppe"
+    },
+    {
+      "fr": "Une toundra",
+      "en": "Tundra"
+    }
+  ],
+  "region-kedah-nature-3": [
+    {
+      "fr": "Bukit Larut",
+      "en": "Bukit Larut"
+    },
+    {
+      "fr": "Gunung Tahan",
+      "en": "Gunung Tahan"
+    },
+    {
+      "fr": "Gunung Angsi",
+      "en": "Gunung Angsi"
+    }
+  ],
+  "region-kedah-nature-4": [
+    {
+      "fr": "Une forêt boréale",
+      "en": "Boreal forest"
+    },
+    {
+      "fr": "Un désert chaud",
+      "en": "Hot desert"
+    },
+    {
+      "fr": "Une toundra arctique",
+      "en": "Arctic tundra"
+    }
+  ],
+  "region-kedah-nature-5": [
+    {
+      "fr": "Des vignobles",
+      "en": "Vineyards"
+    },
+    {
+      "fr": "Des plantations de thé",
+      "en": "Tea plantations"
+    },
+    {
+      "fr": "Des oliveraies",
+      "en": "Olive groves"
+    }
+  ],
+  "region-kedah-geography-1": [
+    {
+      "fr": "George Town",
+      "en": "George Town"
+    },
+    {
+      "fr": "Butterworth",
+      "en": "Butterworth"
+    },
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    }
+  ],
+  "region-kedah-geography-2": [
+    {
+      "fr": "Au nord-est de la péninsule",
+      "en": "In the north-east of the peninsula"
+    },
+    {
+      "fr": "Au sud-est de la péninsule",
+      "en": "In the south-east of the peninsula"
+    },
+    {
+      "fr": "Au sud-ouest de la péninsule",
+      "en": "In the south-west of the peninsula"
+    }
+  ],
+  "region-kedah-geography-3": [
+    {
+      "fr": "Singapour",
+      "en": "Singapore"
+    },
+    {
+      "fr": "Brunei",
+      "en": "Brunei"
+    },
+    {
+      "fr": "Portugal",
+      "en": "Portugal"
+    }
+  ],
+  "region-kedah-geography-4": [
+    {
+      "fr": "Mer de Célèbes",
+      "en": "Celebes Sea"
+    },
+    {
+      "fr": "Mer de Chine méridionale",
+      "en": "South China Sea"
+    },
+    {
+      "fr": "Mer de Sulu",
+      "en": "Sulu Sea"
+    }
+  ],
+  "region-kedah-geography-5": [
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    }
+  ],
+  "region-kedah-culture-1": [
+    {
+      "fr": "Muzium Negara",
+      "en": "Muzium Negara"
+    },
+    {
+      "fr": "Pinang Peranakan Mansion",
+      "en": "Pinang Peranakan Mansion"
+    },
+    {
+      "fr": "Sultan Abu Bakar Museum",
+      "en": "Sultan Abu Bakar Museum"
+    }
+  ],
+  "region-kedah-culture-2": [
+    {
+      "fr": "Un palais royal",
+      "en": "A royal palace"
+    },
+    {
+      "fr": "Une réserve forestière",
+      "en": "A forest reserve"
+    },
+    {
+      "fr": "Une ancienne mine",
+      "en": "A former mine"
+    }
+  ],
+  "region-kedah-culture-3": [
+    {
+      "fr": "Joget",
+      "en": "Joget"
+    },
+    {
+      "fr": "Zapin",
+      "en": "Zapin"
+    },
+    {
+      "fr": "Ulek Mayang",
+      "en": "Ulek Mayang"
+    }
+  ],
+  "region-kedah-culture-4": [
+    {
+      "fr": "La légende de Puteri Gunung Ledang",
+      "en": "The legend of Puteri Gunung Ledang"
+    },
+    {
+      "fr": "La légende de Hang Tuah",
+      "en": "The legend of Hang Tuah"
+    },
+    {
+      "fr": "La légende de Puteri Saadong",
+      "en": "The legend of Puteri Saadong"
+    }
+  ],
+  "region-kedah-culture-5": [
+    {
+      "fr": "Le musée du Paddy",
+      "en": "The Paddy Museum"
+    },
+    {
+      "fr": "La mosquée Zahir",
+      "en": "Zahir Mosque"
+    },
+    {
+      "fr": "La tour Alor Setar",
+      "en": "Alor Setar Tower"
+    }
+  ],
+  "region-kedah-states-1": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-kedah-states-2": [
+    {
+      "fr": "Selangor",
+      "en": "Selangor"
+    },
+    {
+      "fr": "Negeri Sembilan",
+      "en": "Negeri Sembilan"
+    },
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    }
+  ],
+  "region-kedah-states-3": [
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    },
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    }
+  ],
+  "region-kedah-states-4": [
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    },
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    },
+    {
+      "fr": "Sarawak",
+      "en": "Sarawak"
+    }
+  ],
+  "region-kedah-states-5": [
+    {
+      "fr": "Shah Alam",
+      "en": "Shah Alam"
+    },
+    {
+      "fr": "Klang",
+      "en": "Klang"
+    },
+    {
+      "fr": "Seremban",
+      "en": "Seremban"
+    }
+  ],
+  "region-kedah-figures-1": [
+    {
+      "fr": "Tun Jugah",
+      "en": "Tun Jugah"
+    },
+    {
+      "fr": "Antanom",
+      "en": "Antanom"
+    },
+    {
+      "fr": "Agnes Newton Keith",
+      "en": "Agnes Newton Keith"
+    }
+  ],
+  "region-kedah-figures-2": [
+    {
+      "fr": "Antanom",
+      "en": "Antanom"
+    },
+    {
+      "fr": "Agnes Newton Keith",
+      "en": "Agnes Newton Keith"
+    },
+    {
+      "fr": "Donald Stephens",
+      "en": "Donald Stephens"
+    }
+  ],
+  "region-kedah-figures-3": [
+    {
+      "fr": "Agnes Newton Keith",
+      "en": "Agnes Newton Keith"
+    },
+    {
+      "fr": "Donald Stephens",
+      "en": "Donald Stephens"
+    },
+    {
+      "fr": "Albert Kwok",
+      "en": "Albert Kwok"
+    }
+  ],
+  "region-kedah-figures-4": [
+    {
+      "fr": "Donald Stephens",
+      "en": "Donald Stephens"
+    },
+    {
+      "fr": "Albert Kwok",
+      "en": "Albert Kwok"
+    },
+    {
+      "fr": "César Pelli",
+      "en": "César Pelli"
+    }
+  ],
+  "region-kedah-figures-5": [
+    {
+      "fr": "Une navigatrice européenne du XVe siècle",
+      "en": "A European navigator of the fifteenth century"
+    },
+    {
+      "fr": "Une reine britannique",
+      "en": "A British queen"
+    },
+    {
+      "fr": "Une autrice américaine de Sandakan",
+      "en": "An American author in Sandakan"
+    }
+  ],
+  "region-penang-history-1": [
+    {
+      "fr": "Frank Swettenham",
+      "en": "Frank Swettenham"
+    },
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    },
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    }
+  ],
+  "region-penang-history-2": [
+    {
+      "fr": "Bujang Valley",
+      "en": "Bujang Valley"
+    },
+    {
+      "fr": "Lenggong Valley",
+      "en": "Lenggong Valley"
+    },
+    {
+      "fr": "Sungai Batu",
+      "en": "Sungai Batu"
+    }
+  ],
+  "region-penang-history-3": [
+    {
+      "fr": "2001",
+      "en": "2001"
+    },
+    {
+      "fr": "1303",
+      "en": "1303"
+    },
+    {
+      "fr": "1511",
+      "en": "1511"
+    }
+  ],
+  "region-penang-history-4": [
+    {
+      "fr": "Ses grands gisements de pétrole",
+      "en": "Its large oil deposits"
+    },
+    {
+      "fr": "Son rôle de capitale fédérale",
+      "en": "Its role as federal capital"
+    },
+    {
+      "fr": "Ses plantations de thé en montagne",
+      "en": "Its highland tea plantations"
+    }
+  ],
+  "region-penang-history-5": [
+    {
+      "fr": "Putra Bridge",
+      "en": "Putra Bridge"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah Bridge",
+      "en": "Sultan Abdul Halim Mu’adzam Shah Bridge"
+    },
+    {
+      "fr": "Johor–Singapore Causeway",
+      "en": "Johor–Singapore Causeway"
+    }
+  ],
+  "region-penang-nature-1": [
+    {
+      "fr": "Des dunes désertiques",
+      "en": "Desert sand dunes"
+    },
+    {
+      "fr": "Des falaises couvertes de glaciers",
+      "en": "Glacier-covered cliffs"
+    },
+    {
+      "fr": "Une plaine de lave active",
+      "en": "An active lava plain"
+    }
+  ],
+  "region-penang-nature-2": [
+    {
+      "fr": "Endau-Rompin National Park",
+      "en": "Endau-Rompin National Park"
+    },
+    {
+      "fr": "Gunung Mulu National Park",
+      "en": "Gunung Mulu National Park"
+    },
+    {
+      "fr": "Tunku Abdul Rahman Park",
+      "en": "Tunku Abdul Rahman Park"
+    }
+  ],
+  "region-penang-nature-3": [
+    {
+      "fr": "Son eau est toujours gelée",
+      "en": "Its water is permanently frozen"
+    },
+    {
+      "fr": "Il est situé dans un cratère actif",
+      "en": "It lies inside an active crater"
+    },
+    {
+      "fr": "Il contient uniquement de l’eau de pluie sans aucune stratification",
+      "en": "It contains only rainwater without any stratification"
+    }
+  ],
+  "region-penang-nature-4": [
+    {
+      "fr": "Taman Cabaran",
+      "en": "Taman Cabaran"
+    },
+    {
+      "fr": "Perdana Botanical Gardens",
+      "en": "Perdana Botanical Gardens"
+    },
+    {
+      "fr": "Taman Botani Putrajaya",
+      "en": "Taman Botani Putrajaya"
+    }
+  ],
+  "region-penang-nature-5": [
+    {
+      "fr": "Des champs de lavande",
+      "en": "Lavender fields"
+    },
+    {
+      "fr": "Des vignobles",
+      "en": "Vineyards"
+    },
+    {
+      "fr": "Des oliveraies",
+      "en": "Olive groves"
+    }
+  ],
+  "region-penang-geography-1": [
+    {
+      "fr": "Oui, elle comprend seulement l’île",
+      "en": "Yes, it consists only of the island"
+    },
+    {
+      "fr": "Non, elle comprend également Langkawi",
+      "en": "No, it also includes Langkawi"
+    },
+    {
+      "fr": "Non, elle comprend également Tioman",
+      "en": "No, it also includes Tioman"
+    }
+  ],
+  "region-penang-geography-2": [
+    {
+      "fr": "Détroit de Johor",
+      "en": "Johor Strait"
+    },
+    {
+      "fr": "Détroit de Singapour",
+      "en": "Singapore Strait"
+    },
+    {
+      "fr": "Détroit de Malacca",
+      "en": "Strait of Malacca"
+    }
+  ],
+  "region-penang-geography-3": [
+    {
+      "fr": "Shah Alam",
+      "en": "Shah Alam"
+    },
+    {
+      "fr": "Klang",
+      "en": "Klang"
+    },
+    {
+      "fr": "Seremban",
+      "en": "Seremban"
+    }
+  ],
+  "region-penang-geography-4": [
+    {
+      "fr": "La côte est",
+      "en": "The east coast"
+    },
+    {
+      "fr": "La côte nord",
+      "en": "The north coast"
+    },
+    {
+      "fr": "La côte sud",
+      "en": "The south coast"
+    }
+  ],
+  "region-penang-geography-5": [
+    {
+      "fr": "Seremban",
+      "en": "Seremban"
+    },
+    {
+      "fr": "Seri Menanti",
+      "en": "Seri Menanti"
+    },
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    }
+  ],
+  "region-penang-culture-1": [
+    {
+      "fr": "Chinatown",
+      "en": "Chinatown"
+    },
+    {
+      "fr": "Brickfields",
+      "en": "Brickfields"
+    },
+    {
+      "fr": "Kampung Baru",
+      "en": "Kampung Baru"
+    }
+  ],
+  "region-penang-culture-2": [
+    {
+      "fr": "Des grottes utilisées comme temples",
+      "en": "Caves used as temples"
+    },
+    {
+      "fr": "Des plantations de thé en montagne",
+      "en": "Highland tea plantations"
+    },
+    {
+      "fr": "Des palais royaux fortifiés",
+      "en": "Fortified royal palaces"
+    }
+  ],
+  "region-penang-culture-3": [
+    {
+      "fr": "Masak lemak cili api",
+      "en": "Masak lemak cili api"
+    },
+    {
+      "fr": "Cendol",
+      "en": "Cendol"
+    },
+    {
+      "fr": "Mee rebus",
+      "en": "Mee rebus"
+    }
+  ],
+  "region-penang-culture-4": [
+    {
+      "fr": "Paddy Museum",
+      "en": "Paddy Museum"
+    },
+    {
+      "fr": "Sultan Abu Bakar Museum",
+      "en": "Sultan Abu Bakar Museum"
+    },
+    {
+      "fr": "Kota Kayang Museum",
+      "en": "Kota Kayang Museum"
+    }
+  ],
+  "region-penang-culture-5": [
+    {
+      "fr": "Johor Bahru Old Chinese Temple",
+      "en": "Johor Bahru Old Chinese Temple"
+    },
+    {
+      "fr": "Han Jiang Temple",
+      "en": "Han Jiang Temple"
+    },
+    {
+      "fr": "Kek Lok Si",
+      "en": "Kek Lok Si"
+    }
+  ],
+  "region-penang-states-1": [
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    },
+    {
+      "fr": "Ayer Keroh",
+      "en": "Ayer Keroh"
+    },
+    {
+      "fr": "Johor Bahru",
+      "en": "Johor Bahru"
+    }
+  ],
+  "region-penang-states-2": [
+    {
+      "fr": "Pulau Langkawi",
+      "en": "Pulau Langkawi"
+    },
+    {
+      "fr": "Pulau Tioman",
+      "en": "Pulau Tioman"
+    },
+    {
+      "fr": "Pulau Redang",
+      "en": "Pulau Redang"
+    }
+  ],
+  "region-penang-states-3": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-penang-states-4": [
+    {
+      "fr": "Sultan",
+      "en": "Sultan"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-penang-states-5": [
+    {
+      "fr": "Le Selangor et le Pahang",
+      "en": "Selangor and Pahang"
+    },
+    {
+      "fr": "Le Johor et Melaka",
+      "en": "Johor and Melaka"
+    },
+    {
+      "fr": "Le Kelantan et le Terengganu",
+      "en": "Kelantan and Terengganu"
+    }
+  ],
+  "region-penang-figures-1": [
+    {
+      "fr": "Syed Hussain Jamalullail",
+      "en": "Syed Hussain Jamalullail"
+    },
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    },
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    }
+  ],
+  "region-penang-figures-2": [
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    },
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    },
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    }
+  ],
+  "region-penang-figures-3": [
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    },
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    }
+  ],
+  "region-penang-figures-4": [
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    },
+    {
+      "fr": "Sultan Abdul Hamid Halim Shah",
+      "en": "Sultan Abdul Hamid Halim Shah"
+    }
+  ],
+  "region-penang-figures-5": [
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    },
+    {
+      "fr": "Sultan Abdul Hamid Halim Shah",
+      "en": "Sultan Abdul Hamid Halim Shah"
+    },
+    {
+      "fr": "Sultan Muhammad IV",
+      "en": "Sultan Muhammad IV"
+    }
+  ],
+  "region-perak-history-1": [
+    {
+      "fr": "L’or",
+      "en": "Gold"
+    },
+    {
+      "fr": "Le cuivre",
+      "en": "Copper"
+    },
+    {
+      "fr": "Le diamant",
+      "en": "Diamond"
+    }
+  ],
+  "region-perak-history-2": [
+    {
+      "fr": "Anglo-Dutch Treaty",
+      "en": "Anglo-Dutch Treaty"
+    },
+    {
+      "fr": "Malaysia Agreement",
+      "en": "Malaysia Agreement"
+    },
+    {
+      "fr": "Anglo-Siamese Treaty",
+      "en": "Anglo-Siamese Treaty"
+    }
+  ],
+  "region-perak-history-3": [
+    {
+      "fr": "Vallée de Bujang",
+      "en": "Bujang Valley"
+    },
+    {
+      "fr": "Vallée de Kinta",
+      "en": "Kinta Valley"
+    },
+    {
+      "fr": "Vallée de Klang",
+      "en": "Klang Valley"
+    }
+  ],
+  "region-perak-history-4": [
+    {
+      "fr": "Kota Kayang Museum",
+      "en": "Kota Kayang Museum"
+    },
+    {
+      "fr": "Bujang Valley Archaeological Museum",
+      "en": "Bujang Valley Archaeological Museum"
+    },
+    {
+      "fr": "Muzium Negara",
+      "en": "Muzium Negara"
+    }
+  ],
+  "region-perak-history-5": [
+    {
+      "fr": "Fort Cornwallis",
+      "en": "Fort Cornwallis"
+    },
+    {
+      "fr": "Bukit Puteri",
+      "en": "Bukit Puteri"
+    },
+    {
+      "fr": "Fort Lukut",
+      "en": "Fort Lukut"
+    }
+  ],
+  "region-perak-nature-1": [
+    {
+      "fr": "Pasoh",
+      "en": "Pasoh"
+    },
+    {
+      "fr": "Matang Mangrove Forest Reserve",
+      "en": "Matang Mangrove Forest Reserve"
+    },
+    {
+      "fr": "Ulu Muda",
+      "en": "Ulu Muda"
+    }
+  ],
+  "region-perak-nature-2": [
+    {
+      "fr": "Lac Kenyir",
+      "en": "Lake Kenyir"
+    },
+    {
+      "fr": "Lac Timah Tasoh",
+      "en": "Lake Timah Tasoh"
+    },
+    {
+      "fr": "Lac Chini",
+      "en": "Lake Chini"
+    }
+  ],
+  "region-perak-nature-3": [
+    {
+      "fr": "Royal Belum",
+      "en": "Royal Belum"
+    },
+    {
+      "fr": "Ulu Muda",
+      "en": "Ulu Muda"
+    },
+    {
+      "fr": "Sungai Menyala",
+      "en": "Sungai Menyala"
+    }
+  ],
+  "region-perak-nature-4": [
+    {
+      "fr": "Gua Ikan",
+      "en": "Gua Ikan"
+    },
+    {
+      "fr": "Niah Caves",
+      "en": "Niah Caves"
+    },
+    {
+      "fr": "Deer Cave",
+      "en": "Deer Cave"
+    }
+  ],
+  "region-perak-nature-5": [
+    {
+      "fr": "Gunung Angsi",
+      "en": "Gunung Angsi"
+    },
+    {
+      "fr": "Gunung Datuk",
+      "en": "Gunung Datuk"
+    },
+    {
+      "fr": "Gunung Ledang",
+      "en": "Gunung Ledang"
+    }
+  ],
+  "region-perak-geography-1": [
+    {
+      "fr": "Vallée de Klang",
+      "en": "Klang Valley"
+    },
+    {
+      "fr": "Vallée de Bujang",
+      "en": "Bujang Valley"
+    },
+    {
+      "fr": "Vallée de Lenggong",
+      "en": "Lenggong Valley"
+    }
+  ],
+  "region-perak-geography-2": [
+    {
+      "fr": "La côte nord",
+      "en": "The north coast"
+    },
+    {
+      "fr": "La côte sud",
+      "en": "The south coast"
+    },
+    {
+      "fr": "La côte est",
+      "en": "The east coast"
+    }
+  ],
+  "region-perak-geography-3": [
+    {
+      "fr": "Rivière Terengganu",
+      "en": "Terengganu River"
+    },
+    {
+      "fr": "Rivière Klang",
+      "en": "Klang River"
+    },
+    {
+      "fr": "Rivière Rajang",
+      "en": "Rajang River"
+    }
+  ],
+  "region-perak-geography-4": [
+    {
+      "fr": "Langkawi",
+      "en": "Langkawi"
+    },
+    {
+      "fr": "Tioman",
+      "en": "Tioman"
+    },
+    {
+      "fr": "Sipadan",
+      "en": "Sipadan"
+    }
+  ],
+  "region-perak-geography-5": [
+    {
+      "fr": "Singapour",
+      "en": "Singapore"
+    },
+    {
+      "fr": "Brunei",
+      "en": "Brunei"
+    },
+    {
+      "fr": "Portugal",
+      "en": "Portugal"
+    }
+  ],
+  "region-perak-culture-1": [
+    {
+      "fr": "Un tissu brodé de fils d’or",
+      "en": "Fabric embroidered with gold thread"
+    },
+    {
+      "fr": "Un instrument de bambou",
+      "en": "A bamboo instrument"
+    },
+    {
+      "fr": "Une danse avec des chevaux tressés",
+      "en": "A dance with woven horse figures"
+    }
+  ],
+  "region-perak-culture-2": [
+    {
+      "fr": "Le thé des Cameron Highlands",
+      "en": "Cameron Highlands tea"
+    },
+    {
+      "fr": "Le jus de mangue Harumanis",
+      "en": "Harumanis mango juice"
+    },
+    {
+      "fr": "Le lait de coco fermenté",
+      "en": "Fermented coconut milk"
+    }
+  ],
+  "region-perak-culture-3": [
+    {
+      "fr": "Masjid Jamek",
+      "en": "Masjid Jamek"
+    },
+    {
+      "fr": "Masjid Alwi",
+      "en": "Masjid Alwi"
+    },
+    {
+      "fr": "Masjid Putra",
+      "en": "Masjid Putra"
+    }
+  ],
+  "region-perak-culture-4": [
+    {
+      "fr": "Un ancien marché de pêche",
+      "en": "A former fish market"
+    },
+    {
+      "fr": "Un ancien fort portugais",
+      "en": "A former Portuguese fort"
+    },
+    {
+      "fr": "Une gare ferroviaire coloniale",
+      "en": "A colonial railway station"
+    }
+  ],
+  "region-perak-culture-5": [
+    {
+      "fr": "Le phare de Tanjung Tuan",
+      "en": "Tanjung Tuan Lighthouse"
+    },
+    {
+      "fr": "Le fort Cornwallis",
+      "en": "Fort Cornwallis"
+    },
+    {
+      "fr": "La tour KL",
+      "en": "KL Tower"
+    }
+  ],
+  "region-perak-states-1": [
+    {
+      "fr": "Port Dickson",
+      "en": "Port Dickson"
+    },
+    {
+      "fr": "Kuala Pilah",
+      "en": "Kuala Pilah"
+    },
+    {
+      "fr": "Kuala Kedah",
+      "en": "Kuala Kedah"
+    }
+  ],
+  "region-perak-states-2": [
+    {
+      "fr": "Kuala Pilah",
+      "en": "Kuala Pilah"
+    },
+    {
+      "fr": "Kuala Kedah",
+      "en": "Kuala Kedah"
+    },
+    {
+      "fr": "Kuala Perlis",
+      "en": "Kuala Perlis"
+    }
+  ],
+  "region-perak-states-3": [
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-perak-states-4": [
+    {
+      "fr": "L’or, le métal",
+      "en": "Gold, the metal"
+    },
+    {
+      "fr": "Le cuivre, le métal",
+      "en": "Copper, the metal"
+    },
+    {
+      "fr": "Le fer, le métal",
+      "en": "Iron, the metal"
+    }
+  ],
+  "region-perak-states-5": [
+    {
+      "fr": "Sur Bornéo",
+      "en": "On Borneo"
+    },
+    {
+      "fr": "Sur Sumatra",
+      "en": "On Sumatra"
+    },
+    {
+      "fr": "Sur Java",
+      "en": "On Java"
+    }
+  ],
+  "region-perak-figures-1": [
+    {
+      "fr": "Tuanku Abdul Rahman",
+      "en": "Tuanku Abdul Rahman"
+    },
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    },
+    {
+      "fr": "Sultan Abu Bakar",
+      "en": "Sultan Abu Bakar"
+    }
+  ],
+  "region-perak-figures-2": [
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    },
+    {
+      "fr": "Sultan Abu Bakar",
+      "en": "Sultan Abu Bakar"
+    },
+    {
+      "fr": "Sultan Azlan Shah",
+      "en": "Sultan Azlan Shah"
+    }
+  ],
+  "region-perak-figures-3": [
+    {
+      "fr": "Un amiral chinois de la dynastie Ming",
+      "en": "A Chinese admiral of the Ming dynasty"
+    },
+    {
+      "fr": "Le fondateur du sultanat de Melaka",
+      "en": "The founder of the Melaka Sultanate"
+    },
+    {
+      "fr": "Un sultan du Kedah",
+      "en": "A sultan of Kedah"
+    }
+  ],
+  "region-perak-figures-4": [
+    {
+      "fr": "Le premier gouverneur de Labuan",
+      "en": "The first governor of Labuan"
+    },
+    {
+      "fr": "Un navigateur portugais",
+      "en": "A Portuguese navigator"
+    },
+    {
+      "fr": "Un artiste de cinéma né à Penang",
+      "en": "A film artist born in Penang"
+    }
+  ],
+  "region-perak-figures-5": [
+    {
+      "fr": "Sultan Azlan Shah",
+      "en": "Sultan Azlan Shah"
+    },
+    {
+      "fr": "Syed Hussain Jamalullail",
+      "en": "Syed Hussain Jamalullail"
+    },
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    }
+  ],
+  "region-kelantan-history-1": [
+    {
+      "fr": "Une guerre entre royaumes européens",
+      "en": "A war between European kingdoms"
+    },
+    {
+      "fr": "Une expédition maritime portugaise",
+      "en": "A Portuguese naval expedition"
+    },
+    {
+      "fr": "Une campagne électorale nationale",
+      "en": "A national election campaign"
+    }
+  ],
+  "region-kelantan-history-2": [
+    {
+      "fr": "La Première Guerre mondiale",
+      "en": "The First World War"
+    },
+    {
+      "fr": "Les guerres napoléoniennes",
+      "en": "The Napoleonic Wars"
+    },
+    {
+      "fr": "La guerre de Crimée",
+      "en": "The Crimean War"
+    }
+  ],
+  "region-kelantan-history-3": [
+    {
+      "fr": "Malaysia Agreement",
+      "en": "Malaysia Agreement"
+    },
+    {
+      "fr": "Pangkor Treaty",
+      "en": "Pangkor Treaty"
+    },
+    {
+      "fr": "Anglo-Dutch Treaty",
+      "en": "Anglo-Dutch Treaty"
+    }
+  ],
+  "region-kelantan-history-4": [
+    {
+      "fr": "Une gare ferroviaire",
+      "en": "A railway station"
+    },
+    {
+      "fr": "Un entrepôt commercial",
+      "en": "A trading warehouse"
+    },
+    {
+      "fr": "Une caserne militaire",
+      "en": "A military barracks"
+    }
+  ],
+  "region-kelantan-history-5": [
+    {
+      "fr": "L’histoire des plantations de thé",
+      "en": "The history of tea plantations"
+    },
+    {
+      "fr": "Les techniques de fabrication du batik",
+      "en": "Batik-making techniques"
+    },
+    {
+      "fr": "L’évolution des satellites",
+      "en": "The development of satellites"
+    }
+  ],
+  "region-kelantan-nature-1": [
+    {
+      "fr": "La cascade de Kanching",
+      "en": "Kanching Waterfall"
+    },
+    {
+      "fr": "La cascade de Chiling",
+      "en": "Chiling Waterfall"
+    },
+    {
+      "fr": "La cascade de Lata Iskandar",
+      "en": "Lata Iskandar Waterfall"
+    }
+  ],
+  "region-kelantan-nature-2": [
+    {
+      "fr": "Kuala Tahan",
+      "en": "Kuala Tahan"
+    },
+    {
+      "fr": "Kuala Tembeling",
+      "en": "Kuala Tembeling"
+    },
+    {
+      "fr": "Merapoh",
+      "en": "Merapoh"
+    }
+  ],
+  "region-kelantan-nature-3": [
+    {
+      "fr": "Des dunes de sable et des oasis",
+      "en": "Sand dunes and oases"
+    },
+    {
+      "fr": "Des glaciers et des fjords",
+      "en": "Glaciers and fjords"
+    },
+    {
+      "fr": "Des volcans actifs et des coulées de lave",
+      "en": "Active volcanoes and lava flows"
+    }
+  ],
+  "region-kelantan-nature-4": [
+    {
+      "fr": "Un lac volcanique",
+      "en": "A volcanic lake"
+    },
+    {
+      "fr": "Une forêt de mangrove",
+      "en": "A mangrove forest"
+    },
+    {
+      "fr": "Une dune côtière",
+      "en": "A coastal sand dune"
+    }
+  ],
+  "region-kelantan-nature-5": [
+    {
+      "fr": "Une forêt alpine",
+      "en": "Alpine forest"
+    },
+    {
+      "fr": "Une steppe aride",
+      "en": "Arid steppe"
+    },
+    {
+      "fr": "Une toundra",
+      "en": "Tundra"
+    }
+  ],
+  "region-kelantan-geography-1": [
+    {
+      "fr": "La côte ouest",
+      "en": "The west coast"
+    },
+    {
+      "fr": "La côte nord",
+      "en": "The north coast"
+    },
+    {
+      "fr": "La côte sud",
+      "en": "The south coast"
+    }
+  ],
+  "region-kelantan-geography-2": [
+    {
+      "fr": "Singapour",
+      "en": "Singapore"
+    },
+    {
+      "fr": "Brunei",
+      "en": "Brunei"
+    },
+    {
+      "fr": "Portugal",
+      "en": "Portugal"
+    }
+  ],
+  "region-kelantan-geography-3": [
+    {
+      "fr": "Rivière Klang",
+      "en": "Klang River"
+    },
+    {
+      "fr": "Rivière Perak",
+      "en": "Perak River"
+    },
+    {
+      "fr": "Rivière Rajang",
+      "en": "Rajang River"
+    }
+  ],
+  "region-kelantan-geography-4": [
+    {
+      "fr": "Sur une île au large",
+      "en": "On an offshore island"
+    },
+    {
+      "fr": "Sur le littoral",
+      "en": "On the coast"
+    },
+    {
+      "fr": "Au milieu de la mer",
+      "en": "In the open sea"
+    }
+  ],
+  "region-kelantan-geography-5": [
+    {
+      "fr": "Une montagne près de Gua Musang",
+      "en": "A mountain near Gua Musang"
+    },
+    {
+      "fr": "Une grotte près de Dabong",
+      "en": "A cave near Dabong"
+    },
+    {
+      "fr": "Un lac près de Kuala Koh",
+      "en": "A lake near Kuala Koh"
+    }
+  ],
+  "region-kelantan-culture-1": [
+    {
+      "fr": "Une danse avec des chevaux tressés",
+      "en": "A dance with woven horse figures"
+    },
+    {
+      "fr": "Un tissage à fils métalliques",
+      "en": "Weaving with metallic threads"
+    },
+    {
+      "fr": "Une musique de gongs sans marionnettes",
+      "en": "Gong music without puppets"
+    }
+  ],
+  "region-kelantan-culture-2": [
+    {
+      "fr": "Une toupie en bois",
+      "en": "A wooden spinning top"
+    },
+    {
+      "fr": "Un bateau de pêche traditionnel",
+      "en": "A traditional fishing boat"
+    },
+    {
+      "fr": "Un instrument à cordes",
+      "en": "A string instrument"
+    }
+  ],
+  "region-kelantan-culture-3": [
+    {
+      "fr": "Au lancer de cerf-volant",
+      "en": "Kite flying"
+    },
+    {
+      "fr": "Au jeu de billes",
+      "en": "Marbles"
+    },
+    {
+      "fr": "Aux courses de bateaux",
+      "en": "Boat racing"
+    }
+  ],
+  "region-kelantan-culture-4": [
+    {
+      "fr": "Le tissu est tissé avec des fils métalliques",
+      "en": "The fabric is woven with metallic threads"
+    },
+    {
+      "fr": "Les motifs sont sculptés dans le tissu",
+      "en": "The patterns are carved into the fabric"
+    },
+    {
+      "fr": "Le tissu est décoré uniquement avec des perles cousues",
+      "en": "The fabric is decorated only with sewn beads"
+    }
+  ],
+  "region-kelantan-culture-5": [
+    {
+      "fr": "Une compétition de cerfs-volants",
+      "en": "A kite-flying competition"
+    },
+    {
+      "fr": "Une cérémonie de construction navale",
+      "en": "A boat-building ceremony"
+    },
+    {
+      "fr": "Une technique de poterie",
+      "en": "A pottery technique"
+    }
+  ],
+  "region-kelantan-states-1": [
+    {
+      "fr": "Kuala Perlis",
+      "en": "Kuala Perlis"
+    },
+    {
+      "fr": "Padang Besar",
+      "en": "Padang Besar"
+    },
+    {
+      "fr": "Sungai Petani",
+      "en": "Sungai Petani"
+    }
+  ],
+  "region-kelantan-states-2": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-kelantan-states-3": [
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-kelantan-states-4": [
+    {
+      "fr": "Le Kedah, le Perlis et Penang",
+      "en": "Kedah, Perlis and Penang"
+    },
+    {
+      "fr": "Le Johor, Melaka et le Negeri Sembilan",
+      "en": "Johor, Melaka and Negeri Sembilan"
+    },
+    {
+      "fr": "Le Selangor, le Johor et Penang",
+      "en": "Selangor, Johor and Penang"
+    }
+  ],
+  "region-kelantan-states-5": [
+    {
+      "fr": "Sur Bornéo",
+      "en": "On Borneo"
+    },
+    {
+      "fr": "Sur Sumatra",
+      "en": "On Sumatra"
+    },
+    {
+      "fr": "Sur Java",
+      "en": "On Java"
+    }
+  ],
+  "region-kelantan-figures-1": [
+    {
+      "fr": "Le fondateur de George Town en 1786",
+      "en": "The founder of George Town in 1786"
+    },
+    {
+      "fr": "Un missionnaire portugais de Melaka",
+      "en": "A Portuguese missionary in Melaka"
+    },
+    {
+      "fr": "Le premier Rajah blanc du Sarawak",
+      "en": "The first White Rajah of Sarawak"
+    }
+  ],
+  "region-kelantan-figures-2": [
+    {
+      "fr": "L’architecture des tours Petronas",
+      "en": "The architecture of the Petronas Towers"
+    },
+    {
+      "fr": "La navigation portugaise du XVIe siècle",
+      "en": "Sixteenth-century Portuguese navigation"
+    },
+    {
+      "fr": "L’administration du Bornéo du Nord britannique",
+      "en": "The administration of British North Borneo"
+    }
+  ],
+  "region-kelantan-figures-3": [
+    {
+      "fr": "Une gouverneure britannique de Labuan",
+      "en": "A British governor of Labuan"
+    },
+    {
+      "fr": "Une autrice américaine de Sandakan",
+      "en": "An American author in Sandakan"
+    },
+    {
+      "fr": "Une architecte du centre de Putrajaya",
+      "en": "An architect of central Putrajaya"
+    }
+  ],
+  "region-kelantan-figures-4": [
+    {
+      "fr": "Une reine britannique",
+      "en": "A British queen"
+    },
+    {
+      "fr": "Une actrice de cinéma née à Penang",
+      "en": "A film actress born in Penang"
+    },
+    {
+      "fr": "Une gouverneure du Sarawak",
+      "en": "A governor of Sarawak"
+    }
+  ],
+  "region-kelantan-figures-5": [
+    {
+      "fr": "Dato’ Onn Jaafar",
+      "en": "Dato’ Onn Jaafar"
+    },
+    {
+      "fr": "Hussein Onn",
+      "en": "Hussein Onn"
+    },
+    {
+      "fr": "Tun Jugah",
+      "en": "Tun Jugah"
+    }
+  ],
+  "region-terengganu-history-1": [
+    {
+      "fr": "La construction des premières voies ferrées",
+      "en": "The construction of the first railways"
+    },
+    {
+      "fr": "L’arrivée de la dynastie Brooke",
+      "en": "The arrival of the Brooke dynasty"
+    },
+    {
+      "fr": "Un traité de conquête portugais",
+      "en": "A Portuguese conquest treaty"
+    }
+  ],
+  "region-terengganu-history-2": [
+    {
+      "fr": "1857",
+      "en": "1857"
+    },
+    {
+      "fr": "1874",
+      "en": "1874"
+    },
+    {
+      "fr": "1896",
+      "en": "1896"
+    }
+  ],
+  "region-terengganu-history-3": [
+    {
+      "fr": "À cultiver le thé",
+      "en": "Growing tea"
+    },
+    {
+      "fr": "À extraire du charbon",
+      "en": "Mining coal"
+    },
+    {
+      "fr": "À élever des poissons en mer",
+      "en": "Farming fish at sea"
+    }
+  ],
+  "region-terengganu-history-4": [
+    {
+      "fr": "La fabrication de locomotives",
+      "en": "Building locomotives"
+    },
+    {
+      "fr": "La fonte de cloches",
+      "en": "Casting bells"
+    },
+    {
+      "fr": "La fabrication de montgolfières",
+      "en": "Building hot-air balloons"
+    }
+  ],
+  "region-terengganu-history-5": [
+    {
+      "fr": "Istana Negara",
+      "en": "Istana Negara"
+    },
+    {
+      "fr": "Istana Batu",
+      "en": "Istana Batu"
+    },
+    {
+      "fr": "Istana Kenangan",
+      "en": "Istana Kenangan"
+    }
+  ],
+  "region-terengganu-nature-1": [
+    {
+      "fr": "Des glaciers sous-marins",
+      "en": "Underwater glaciers"
+    },
+    {
+      "fr": "Des forêts de conifères",
+      "en": "Conifer forests"
+    },
+    {
+      "fr": "Des prairies alpines",
+      "en": "Alpine meadows"
+    }
+  ],
+  "region-terengganu-nature-2": [
+    {
+      "fr": "Pulau Besar",
+      "en": "Pulau Besar"
+    },
+    {
+      "fr": "Pulau Redang",
+      "en": "Pulau Redang"
+    },
+    {
+      "fr": "Pulau Sibu",
+      "en": "Pulau Sibu"
+    }
+  ],
+  "region-terengganu-nature-3": [
+    {
+      "fr": "Des glaciers et de la toundra",
+      "en": "Glaciers and tundra"
+    },
+    {
+      "fr": "Des dunes désertiques et des oasis",
+      "en": "Desert dunes and oases"
+    },
+    {
+      "fr": "Des forêts alpines enneigées",
+      "en": "Snowy alpine forests"
+    }
+  ],
+  "region-terengganu-nature-4": [
+    {
+      "fr": "Un lac glaciaire naturel",
+      "en": "A natural glacial lake"
+    },
+    {
+      "fr": "Un lac de cratère volcanique",
+      "en": "A volcanic crater lake"
+    },
+    {
+      "fr": "Une lagune naturelle isolée par le sable",
+      "en": "A natural lagoon enclosed by sand"
+    }
+  ],
+  "region-terengganu-nature-5": [
+    {
+      "fr": "La tortue verte",
+      "en": "The green turtle"
+    },
+    {
+      "fr": "La tortue imbriquée",
+      "en": "The hawksbill turtle"
+    },
+    {
+      "fr": "La tortue olivâtre",
+      "en": "The olive ridley turtle"
+    }
+  ],
+  "region-terengganu-geography-1": [
+    {
+      "fr": "Mer de Sulu",
+      "en": "Sulu Sea"
+    },
+    {
+      "fr": "Mer de Célèbes",
+      "en": "Celebes Sea"
+    },
+    {
+      "fr": "Mer d’Andaman",
+      "en": "Andaman Sea"
+    }
+  ],
+  "region-terengganu-geography-2": [
+    {
+      "fr": "Le Kedah et le Perlis",
+      "en": "Kedah and Perlis"
+    },
+    {
+      "fr": "Le Johor et Melaka",
+      "en": "Johor and Melaka"
+    },
+    {
+      "fr": "Le Sabah et le Sarawak",
+      "en": "Sabah and Sarawak"
+    }
+  ],
+  "region-terengganu-geography-3": [
+    {
+      "fr": "Rivière Rajang",
+      "en": "Rajang River"
+    },
+    {
+      "fr": "Rivière Kinabatangan",
+      "en": "Kinabatangan River"
+    },
+    {
+      "fr": "Rivière Melaka",
+      "en": "Melaka River"
+    }
+  ],
+  "region-terengganu-geography-4": [
+    {
+      "fr": "Sur une île au large",
+      "en": "On an offshore island"
+    },
+    {
+      "fr": "Sur le littoral",
+      "en": "On the coast"
+    },
+    {
+      "fr": "Au milieu de la mer",
+      "en": "In the open sea"
+    }
+  ],
+  "region-terengganu-geography-5": [
+    {
+      "fr": "À l’ouest",
+      "en": "West"
+    },
+    {
+      "fr": "Au nord",
+      "en": "North"
+    },
+    {
+      "fr": "Au sud",
+      "en": "South"
+    }
+  ],
+  "region-terengganu-culture-1": [
+    {
+      "fr": "Un tissu teint selon une réserve de cire",
+      "en": "Fabric dyed using wax resist"
+    },
+    {
+      "fr": "Une poterie en forme de gourde",
+      "en": "Gourd-shaped pottery"
+    },
+    {
+      "fr": "Une sculpture réalisée dans une seule pièce de bois",
+      "en": "A carving made from one piece of wood"
+    }
+  ],
+  "region-terengganu-culture-2": [
+    {
+      "fr": "Laksa Perlis",
+      "en": "Laksa Perlis"
+    },
+    {
+      "fr": "Char kuey teow",
+      "en": "Char kuey teow"
+    },
+    {
+      "fr": "Satay",
+      "en": "Satay"
+    }
+  ],
+  "region-terengganu-culture-3": [
+    {
+      "fr": "Une technique de tissage du Perak",
+      "en": "A weaving technique from Perak"
+    },
+    {
+      "fr": "Un plat de nouilles de Penang",
+      "en": "A noodle dish from Penang"
+    },
+    {
+      "fr": "Un instrument à cordes de Bornéo",
+      "en": "A Bornean string instrument"
+    }
+  ],
+  "region-terengganu-culture-4": [
+    {
+      "fr": "Chowrasta Market",
+      "en": "Chowrasta Market"
+    },
+    {
+      "fr": "Central Market",
+      "en": "Central Market"
+    },
+    {
+      "fr": "Pekan Rabu",
+      "en": "Pekan Rabu"
+    }
+  ],
+  "region-terengganu-culture-5": [
+    {
+      "fr": "Songket",
+      "en": "Songket"
+    },
+    {
+      "fr": "Tenun Pahang Diraja",
+      "en": "Tenun Pahang Diraja"
+    },
+    {
+      "fr": "Pua kumbu",
+      "en": "Pua kumbu"
+    }
+  ],
+  "region-terengganu-states-1": [
+    {
+      "fr": "Semporna",
+      "en": "Semporna"
+    },
+    {
+      "fr": "Kuala Lumpur",
+      "en": "Kuala Lumpur"
+    },
+    {
+      "fr": "Putrajaya",
+      "en": "Putrajaya"
+    }
+  ],
+  "region-terengganu-states-2": [
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-terengganu-states-3": [
+    {
+      "fr": "Sur Bornéo",
+      "en": "On Borneo"
+    },
+    {
+      "fr": "Sur Sumatra",
+      "en": "On Sumatra"
+    },
+    {
+      "fr": "Sur Java",
+      "en": "On Java"
+    }
+  ],
+  "region-terengganu-states-4": [
+    {
+      "fr": "Bandar Labuan",
+      "en": "Bandar Labuan"
+    },
+    {
+      "fr": "Kuala Lipis",
+      "en": "Kuala Lipis"
+    },
+    {
+      "fr": "Port Dickson",
+      "en": "Port Dickson"
+    }
+  ],
+  "region-terengganu-states-5": [
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    },
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    },
+    {
+      "fr": "Sarawak",
+      "en": "Sarawak"
+    }
+  ],
+  "region-terengganu-figures-1": [
+    {
+      "fr": "Un gouverneur néerlandais de Melaka",
+      "en": "A Dutch governor of Melaka"
+    },
+    {
+      "fr": "Un amiral chinois de la dynastie Ming",
+      "en": "A Chinese admiral of the Ming dynasty"
+    },
+    {
+      "fr": "Un architecte argentin",
+      "en": "An Argentine architect"
+    }
+  ],
+  "region-terengganu-figures-2": [
+    {
+      "fr": "L’architecture des tours Petronas",
+      "en": "The architecture of the Petronas Towers"
+    },
+    {
+      "fr": "La navigation portugaise du XVIe siècle",
+      "en": "Sixteenth-century Portuguese navigation"
+    },
+    {
+      "fr": "L’administration du Bornéo du Nord britannique",
+      "en": "The administration of British North Borneo"
+    }
+  ],
+  "region-terengganu-figures-3": [
+    {
+      "fr": "Sultan Azlan Shah",
+      "en": "Sultan Azlan Shah"
+    },
+    {
+      "fr": "Syed Hussain Jamalullail",
+      "en": "Syed Hussain Jamalullail"
+    },
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    }
+  ],
+  "region-terengganu-figures-4": [
+    {
+      "fr": "Syed Hussain Jamalullail",
+      "en": "Syed Hussain Jamalullail"
+    },
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    },
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    }
+  ],
+  "region-terengganu-figures-5": [
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    },
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    },
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    }
+  ],
+  "region-pahang-history-1": [
+    {
+      "fr": "L’exploitation de l’or",
+      "en": "Gold mining"
+    },
+    {
+      "fr": "L’exploitation du cuivre",
+      "en": "Copper mining"
+    },
+    {
+      "fr": "L’exploitation du charbon",
+      "en": "Coal mining"
+    }
+  ],
+  "region-pahang-history-2": [
+    {
+      "fr": "Seri Menanti",
+      "en": "Seri Menanti"
+    },
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    },
+    {
+      "fr": "Ayer Keroh",
+      "en": "Ayer Keroh"
+    }
+  ],
+  "region-pahang-history-3": [
+    {
+      "fr": "1874",
+      "en": "1874"
+    },
+    {
+      "fr": "1896",
+      "en": "1896"
+    },
+    {
+      "fr": "1909",
+      "en": "1909"
+    }
+  ],
+  "region-pahang-history-4": [
+    {
+      "fr": "Les Établissements des détroits",
+      "en": "The Straits Settlements"
+    },
+    {
+      "fr": "Les Indes orientales néerlandaises",
+      "en": "The Dutch East Indies"
+    },
+    {
+      "fr": "Le royaume de Siam",
+      "en": "The Kingdom of Siam"
+    }
+  ],
+  "region-pahang-history-5": [
+    {
+      "fr": "L’administration portugaise",
+      "en": "Portuguese administration"
+    },
+    {
+      "fr": "L’administration néerlandaise",
+      "en": "Dutch administration"
+    },
+    {
+      "fr": "L’administration française",
+      "en": "French administration"
+    }
+  ],
+  "region-pahang-nature-1": [
+    {
+      "fr": "Perlis State Park",
+      "en": "Perlis State Park"
+    },
+    {
+      "fr": "Penang National Park",
+      "en": "Penang National Park"
+    },
+    {
+      "fr": "Endau-Rompin National Park",
+      "en": "Endau-Rompin National Park"
+    }
+  ],
+  "region-pahang-nature-2": [
+    {
+      "fr": "Gunung Jerai",
+      "en": "Gunung Jerai"
+    },
+    {
+      "fr": "Gunung Angsi",
+      "en": "Gunung Angsi"
+    },
+    {
+      "fr": "Gunung Datuk",
+      "en": "Gunung Datuk"
+    }
+  ],
+  "region-pahang-nature-3": [
+    {
+      "fr": "Pulau Redang",
+      "en": "Pulau Redang"
+    },
+    {
+      "fr": "Pulau Perhentian",
+      "en": "Pulau Perhentian"
+    },
+    {
+      "fr": "Pulau Sibu",
+      "en": "Pulau Sibu"
+    }
+  ],
+  "region-pahang-nature-4": [
+    {
+      "fr": "Lac Temengor",
+      "en": "Lake Temengor"
+    },
+    {
+      "fr": "Lac Putrajaya",
+      "en": "Lake Putrajaya"
+    },
+    {
+      "fr": "Lac Kenyir",
+      "en": "Lake Kenyir"
+    }
+  ],
+  "region-pahang-nature-5": [
+    {
+      "fr": "Des forêts de mangrove",
+      "en": "Mangrove forests"
+    },
+    {
+      "fr": "Des steppes désertiques",
+      "en": "Desert steppes"
+    },
+    {
+      "fr": "Des forêts boréales",
+      "en": "Boreal forests"
+    }
+  ],
+  "region-pahang-geography-1": [
+    {
+      "fr": "Terengganu",
+      "en": "Terengganu"
+    },
+    {
+      "fr": "Selangor",
+      "en": "Selangor"
+    },
+    {
+      "fr": "Negeri Sembilan",
+      "en": "Negeri Sembilan"
+    }
+  ],
+  "region-pahang-geography-2": [
+    {
+      "fr": "Mer d’Andaman",
+      "en": "Andaman Sea"
+    },
+    {
+      "fr": "Mer de Sulu",
+      "en": "Sulu Sea"
+    },
+    {
+      "fr": "Mer de Célèbes",
+      "en": "Celebes Sea"
+    }
+  ],
+  "region-pahang-geography-3": [
+    {
+      "fr": "Rivière Perak",
+      "en": "Perak River"
+    },
+    {
+      "fr": "Rivière Rajang",
+      "en": "Rajang River"
+    },
+    {
+      "fr": "Rivière Kinabatangan",
+      "en": "Kinabatangan River"
+    }
+  ],
+  "region-pahang-geography-4": [
+    {
+      "fr": "La chaîne de Crocker",
+      "en": "The Crocker Range"
+    },
+    {
+      "fr": "Les Alpes",
+      "en": "The Alps"
+    },
+    {
+      "fr": "L’Himalaya",
+      "en": "The Himalayas"
+    }
+  ],
+  "region-pahang-geography-5": [
+    {
+      "fr": "Parce qu’elles sont entourées de glaciers",
+      "en": "Because glaciers surround them"
+    },
+    {
+      "fr": "Parce qu’elles se trouvent très loin au nord",
+      "en": "Because they are far to the north"
+    },
+    {
+      "fr": "Parce que leur altitude est plus basse",
+      "en": "Because their elevation is lower"
+    }
+  ],
+  "region-pahang-culture-1": [
+    {
+      "fr": "Batik",
+      "en": "Batik"
+    },
+    {
+      "fr": "Songket",
+      "en": "Songket"
+    },
+    {
+      "fr": "Pua kumbu",
+      "en": "Pua kumbu"
+    }
+  ],
+  "region-pahang-culture-2": [
+    {
+      "fr": "Une pâte de riz fermenté",
+      "en": "A fermented rice paste"
+    },
+    {
+      "fr": "Une sauce de poisson séché",
+      "en": "A dried-fish sauce"
+    },
+    {
+      "fr": "Une crème de noix de coco sucrée",
+      "en": "A sweetened coconut cream"
+    }
+  ],
+  "region-pahang-culture-3": [
+    {
+      "fr": "Le maquereau marin",
+      "en": "Marine mackerel"
+    },
+    {
+      "fr": "Le thon",
+      "en": "Tuna"
+    },
+    {
+      "fr": "La sardine",
+      "en": "Sardine"
+    }
+  ],
+  "region-pahang-culture-4": [
+    {
+      "fr": "Les Iban",
+      "en": "The Iban"
+    },
+    {
+      "fr": "Les Bidayuh",
+      "en": "The Bidayuh"
+    },
+    {
+      "fr": "Les Kadazandusun",
+      "en": "The Kadazandusun"
+    }
+  ],
+  "region-pahang-culture-5": [
+    {
+      "fr": "Butterworth",
+      "en": "Butterworth"
+    },
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    }
+  ],
+  "region-pahang-states-1": [
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    }
+  ],
+  "region-pahang-states-2": [
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    }
+  ],
+  "region-pahang-states-3": [
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    },
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    }
+  ],
+  "region-pahang-states-4": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-pahang-states-5": [
+    {
+      "fr": "Perak",
+      "en": "Perak"
+    },
+    {
+      "fr": "Kelantan",
+      "en": "Kelantan"
+    },
+    {
+      "fr": "Terengganu",
+      "en": "Terengganu"
+    }
+  ],
+  "region-pahang-figures-1": [
+    {
+      "fr": "Un gouverneur britannique de Labuan",
+      "en": "A British governor of Labuan"
+    },
+    {
+      "fr": "Le commandant de la conquête portugaise de Melaka",
+      "en": "The commander of the Portuguese conquest of Melaka"
+    },
+    {
+      "fr": "Un artiste de cinéma de Penang",
+      "en": "A film artist from Penang"
+    }
+  ],
+  "region-pahang-figures-2": [
+    {
+      "fr": "Un gouverneur britannique de Labuan",
+      "en": "A British governor of Labuan"
+    },
+    {
+      "fr": "Le commandant de la conquête portugaise de Melaka",
+      "en": "The commander of the Portuguese conquest of Melaka"
+    },
+    {
+      "fr": "Un artiste de cinéma de Penang",
+      "en": "A film artist from Penang"
+    }
+  ],
+  "region-pahang-figures-3": [
+    {
+      "fr": "C’était son frère",
+      "en": "He was his brother"
+    },
+    {
+      "fr": "C’était son fils",
+      "en": "He was his son"
+    },
+    {
+      "fr": "C’était son grand-père",
+      "en": "He was his grandfather"
+    }
+  ],
+  "region-pahang-figures-4": [
+    {
+      "fr": "Chung Keng Quee",
+      "en": "Chung Keng Quee"
+    },
+    {
+      "fr": "Mahathir Mohamad",
+      "en": "Mahathir Mohamad"
+    },
+    {
+      "fr": "Tunku Abdul Rahman",
+      "en": "Tunku Abdul Rahman"
+    }
+  ],
+  "region-pahang-figures-5": [
+    {
+      "fr": "Mahathir Mohamad",
+      "en": "Mahathir Mohamad"
+    },
+    {
+      "fr": "Tunku Abdul Rahman",
+      "en": "Tunku Abdul Rahman"
+    },
+    {
+      "fr": "Tuanku Abdul Rahman",
+      "en": "Tuanku Abdul Rahman"
+    }
+  ],
+  "region-selangor-history-1": [
+    {
+      "fr": "L’or",
+      "en": "Gold"
+    },
+    {
+      "fr": "Le cuivre",
+      "en": "Copper"
+    },
+    {
+      "fr": "Le diamant",
+      "en": "Diamond"
+    }
+  ],
+  "region-selangor-history-2": [
+    {
+      "fr": "La guerre de Crimée",
+      "en": "The Crimean War"
+    },
+    {
+      "fr": "La révolte de Rundum",
+      "en": "The Rundum uprising"
+    },
+    {
+      "fr": "La bataille de Waterloo",
+      "en": "The Battle of Waterloo"
+    }
+  ],
+  "region-selangor-history-3": [
+    {
+      "fr": "Iskandar Puteri",
+      "en": "Iskandar Puteri"
+    },
+    {
+      "fr": "Muar",
+      "en": "Muar"
+    },
+    {
+      "fr": "Kuching",
+      "en": "Kuching"
+    }
+  ],
+  "region-selangor-history-4": [
+    {
+      "fr": "Elle devient un pays indépendant",
+      "en": "It became an independent country"
+    },
+    {
+      "fr": "Elle est transférée au Johor",
+      "en": "It was transferred to Johor"
+    },
+    {
+      "fr": "Elle devient la capitale du Sabah",
+      "en": "It became Sabah’s capital"
+    }
+  ],
+  "region-selangor-history-5": [
+    {
+      "fr": "Muar",
+      "en": "Muar"
+    },
+    {
+      "fr": "Kuching",
+      "en": "Kuching"
+    },
+    {
+      "fr": "Miri",
+      "en": "Miri"
+    }
+  ],
+  "region-selangor-nature-1": [
+    {
+      "fr": "Les libellules",
+      "en": "Dragonflies"
+    },
+    {
+      "fr": "Les papillons",
+      "en": "Butterflies"
+    },
+    {
+      "fr": "Les scarabées rhinocéros",
+      "en": "Rhinoceros beetles"
+    }
+  ],
+  "region-selangor-nature-2": [
+    {
+      "fr": "Des nasiques",
+      "en": "Proboscis monkeys"
+    },
+    {
+      "fr": "Des orangs-outans",
+      "en": "Orangutans"
+    },
+    {
+      "fr": "Des gibbons",
+      "en": "Gibbons"
+    }
+  ],
+  "region-selangor-nature-3": [
+    {
+      "fr": "Des glaciers et de la toundra",
+      "en": "Glaciers and tundra"
+    },
+    {
+      "fr": "Des dunes désertiques et des oasis",
+      "en": "Desert dunes and oases"
+    },
+    {
+      "fr": "Des forêts alpines enneigées",
+      "en": "Snowy alpine forests"
+    }
+  ],
+  "region-selangor-nature-4": [
+    {
+      "fr": "Des dunes de sable",
+      "en": "Sand dunes"
+    },
+    {
+      "fr": "Un lac glaciaire",
+      "en": "A glacial lake"
+    },
+    {
+      "fr": "Un volcan actif",
+      "en": "An active volcano"
+    }
+  ],
+  "region-selangor-nature-5": [
+    {
+      "fr": "L’Institut national du patrimoine",
+      "en": "The National Heritage Institute"
+    },
+    {
+      "fr": "L’Institut malaisien de recherche agricole (MARDI)",
+      "en": "The Malaysian Agricultural Research and Development Institute (MARDI)"
+    },
+    {
+      "fr": "L’Agence spatiale malaisienne",
+      "en": "The Malaysian Space Agency"
+    }
+  ],
+  "region-selangor-geography-1": [
+    {
+      "fr": "Détroit de Johor",
+      "en": "Johor Strait"
+    },
+    {
+      "fr": "Détroit de Singapour",
+      "en": "Singapore Strait"
+    },
+    {
+      "fr": "Détroit de Penang",
+      "en": "Penang Strait"
+    }
+  ],
+  "region-selangor-geography-2": [
+    {
+      "fr": "Port Dickson",
+      "en": "Port Dickson"
+    },
+    {
+      "fr": "Port de Kuantan",
+      "en": "Kuantan Port"
+    },
+    {
+      "fr": "Port de Penang",
+      "en": "Penang Port"
+    }
+  ],
+  "region-selangor-geography-3": [
+    {
+      "fr": "Vallée de Kinta",
+      "en": "Kinta Valley"
+    },
+    {
+      "fr": "Vallée de Bujang",
+      "en": "Bujang Valley"
+    },
+    {
+      "fr": "Vallée de Lenggong",
+      "en": "Lenggong Valley"
+    }
+  ],
+  "region-selangor-geography-4": [
+    {
+      "fr": "Butterworth",
+      "en": "Butterworth"
+    },
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    }
+  ],
+  "region-selangor-geography-5": [
+    {
+      "fr": "La côte sud",
+      "en": "The south coast"
+    },
+    {
+      "fr": "La côte est",
+      "en": "The east coast"
+    },
+    {
+      "fr": "La côte nord",
+      "en": "The north coast"
+    }
+  ],
+  "region-selangor-culture-1": [
+    {
+      "fr": "Royal FLORIA Putrajaya",
+      "en": "Royal FLORIA Putrajaya"
+    },
+    {
+      "fr": "Gawai Dayak",
+      "en": "Gawai Dayak"
+    },
+    {
+      "fr": "Kaamatan",
+      "en": "Kaamatan"
+    }
+  ],
+  "region-selangor-culture-2": [
+    {
+      "fr": "Les Iban",
+      "en": "The Iban"
+    },
+    {
+      "fr": "Les Bajau",
+      "en": "The Bajau"
+    },
+    {
+      "fr": "Les Bidayuh",
+      "en": "The Bidayuh"
+    }
+  ],
+  "region-selangor-culture-3": [
+    {
+      "fr": "Cendol",
+      "en": "Cendol"
+    },
+    {
+      "fr": "Mee rebus",
+      "en": "Mee rebus"
+    },
+    {
+      "fr": "Sarawak laksa",
+      "en": "Sarawak laksa"
+    }
+  ],
+  "region-selangor-culture-4": [
+    {
+      "fr": "Masjid Tuanku Mizan Zainal Abidin",
+      "en": "Masjid Tuanku Mizan Zainal Abidin"
+    },
+    {
+      "fr": "Masjid Jamek",
+      "en": "Masjid Jamek"
+    },
+    {
+      "fr": "Masjid Alwi",
+      "en": "Masjid Alwi"
+    }
+  ],
+  "region-selangor-culture-5": [
+    {
+      "fr": "Les descendants des colons portugais de Melaka",
+      "en": "The descendants of Portuguese settlers in Melaka"
+    },
+    {
+      "fr": "Les communautés d’expatriés européens",
+      "en": "European expatriate communities"
+    },
+    {
+      "fr": "Les anciens gouverneurs coloniaux",
+      "en": "Former colonial governors"
+    }
+  ],
+  "region-selangor-states-1": [
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    }
+  ],
+  "region-selangor-states-2": [
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    },
+    {
+      "fr": "Kuantan",
+      "en": "Kuantan"
+    }
+  ],
+  "region-selangor-states-3": [
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    },
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    }
+  ],
+  "region-selangor-states-4": [
+    {
+      "fr": "Sarawak",
+      "en": "Sarawak"
+    },
+    {
+      "fr": "Sabah",
+      "en": "Sabah"
+    },
+    {
+      "fr": "Perlis",
+      "en": "Perlis"
+    }
+  ],
+  "region-selangor-states-5": [
+    {
+      "fr": "Sabah",
+      "en": "Sabah"
+    },
+    {
+      "fr": "Perlis",
+      "en": "Perlis"
+    },
+    {
+      "fr": "Kedah",
+      "en": "Kedah"
+    }
+  ],
+  "region-selangor-figures-1": [
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    },
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    },
+    {
+      "fr": "George Wootten",
+      "en": "George Wootten"
+    }
+  ],
+  "region-selangor-figures-2": [
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    },
+    {
+      "fr": "George Wootten",
+      "en": "George Wootten"
+    },
+    {
+      "fr": "Masao Baba",
+      "en": "Masao Baba"
+    }
+  ],
+  "region-selangor-figures-3": [
+    {
+      "fr": "Un dirigeant du sultanat de Brunei",
+      "en": "A leader of the Brunei Sultanate"
+    },
+    {
+      "fr": "Un gouverneur portugais de Melaka",
+      "en": "A Portuguese governor of Melaka"
+    },
+    {
+      "fr": "Un commandant japonais de la Seconde Guerre mondiale",
+      "en": "A Japanese commander in the Second World War"
+    }
+  ],
+  "region-selangor-figures-4": [
+    {
+      "fr": "Masao Baba",
+      "en": "Masao Baba"
+    },
+    {
+      "fr": "Queen Victoria",
+      "en": "Queen Victoria"
+    },
+    {
+      "fr": "Dato’ Maharaja Lela",
+      "en": "Dato’ Maharaja Lela"
+    }
+  ],
+  "region-selangor-figures-5": [
+    {
+      "fr": "Un dirigeant du sultanat de Brunei",
+      "en": "A leader of the Brunei Sultanate"
+    },
+    {
+      "fr": "Un gouverneur portugais de Melaka",
+      "en": "A Portuguese governor of Melaka"
+    },
+    {
+      "fr": "Un commandant japonais de la Seconde Guerre mondiale",
+      "en": "A Japanese commander in the Second World War"
+    }
+  ],
+  "region-negeri-sembilan-history-1": [
+    {
+      "fr": "De Java, en Indonésie",
+      "en": "Java, Indonesia"
+    },
+    {
+      "fr": "De Luzon, aux Philippines",
+      "en": "Luzon, the Philippines"
+    },
+    {
+      "fr": "De Hokkaido, au Japon",
+      "en": "Hokkaido, Japan"
+    }
+  ],
+  "region-negeri-sembilan-history-2": [
+    {
+      "fr": "James Brooke",
+      "en": "James Brooke"
+    },
+    {
+      "fr": "Charles Brooke",
+      "en": "Charles Brooke"
+    },
+    {
+      "fr": "P. Ramlee",
+      "en": "P. Ramlee"
+    }
+  ],
+  "region-negeri-sembilan-history-3": [
+    {
+      "fr": "Le commerce des épices",
+      "en": "Spice trading"
+    },
+    {
+      "fr": "La construction navale",
+      "en": "Shipbuilding"
+    },
+    {
+      "fr": "L’extraction du pétrole",
+      "en": "Oil extraction"
+    }
+  ],
+  "region-negeri-sembilan-history-4": [
+    {
+      "fr": "Iskandar Puteri",
+      "en": "Iskandar Puteri"
+    },
+    {
+      "fr": "Muar",
+      "en": "Muar"
+    },
+    {
+      "fr": "Kuching",
+      "en": "Kuching"
+    }
+  ],
+  "region-negeri-sembilan-history-5": [
+    {
+      "fr": "Une gare ferroviaire",
+      "en": "A railway station"
+    },
+    {
+      "fr": "Un entrepôt commercial",
+      "en": "A trading warehouse"
+    },
+    {
+      "fr": "Une caserne militaire",
+      "en": "A military barracks"
+    }
+  ],
+  "region-negeri-sembilan-nature-1": [
+    {
+      "fr": "Gunung Datuk",
+      "en": "Gunung Datuk"
+    },
+    {
+      "fr": "Gunung Ledang",
+      "en": "Gunung Ledang"
+    },
+    {
+      "fr": "Mount Kinabalu",
+      "en": "Mount Kinabalu"
+    }
+  ],
+  "region-negeri-sembilan-nature-2": [
+    {
+      "fr": "Gunung Ledang",
+      "en": "Gunung Ledang"
+    },
+    {
+      "fr": "Mount Kinabalu",
+      "en": "Mount Kinabalu"
+    },
+    {
+      "fr": "Gunung Mulu",
+      "en": "Gunung Mulu"
+    }
+  ],
+  "region-negeri-sembilan-nature-3": [
+    {
+      "fr": "Une forêt boréale",
+      "en": "Boreal forest"
+    },
+    {
+      "fr": "Un désert chaud",
+      "en": "Hot desert"
+    },
+    {
+      "fr": "Une toundra arctique",
+      "en": "Arctic tundra"
+    }
+  ],
+  "region-negeri-sembilan-nature-4": [
+    {
+      "fr": "Royal Belum",
+      "en": "Royal Belum"
+    },
+    {
+      "fr": "Ulu Muda",
+      "en": "Ulu Muda"
+    },
+    {
+      "fr": "Pasoh",
+      "en": "Pasoh"
+    }
+  ],
+  "region-negeri-sembilan-nature-5": [
+    {
+      "fr": "Une plage de sable et un récif",
+      "en": "A sandy beach and reef"
+    },
+    {
+      "fr": "Un désert et une oasis",
+      "en": "A desert and oasis"
+    },
+    {
+      "fr": "Une station de ski et un glacier",
+      "en": "A ski resort and glacier"
+    }
+  ],
+  "region-negeri-sembilan-geography-1": [
+    {
+      "fr": "Détroit de Johor",
+      "en": "Johor Strait"
+    },
+    {
+      "fr": "Détroit de Singapour",
+      "en": "Singapore Strait"
+    },
+    {
+      "fr": "Détroit de Penang",
+      "en": "Penang Strait"
+    }
+  ],
+  "region-negeri-sembilan-geography-2": [
+    {
+      "fr": "Sur une île au large",
+      "en": "On an offshore island"
+    },
+    {
+      "fr": "Sur le littoral",
+      "en": "On the coast"
+    },
+    {
+      "fr": "Au milieu de la mer",
+      "en": "In the open sea"
+    }
+  ],
+  "region-negeri-sembilan-geography-3": [
+    {
+      "fr": "George Town",
+      "en": "George Town"
+    },
+    {
+      "fr": "Butterworth",
+      "en": "Butterworth"
+    },
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    }
+  ],
+  "region-negeri-sembilan-geography-4": [
+    {
+      "fr": "Selangor",
+      "en": "Selangor"
+    },
+    {
+      "fr": "Negeri Sembilan",
+      "en": "Negeri Sembilan"
+    },
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    }
+  ],
+  "region-negeri-sembilan-geography-5": [
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    }
+  ],
+  "region-negeri-sembilan-culture-1": [
+    {
+      "fr": "L’Adat Temenggung",
+      "en": "Adat Temenggung"
+    },
+    {
+      "fr": "Le système kangchu",
+      "en": "The kangchu system"
+    },
+    {
+      "fr": "Le système des Rajahs blancs",
+      "en": "The White Rajah system"
+    }
+  ],
+  "region-negeri-sembilan-culture-2": [
+    {
+      "fr": "La filiation et tous les biens passent uniquement par le père",
+      "en": "Descent and all property follow only the father’s line"
+    },
+    {
+      "fr": "Les biens coutumiers sont distribués par tirage au sort",
+      "en": "Customary property is distributed by drawing lots"
+    },
+    {
+      "fr": "Tous les biens coutumiers sont automatiquement vendus",
+      "en": "All customary property is automatically sold"
+    }
+  ],
+  "region-negeri-sembilan-culture-3": [
+    {
+      "fr": "Des ailes de calao",
+      "en": "Hornbill wings"
+    },
+    {
+      "fr": "Des vagues de la mer",
+      "en": "Sea waves"
+    },
+    {
+      "fr": "Des écailles de poisson",
+      "en": "Fish scales"
+    }
+  ],
+  "region-negeri-sembilan-culture-4": [
+    {
+      "fr": "Keropok lekor",
+      "en": "Keropok lekor"
+    },
+    {
+      "fr": "Satay",
+      "en": "Satay"
+    },
+    {
+      "fr": "Cendol",
+      "en": "Cendol"
+    }
+  ],
+  "region-negeri-sembilan-culture-5": [
+    {
+      "fr": "Un officier de marine britannique",
+      "en": "A British naval officer"
+    },
+    {
+      "fr": "Un titre réservé au Premier ministre fédéral",
+      "en": "A title reserved for the federal prime minister"
+    },
+    {
+      "fr": "Un marchand portugais de Melaka",
+      "en": "A Portuguese merchant in Melaka"
+    }
+  ],
+  "region-negeri-sembilan-states-1": [
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    }
+  ],
+  "region-negeri-sembilan-states-2": [
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    },
+    {
+      "fr": "Kuantan",
+      "en": "Kuantan"
+    }
+  ],
+  "region-negeri-sembilan-states-3": [
+    {
+      "fr": "Trois États",
+      "en": "Three states"
+    },
+    {
+      "fr": "Cinq États",
+      "en": "Five states"
+    },
+    {
+      "fr": "Sept États",
+      "en": "Seven states"
+    }
+  ],
+  "region-negeri-sembilan-states-4": [
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Sultan",
+      "en": "Sultan"
+    }
+  ],
+  "region-negeri-sembilan-states-5": [
+    {
+      "fr": "Le Premier ministre seul",
+      "en": "The prime minister alone"
+    },
+    {
+      "fr": "Les gouverneurs des territoires fédéraux",
+      "en": "The governors of the federal territories"
+    },
+    {
+      "fr": "Le gouverneur de Penang",
+      "en": "The governor of Penang"
+    }
+  ],
+  "region-negeri-sembilan-figures-1": [
+    {
+      "fr": "Un gouverneur néerlandais de Melaka",
+      "en": "A Dutch governor of Melaka"
+    },
+    {
+      "fr": "Un Rajah blanc du Sarawak",
+      "en": "A White Rajah of Sarawak"
+    },
+    {
+      "fr": "Un commandant japonais de Labuan",
+      "en": "A Japanese commander in Labuan"
+    }
+  ],
+  "region-negeri-sembilan-figures-2": [
+    {
+      "fr": "Pour la conception des tours Petronas",
+      "en": "For designing the Petronas Towers"
+    },
+    {
+      "fr": "Pour la fondation de George Town",
+      "en": "For founding George Town"
+    },
+    {
+      "fr": "Pour la conquête portugaise de Melaka",
+      "en": "For the Portuguese conquest of Melaka"
+    }
+  ],
+  "region-negeri-sembilan-figures-3": [
+    {
+      "fr": "Sultan Mizan Zainal Abidin",
+      "en": "Sultan Mizan Zainal Abidin"
+    },
+    {
+      "fr": "Sultan Ahmad Al-Mu’adzam Shah",
+      "en": "Sultan Ahmad Al-Mu’adzam Shah"
+    },
+    {
+      "fr": "Sultan Salahuddin Abdul Aziz Shah",
+      "en": "Sultan Salahuddin Abdul Aziz Shah"
+    }
+  ],
+  "region-negeri-sembilan-figures-4": [
+    {
+      "fr": "Sultan Mizan Zainal Abidin",
+      "en": "Sultan Mizan Zainal Abidin"
+    },
+    {
+      "fr": "Sultan Ahmad Al-Mu’adzam Shah",
+      "en": "Sultan Ahmad Al-Mu’adzam Shah"
+    },
+    {
+      "fr": "Sultan Salahuddin Abdul Aziz Shah",
+      "en": "Sultan Salahuddin Abdul Aziz Shah"
+    }
+  ],
+  "region-negeri-sembilan-figures-5": [
+    {
+      "fr": "Un gouverneur britannique de Labuan",
+      "en": "A British governor of Labuan"
+    },
+    {
+      "fr": "Un amiral chinois",
+      "en": "A Chinese admiral"
+    },
+    {
+      "fr": "Un commandant portugais",
+      "en": "A Portuguese commander"
+    }
+  ],
+  "region-melaka-history-1": [
+    {
+      "fr": "Tuanku Muhammad",
+      "en": "Tuanku Muhammad"
+    },
+    {
+      "fr": "Zheng He",
+      "en": "Zheng He"
+    },
+    {
+      "fr": "Afonso de Albuquerque",
+      "en": "Afonso de Albuquerque"
+    }
+  ],
+  "region-melaka-history-2": [
+    {
+      "fr": "Singapour",
+      "en": "Singapore"
+    },
+    {
+      "fr": "Brunei",
+      "en": "Brunei"
+    },
+    {
+      "fr": "Royaume-Uni",
+      "en": "United Kingdom"
+    }
+  ],
+  "region-melaka-history-3": [
+    {
+      "fr": "Brunei",
+      "en": "Brunei"
+    },
+    {
+      "fr": "Portugal",
+      "en": "Portugal"
+    },
+    {
+      "fr": "Royaume-Uni",
+      "en": "United Kingdom"
+    }
+  ],
+  "region-melaka-history-4": [
+    {
+      "fr": "Pangkor Treaty",
+      "en": "Pangkor Treaty"
+    },
+    {
+      "fr": "Malaysia Agreement",
+      "en": "Malaysia Agreement"
+    },
+    {
+      "fr": "Anglo-Siamese Treaty",
+      "en": "Anglo-Siamese Treaty"
+    }
+  ],
+  "region-melaka-history-5": [
+    {
+      "fr": "1846",
+      "en": "1846"
+    },
+    {
+      "fr": "1857",
+      "en": "1857"
+    },
+    {
+      "fr": "1874",
+      "en": "1874"
+    }
+  ],
+  "region-melaka-nature-1": [
+    {
+      "fr": "Rivière Terengganu",
+      "en": "Terengganu River"
+    },
+    {
+      "fr": "Rivière Klang",
+      "en": "Klang River"
+    },
+    {
+      "fr": "Rivière Perak",
+      "en": "Perak River"
+    }
+  ],
+  "region-melaka-nature-2": [
+    {
+      "fr": "Une forêt boréale",
+      "en": "Boreal forest"
+    },
+    {
+      "fr": "Une toundra",
+      "en": "Tundra"
+    },
+    {
+      "fr": "Une forêt alpine enneigée",
+      "en": "Snowy alpine forest"
+    }
+  ],
+  "region-melaka-nature-3": [
+    {
+      "fr": "Des pingouins",
+      "en": "Penguins"
+    },
+    {
+      "fr": "Des autruches",
+      "en": "Ostriches"
+    },
+    {
+      "fr": "Des émeus",
+      "en": "Emus"
+    }
+  ],
+  "region-melaka-nature-4": [
+    {
+      "fr": "Le cocotier",
+      "en": "The coconut palm"
+    },
+    {
+      "fr": "L’hévéa",
+      "en": "The rubber tree"
+    },
+    {
+      "fr": "Le teck",
+      "en": "Teak"
+    }
+  ],
+  "region-melaka-nature-5": [
+    {
+      "fr": "Sipadan",
+      "en": "Sipadan"
+    },
+    {
+      "fr": "Pangkor",
+      "en": "Pangkor"
+    },
+    {
+      "fr": "Pulau Redang",
+      "en": "Pulau Redang"
+    }
+  ],
+  "region-melaka-geography-1": [
+    {
+      "fr": "Détroit de Johor",
+      "en": "Johor Strait"
+    },
+    {
+      "fr": "Détroit de Singapour",
+      "en": "Singapore Strait"
+    },
+    {
+      "fr": "Détroit de Penang",
+      "en": "Penang Strait"
+    }
+  ],
+  "region-melaka-geography-2": [
+    {
+      "fr": "La côte sud",
+      "en": "The south coast"
+    },
+    {
+      "fr": "La côte est",
+      "en": "The east coast"
+    },
+    {
+      "fr": "La côte nord",
+      "en": "The north coast"
+    }
+  ],
+  "region-melaka-geography-3": [
+    {
+      "fr": "Le Kedah et le Perak",
+      "en": "Kedah and Perak"
+    },
+    {
+      "fr": "Le Kelantan et le Terengganu",
+      "en": "Kelantan and Terengganu"
+    },
+    {
+      "fr": "Le Sabah et le Sarawak",
+      "en": "Sabah and Sarawak"
+    }
+  ],
+  "region-melaka-geography-4": [
+    {
+      "fr": "Sur Bornéo",
+      "en": "On Borneo"
+    },
+    {
+      "fr": "Sur Sumatra",
+      "en": "On Sumatra"
+    },
+    {
+      "fr": "Sur Java",
+      "en": "On Java"
+    }
+  ],
+  "region-melaka-geography-5": [
+    {
+      "fr": "Non, il appartient au Sabah",
+      "en": "No, it belongs to Sabah"
+    },
+    {
+      "fr": "Non, il appartient à Penang",
+      "en": "No, it belongs to Penang"
+    },
+    {
+      "fr": "Non, il appartient au Brunei",
+      "en": "No, it belongs to Brunei"
+    }
+  ],
+  "region-melaka-culture-1": [
+    {
+      "fr": "La culture minangkabau",
+      "en": "Minangkabau culture"
+    },
+    {
+      "fr": "La culture iban",
+      "en": "Iban culture"
+    },
+    {
+      "fr": "La culture kadazandusun",
+      "en": "Kadazandusun culture"
+    }
+  ],
+  "region-melaka-culture-2": [
+    {
+      "fr": "Le mandarin",
+      "en": "Mandarin"
+    },
+    {
+      "fr": "Le tamoul",
+      "en": "Tamil"
+    },
+    {
+      "fr": "Le jawi",
+      "en": "Jawi"
+    }
+  ],
+  "region-melaka-culture-3": [
+    {
+      "fr": "Un ancien palais royal",
+      "en": "A former royal palace"
+    },
+    {
+      "fr": "Une réserve de mangrove",
+      "en": "A mangrove reserve"
+    },
+    {
+      "fr": "Un port pétrolier",
+      "en": "An oil port"
+    }
+  ],
+  "region-melaka-culture-4": [
+    {
+      "fr": "Roti canai",
+      "en": "Roti canai"
+    },
+    {
+      "fr": "Laksa Perlis",
+      "en": "Laksa Perlis"
+    },
+    {
+      "fr": "Char kuey teow",
+      "en": "Char kuey teow"
+    }
+  ],
+  "region-melaka-culture-5": [
+    {
+      "fr": "Le fort Cornwallis",
+      "en": "Fort Cornwallis"
+    },
+    {
+      "fr": "L’Istana Kenangan",
+      "en": "Istana Kenangan"
+    },
+    {
+      "fr": "La mosquée Putra",
+      "en": "Putra Mosque"
+    }
+  ],
+  "region-melaka-states-1": [
+    {
+      "fr": "Arau",
+      "en": "Arau"
+    },
+    {
+      "fr": "Alor Setar",
+      "en": "Alor Setar"
+    },
+    {
+      "fr": "George Town",
+      "en": "George Town"
+    }
+  ],
+  "region-melaka-states-2": [
+    {
+      "fr": "Sultan",
+      "en": "Sultan"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-melaka-states-3": [
+    {
+      "fr": "Klang, Petaling et Sepang",
+      "en": "Klang, Petaling and Sepang"
+    },
+    {
+      "fr": "Kota Bharu, Tumpat et Gua Musang",
+      "en": "Kota Bharu, Tumpat and Gua Musang"
+    },
+    {
+      "fr": "Kuching, Sibu et Miri",
+      "en": "Kuching, Sibu and Miri"
+    }
+  ],
+  "region-melaka-states-4": [
+    {
+      "fr": "Butterworth",
+      "en": "Butterworth"
+    },
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    }
+  ],
+  "region-melaka-states-5": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-melaka-figures-1": [
+    {
+      "fr": "Un gouverneur britannique de Penang",
+      "en": "A British governor of Penang"
+    },
+    {
+      "fr": "Un amiral chinois de la dynastie Ming",
+      "en": "A Chinese admiral of the Ming dynasty"
+    },
+    {
+      "fr": "Un Rajah blanc du Sarawak",
+      "en": "A White Rajah of Sarawak"
+    }
+  ],
+  "region-melaka-figures-2": [
+    {
+      "fr": "Francis Light",
+      "en": "Francis Light"
+    },
+    {
+      "fr": "James Brooke",
+      "en": "James Brooke"
+    },
+    {
+      "fr": "Charles Brooke",
+      "en": "Charles Brooke"
+    }
+  ],
+  "region-melaka-figures-3": [
+    {
+      "fr": "James Brooke",
+      "en": "James Brooke"
+    },
+    {
+      "fr": "Charles Brooke",
+      "en": "Charles Brooke"
+    },
+    {
+      "fr": "P. Ramlee",
+      "en": "P. Ramlee"
+    }
+  ],
+  "region-melaka-figures-4": [
+    {
+      "fr": "Charles Brooke",
+      "en": "Charles Brooke"
+    },
+    {
+      "fr": "P. Ramlee",
+      "en": "P. Ramlee"
+    },
+    {
+      "fr": "Sun Yat-sen",
+      "en": "Sun Yat-sen"
+    }
+  ],
+  "region-melaka-figures-5": [
+    {
+      "fr": "P. Ramlee",
+      "en": "P. Ramlee"
+    },
+    {
+      "fr": "Sun Yat-sen",
+      "en": "Sun Yat-sen"
+    },
+    {
+      "fr": "Cheong Fatt Tze",
+      "en": "Cheong Fatt Tze"
+    }
+  ],
+  "region-johor-history-1": [
+    {
+      "fr": "Le sultanat de Brunei",
+      "en": "The Brunei Sultanate"
+    },
+    {
+      "fr": "Le royaume de Kedah",
+      "en": "The Kingdom of Kedah"
+    },
+    {
+      "fr": "Le royaume Brooke du Sarawak",
+      "en": "The Brooke kingdom of Sarawak"
+    }
+  ],
+  "region-johor-history-2": [
+    {
+      "fr": "Cheong Fatt Tze",
+      "en": "Cheong Fatt Tze"
+    },
+    {
+      "fr": "Chung Keng Quee",
+      "en": "Chung Keng Quee"
+    },
+    {
+      "fr": "Mahathir Mohamad",
+      "en": "Mahathir Mohamad"
+    }
+  ],
+  "region-johor-history-3": [
+    {
+      "fr": "Le système des Rajahs blancs",
+      "en": "The White Rajah system"
+    },
+    {
+      "fr": "Le système des plantations de thé des Cameron Highlands",
+      "en": "The Cameron Highlands tea plantation system"
+    },
+    {
+      "fr": "Le système de construction des candi",
+      "en": "The candi construction system"
+    }
+  ],
+  "region-johor-history-4": [
+    {
+      "fr": "Putra Bridge",
+      "en": "Putra Bridge"
+    },
+    {
+      "fr": "Penang Bridge",
+      "en": "Penang Bridge"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah Bridge",
+      "en": "Sultan Abdul Halim Mu’adzam Shah Bridge"
+    }
+  ],
+  "region-johor-history-5": [
+    {
+      "fr": "Iskandar Puteri",
+      "en": "Iskandar Puteri"
+    },
+    {
+      "fr": "Muar",
+      "en": "Muar"
+    },
+    {
+      "fr": "Kuching",
+      "en": "Kuching"
+    }
+  ],
+  "region-johor-nature-1": [
+    {
+      "fr": "Tunku Abdul Rahman Park",
+      "en": "Tunku Abdul Rahman Park"
+    },
+    {
+      "fr": "KL Forest Eco Park",
+      "en": "KL Forest Eco Park"
+    },
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    }
+  ],
+  "region-johor-nature-2": [
+    {
+      "fr": "Tanjung Tuan",
+      "en": "Tanjung Tuan"
+    },
+    {
+      "fr": "Tanjung Simpang Mengayau",
+      "en": "Tanjung Simpang Mengayau"
+    },
+    {
+      "fr": "Tanjung Rhu",
+      "en": "Tanjung Rhu"
+    }
+  ],
+  "region-johor-nature-3": [
+    {
+      "fr": "Une forêt alpine",
+      "en": "Alpine forest"
+    },
+    {
+      "fr": "Une steppe aride",
+      "en": "Arid steppe"
+    },
+    {
+      "fr": "Une toundra",
+      "en": "Tundra"
+    }
+  ],
+  "region-johor-nature-4": [
+    {
+      "fr": "Gunung Angsi",
+      "en": "Gunung Angsi"
+    },
+    {
+      "fr": "Gunung Datuk",
+      "en": "Gunung Datuk"
+    },
+    {
+      "fr": "Mount Kinabalu",
+      "en": "Mount Kinabalu"
+    }
+  ],
+  "region-johor-nature-5": [
+    {
+      "fr": "Le parc Tunku Abdul Rahman",
+      "en": "Tunku Abdul Rahman Park"
+    },
+    {
+      "fr": "Le parc marin de Labuan",
+      "en": "Labuan Marine Park"
+    },
+    {
+      "fr": "Le parc marin de Tun Sakaran",
+      "en": "Tun Sakaran Marine Park"
+    }
+  ],
+  "region-johor-geography-1": [
+    {
+      "fr": "Royaume-Uni",
+      "en": "United Kingdom"
+    },
+    {
+      "fr": "Pays-Bas",
+      "en": "Netherlands"
+    },
+    {
+      "fr": "Japon",
+      "en": "Japan"
+    }
+  ],
+  "region-johor-geography-2": [
+    {
+      "fr": "Détroit de Penang",
+      "en": "Penang Strait"
+    },
+    {
+      "fr": "Détroit de Singapour",
+      "en": "Singapore Strait"
+    },
+    {
+      "fr": "Détroit de Malacca",
+      "en": "Strait of Malacca"
+    }
+  ],
+  "region-johor-geography-3": [
+    {
+      "fr": "Le Kedah, le Perlis et Penang",
+      "en": "Kedah, Perlis and Penang"
+    },
+    {
+      "fr": "Le Kelantan, le Terengganu et le Perak",
+      "en": "Kelantan, Terengganu and Perak"
+    },
+    {
+      "fr": "Le Selangor, le Perak et le Kedah",
+      "en": "Selangor, Perak and Kedah"
+    }
+  ],
+  "region-johor-geography-4": [
+    {
+      "fr": "La côte ouest",
+      "en": "The west coast"
+    },
+    {
+      "fr": "La côte nord",
+      "en": "The north coast"
+    },
+    {
+      "fr": "La côte sud",
+      "en": "The south coast"
+    }
+  ],
+  "region-johor-geography-5": [
+    {
+      "fr": "À l’est",
+      "en": "East"
+    },
+    {
+      "fr": "À l’ouest",
+      "en": "West"
+    },
+    {
+      "fr": "Au nord",
+      "en": "North"
+    }
+  ],
+  "region-johor-culture-1": [
+    {
+      "fr": "Mak yong",
+      "en": "Mak yong"
+    },
+    {
+      "fr": "Joget",
+      "en": "Joget"
+    },
+    {
+      "fr": "Mek Mulung",
+      "en": "Mek Mulung"
+    }
+  ],
+  "region-johor-culture-2": [
+    {
+      "fr": "Elle utilise du riz gluant avec du bœuf",
+      "en": "It uses glutinous rice with beef"
+    },
+    {
+      "fr": "Elle utilise des pommes de terre à la place des nouilles",
+      "en": "It uses potatoes instead of noodles"
+    },
+    {
+      "fr": "Elle est servie uniquement comme un dessert sucré",
+      "en": "It is served only as a sweet dessert"
+    }
+  ],
+  "region-johor-culture-3": [
+    {
+      "fr": "Une technique de teinture à la cire",
+      "en": "A wax-resist dyeing technique"
+    },
+    {
+      "fr": "Une compétition de toupies",
+      "en": "A spinning-top competition"
+    },
+    {
+      "fr": "Un ensemble de gongs royaux",
+      "en": "An ensemble of royal gongs"
+    }
+  ],
+  "region-johor-culture-4": [
+    {
+      "fr": "Nasi lemak",
+      "en": "Nasi lemak"
+    },
+    {
+      "fr": "Roti canai",
+      "en": "Roti canai"
+    },
+    {
+      "fr": "Laksa Perlis",
+      "en": "Laksa Perlis"
+    }
+  ],
+  "region-johor-culture-5": [
+    {
+      "fr": "Han Jiang Temple",
+      "en": "Han Jiang Temple"
+    },
+    {
+      "fr": "Kek Lok Si",
+      "en": "Kek Lok Si"
+    },
+    {
+      "fr": "Khoo Kongsi",
+      "en": "Khoo Kongsi"
+    }
+  ],
+  "region-johor-states-1": [
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    }
+  ],
+  "region-johor-states-2": [
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    }
+  ],
+  "region-johor-states-3": [
+    {
+      "fr": "Yang di-Pertua Negeri",
+      "en": "Yang di-Pertua Negeri"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-johor-states-4": [
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    },
+    {
+      "fr": "Kuantan",
+      "en": "Kuantan"
+    },
+    {
+      "fr": "Pekan",
+      "en": "Pekan"
+    }
+  ],
+  "region-johor-states-5": [
+    {
+      "fr": "Sarawak",
+      "en": "Sarawak"
+    },
+    {
+      "fr": "Sabah",
+      "en": "Sabah"
+    },
+    {
+      "fr": "Perlis",
+      "en": "Perlis"
+    }
+  ],
+  "region-johor-figures-1": [
+    {
+      "fr": "Un gouverneur britannique du Bornéo du Nord",
+      "en": "A British governor of North Borneo"
+    },
+    {
+      "fr": "Un architecte des tours Petronas",
+      "en": "An architect of the Petronas Towers"
+    },
+    {
+      "fr": "Un amiral chinois en visite à Melaka",
+      "en": "A Chinese admiral visiting Melaka"
+    }
+  ],
+  "region-johor-figures-2": [
+    {
+      "fr": "Sultan Salahuddin Abdul Aziz Shah",
+      "en": "Sultan Salahuddin Abdul Aziz Shah"
+    },
+    {
+      "fr": "Sultan Abdul Samad",
+      "en": "Sultan Abdul Samad"
+    },
+    {
+      "fr": "Raja Abdullah",
+      "en": "Raja Abdullah"
+    }
+  ],
+  "region-johor-figures-3": [
+    {
+      "fr": "Sultan Abdul Samad",
+      "en": "Sultan Abdul Samad"
+    },
+    {
+      "fr": "Raja Abdullah",
+      "en": "Raja Abdullah"
+    },
+    {
+      "fr": "Tuanku Muhammad",
+      "en": "Tuanku Muhammad"
+    }
+  ],
+  "region-johor-figures-4": [
+    {
+      "fr": "Raja Abdullah",
+      "en": "Raja Abdullah"
+    },
+    {
+      "fr": "Tuanku Muhammad",
+      "en": "Tuanku Muhammad"
+    },
+    {
+      "fr": "Parameswara",
+      "en": "Parameswara"
+    }
+  ],
+  "region-johor-figures-5": [
+    {
+      "fr": "Le premier Rajah blanc du Sarawak",
+      "en": "The first White Rajah of Sarawak"
+    },
+    {
+      "fr": "Le premier résident britannique au Perak",
+      "en": "The first British Resident in Perak"
+    },
+    {
+      "fr": "Le commandant portugais de Melaka en 1511",
+      "en": "The Portuguese commander in Melaka in 1511"
+    }
+  ],
+  "region-sarawak-history-1": [
+    {
+      "fr": "La dynastie des Ming",
+      "en": "The Ming dynasty"
+    },
+    {
+      "fr": "La dynastie des Tudor",
+      "en": "The Tudor dynasty"
+    },
+    {
+      "fr": "La dynastie des Habsbourg",
+      "en": "The Habsburg dynasty"
+    }
+  ],
+  "region-sarawak-history-2": [
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    },
+    {
+      "fr": "Sultan Abu Bakar",
+      "en": "Sultan Abu Bakar"
+    },
+    {
+      "fr": "Sultan Abdullah",
+      "en": "Sultan Abdullah"
+    }
+  ],
+  "region-sarawak-history-3": [
+    {
+      "fr": "1843",
+      "en": "1843"
+    },
+    {
+      "fr": "1846",
+      "en": "1846"
+    },
+    {
+      "fr": "1857",
+      "en": "1857"
+    }
+  ],
+  "region-sarawak-history-4": [
+    {
+      "fr": "L’extraction du diamant",
+      "en": "Diamond mining"
+    },
+    {
+      "fr": "La production de thé",
+      "en": "Tea production"
+    },
+    {
+      "fr": "La récolte de safran",
+      "en": "Saffron harvesting"
+    }
+  ],
+  "region-sarawak-history-5": [
+    {
+      "fr": "Elles abritent le premier parlement malaisien",
+      "en": "They house Malaysia’s first parliament"
+    },
+    {
+      "fr": "Elles renferment un fort portugais",
+      "en": "They contain a Portuguese fort"
+    },
+    {
+      "fr": "Elles marquent une frontière coloniale de 1824",
+      "en": "They mark an 1824 colonial border"
+    }
+  ],
+  "region-sarawak-nature-1": [
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    },
+    {
+      "fr": "Kepong Metropolitan Park",
+      "en": "Kepong Metropolitan Park"
+    },
+    {
+      "fr": "Taman Cabaran",
+      "en": "Taman Cabaran"
+    }
+  ],
+  "region-sarawak-nature-2": [
+    {
+      "fr": "Le gibbon",
+      "en": "The gibbon"
+    },
+    {
+      "fr": "L’orang-outan",
+      "en": "The orangutan"
+    },
+    {
+      "fr": "Le langur argenté",
+      "en": "The silvered leaf monkey"
+    }
+  ],
+  "region-sarawak-nature-3": [
+    {
+      "fr": "Le nasique",
+      "en": "The proboscis monkey"
+    },
+    {
+      "fr": "Le macaque",
+      "en": "The macaque"
+    },
+    {
+      "fr": "Le gibbon",
+      "en": "The gibbon"
+    }
+  ],
+  "region-sarawak-nature-4": [
+    {
+      "fr": "Le paon",
+      "en": "The peacock"
+    },
+    {
+      "fr": "Le flamant rose",
+      "en": "The flamingo"
+    },
+    {
+      "fr": "L’autruche",
+      "en": "The ostrich"
+    }
+  ],
+  "region-sarawak-nature-5": [
+    {
+      "fr": "Les récifs coralliens",
+      "en": "The coral reefs"
+    },
+    {
+      "fr": "Les terriers sous la plage",
+      "en": "The burrows under the beach"
+    },
+    {
+      "fr": "Les glaciers",
+      "en": "The glaciers"
+    }
+  ],
+  "region-sarawak-geography-1": [
+    {
+      "fr": "Sumatra",
+      "en": "Sumatra"
+    },
+    {
+      "fr": "Java",
+      "en": "Java"
+    },
+    {
+      "fr": "La péninsule malaise",
+      "en": "The Malay Peninsula"
+    }
+  ],
+  "region-sarawak-geography-2": [
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    },
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    },
+    {
+      "fr": "Sabah",
+      "en": "Sabah"
+    }
+  ],
+  "region-sarawak-geography-3": [
+    {
+      "fr": "Rivière Kelantan",
+      "en": "Kelantan River"
+    },
+    {
+      "fr": "Rivière Pahang",
+      "en": "Pahang River"
+    },
+    {
+      "fr": "Rivière Terengganu",
+      "en": "Terengganu River"
+    }
+  ],
+  "region-sarawak-geography-4": [
+    {
+      "fr": "Papouasie",
+      "en": "Papua"
+    },
+    {
+      "fr": "Sulawesi",
+      "en": "Sulawesi"
+    },
+    {
+      "fr": "Java",
+      "en": "Java"
+    }
+  ],
+  "region-sarawak-geography-5": [
+    {
+      "fr": "Thaïlande",
+      "en": "Thailand"
+    },
+    {
+      "fr": "Indonésie",
+      "en": "Indonesia"
+    },
+    {
+      "fr": "Singapour",
+      "en": "Singapore"
+    }
+  ],
+  "region-sarawak-culture-1": [
+    {
+      "fr": "Un palais réservé à un seul souverain",
+      "en": "A palace reserved for one ruler"
+    },
+    {
+      "fr": "Une tour de défense coloniale",
+      "en": "A colonial defence tower"
+    },
+    {
+      "fr": "Un bateau de transport fluvial",
+      "en": "A river transport boat"
+    }
+  ],
+  "region-sarawak-culture-2": [
+    {
+      "fr": "Hari Raya Aidilfitri",
+      "en": "Hari Raya Aidilfitri"
+    },
+    {
+      "fr": "Deepavali",
+      "en": "Deepavali"
+    },
+    {
+      "fr": "Royal FLORIA Putrajaya",
+      "en": "Royal FLORIA Putrajaya"
+    }
+  ],
+  "region-sarawak-culture-3": [
+    {
+      "fr": "Un instrument à percussion en métal",
+      "en": "A metal percussion instrument"
+    },
+    {
+      "fr": "Un orgue à bouche en bambou",
+      "en": "A bamboo mouth organ"
+    },
+    {
+      "fr": "Une flûte traversière en métal",
+      "en": "A metal transverse flute"
+    }
+  ],
+  "region-sarawak-culture-4": [
+    {
+      "fr": "Laksa Perlis",
+      "en": "Laksa Perlis"
+    },
+    {
+      "fr": "Char kuey teow",
+      "en": "Char kuey teow"
+    },
+    {
+      "fr": "Keropok lekor",
+      "en": "Keropok lekor"
+    }
+  ],
+  "region-sarawak-culture-5": [
+    {
+      "fr": "Une soupe de nouilles au poisson",
+      "en": "A fish noodle soup"
+    },
+    {
+      "fr": "Un riz cuit dans le bambou",
+      "en": "Rice cooked in bamboo"
+    },
+    {
+      "fr": "Une pâte de durian fermenté",
+      "en": "A fermented durian paste"
+    }
+  ],
+  "region-sarawak-states-1": [
+    {
+      "fr": "Pekan",
+      "en": "Pekan"
+    },
+    {
+      "fr": "Shah Alam",
+      "en": "Shah Alam"
+    },
+    {
+      "fr": "Klang",
+      "en": "Klang"
+    }
+  ],
+  "region-sarawak-states-2": [
+    {
+      "fr": "Sultan du Sarawak",
+      "en": "Sultan of Sarawak"
+    },
+    {
+      "fr": "Président de la Malaisie",
+      "en": "President of Malaysia"
+    },
+    {
+      "fr": "Raja de Bornéo",
+      "en": "Raja of Borneo"
+    }
+  ],
+  "region-sarawak-states-3": [
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    },
+    {
+      "fr": "Sultan",
+      "en": "Sultan"
+    }
+  ],
+  "region-sarawak-states-4": [
+    {
+      "fr": "Seremban",
+      "en": "Seremban"
+    },
+    {
+      "fr": "Seri Menanti",
+      "en": "Seri Menanti"
+    },
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    }
+  ],
+  "region-sarawak-states-5": [
+    {
+      "fr": "Seri Menanti",
+      "en": "Seri Menanti"
+    },
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    },
+    {
+      "fr": "Ayer Keroh",
+      "en": "Ayer Keroh"
+    }
+  ],
+  "region-sarawak-figures-1": [
+    {
+      "fr": "Le fondateur du sultanat de Melaka",
+      "en": "The founder of the Melaka Sultanate"
+    },
+    {
+      "fr": "Un sultan du Kedah",
+      "en": "A sultan of Kedah"
+    },
+    {
+      "fr": "Un amiral chinois de la dynastie Ming",
+      "en": "A Chinese admiral of the Ming dynasty"
+    }
+  ],
+  "region-sarawak-figures-2": [
+    {
+      "fr": "Zheng He",
+      "en": "Zheng He"
+    },
+    {
+      "fr": "Afonso de Albuquerque",
+      "en": "Afonso de Albuquerque"
+    },
+    {
+      "fr": "Munshi Abdullah",
+      "en": "Munshi Abdullah"
+    }
+  ],
+  "region-sarawak-figures-3": [
+    {
+      "fr": "Un gouverneur portugais de Melaka",
+      "en": "A Portuguese governor of Melaka"
+    },
+    {
+      "fr": "Un administrateur britannique du Perak",
+      "en": "A British administrator in Perak"
+    },
+    {
+      "fr": "Un architecte de Putrajaya",
+      "en": "An architect of Putrajaya"
+    }
+  ],
+  "region-sarawak-figures-4": [
+    {
+      "fr": "Le fondateur de George Town",
+      "en": "The founder of George Town"
+    },
+    {
+      "fr": "Le premier gouverneur britannique de Labuan",
+      "en": "The first British governor of Labuan"
+    },
+    {
+      "fr": "Un amiral chinois de la dynastie Ming",
+      "en": "A Chinese admiral of the Ming dynasty"
+    }
+  ],
+  "region-sarawak-figures-5": [
+    {
+      "fr": "Munshi Abdullah",
+      "en": "Munshi Abdullah"
+    },
+    {
+      "fr": "Francis Xavier",
+      "en": "Francis Xavier"
+    },
+    {
+      "fr": "Temenggong Daeng Ibrahim",
+      "en": "Temenggong Daeng Ibrahim"
+    }
+  ],
+  "region-sabah-history-1": [
+    {
+      "fr": "Ceylan",
+      "en": "Ceylon"
+    },
+    {
+      "fr": "Les Indes néerlandaises",
+      "en": "The Dutch East Indies"
+    },
+    {
+      "fr": "La Côte-de-l’Or",
+      "en": "The Gold Coast"
+    }
+  ],
+  "region-sabah-history-2": [
+    {
+      "fr": "1641",
+      "en": "1641"
+    },
+    {
+      "fr": "1786",
+      "en": "1786"
+    },
+    {
+      "fr": "1843",
+      "en": "1843"
+    }
+  ],
+  "region-sabah-history-3": [
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    }
+  ],
+  "region-sabah-history-4": [
+    {
+      "fr": "La fondation du sultanat de Johor",
+      "en": "The founding of the Johor Sultanate"
+    },
+    {
+      "fr": "La construction du premier pont de Penang",
+      "en": "The construction of the first Penang Bridge"
+    },
+    {
+      "fr": "Les anciennes techniques de tissage",
+      "en": "Traditional weaving techniques"
+    }
+  ],
+  "region-sabah-history-5": [
+    {
+      "fr": "Sibu",
+      "en": "Sibu"
+    },
+    {
+      "fr": "Kota Kinabalu",
+      "en": "Kota Kinabalu"
+    },
+    {
+      "fr": "Semporna",
+      "en": "Semporna"
+    }
+  ],
+  "region-sabah-nature-1": [
+    {
+      "fr": "Bukit Larut",
+      "en": "Bukit Larut"
+    },
+    {
+      "fr": "Gunung Jerai",
+      "en": "Gunung Jerai"
+    },
+    {
+      "fr": "Gunung Tahan",
+      "en": "Gunung Tahan"
+    }
+  ],
+  "region-sabah-nature-2": [
+    {
+      "fr": "Le nasique",
+      "en": "The proboscis monkey"
+    },
+    {
+      "fr": "Le macaque",
+      "en": "The macaque"
+    },
+    {
+      "fr": "Le gibbon",
+      "en": "The gibbon"
+    }
+  ],
+  "region-sabah-nature-3": [
+    {
+      "fr": "L’ours polaire",
+      "en": "The polar bear"
+    },
+    {
+      "fr": "L’ours brun",
+      "en": "The brown bear"
+    },
+    {
+      "fr": "Le panda géant",
+      "en": "The giant panda"
+    }
+  ],
+  "region-sabah-nature-4": [
+    {
+      "fr": "Rivière Pahang",
+      "en": "Pahang River"
+    },
+    {
+      "fr": "Rivière Terengganu",
+      "en": "Terengganu River"
+    },
+    {
+      "fr": "Rivière Klang",
+      "en": "Klang River"
+    }
+  ],
+  "region-sabah-nature-5": [
+    {
+      "fr": "Pulau Sibu",
+      "en": "Pulau Sibu"
+    },
+    {
+      "fr": "Pulau Tinggi",
+      "en": "Pulau Tinggi"
+    },
+    {
+      "fr": "Langkawi",
+      "en": "Langkawi"
+    }
+  ],
+  "region-sabah-geography-1": [
+    {
+      "fr": "Sumatra",
+      "en": "Sumatra"
+    },
+    {
+      "fr": "Java",
+      "en": "Java"
+    },
+    {
+      "fr": "La péninsule malaise",
+      "en": "The Malay Peninsula"
+    }
+  ],
+  "region-sabah-geography-2": [
+    {
+      "fr": "À l’ouest",
+      "en": "West"
+    },
+    {
+      "fr": "Au sud",
+      "en": "South"
+    },
+    {
+      "fr": "À l’est",
+      "en": "East"
+    }
+  ],
+  "region-sabah-geography-3": [
+    {
+      "fr": "Portugal",
+      "en": "Portugal"
+    },
+    {
+      "fr": "Royaume-Uni",
+      "en": "United Kingdom"
+    },
+    {
+      "fr": "Pays-Bas",
+      "en": "Netherlands"
+    }
+  ],
+  "region-sabah-geography-4": [
+    {
+      "fr": "Tanjung Piai",
+      "en": "Tanjung Piai"
+    },
+    {
+      "fr": "Tanjung Tuan",
+      "en": "Tanjung Tuan"
+    },
+    {
+      "fr": "Tanjung Rhu",
+      "en": "Tanjung Rhu"
+    }
+  ],
+  "region-sabah-geography-5": [
+    {
+      "fr": "KL Forest Eco Park",
+      "en": "KL Forest Eco Park"
+    },
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    },
+    {
+      "fr": "Kepong Metropolitan Park",
+      "en": "Kepong Metropolitan Park"
+    }
+  ],
+  "region-sabah-culture-1": [
+    {
+      "fr": "Gawai Dayak",
+      "en": "Gawai Dayak"
+    },
+    {
+      "fr": "Hari Raya Aidilfitri",
+      "en": "Hari Raya Aidilfitri"
+    },
+    {
+      "fr": "Deepavali",
+      "en": "Deepavali"
+    }
+  ],
+  "region-sabah-culture-2": [
+    {
+      "fr": "Mek Mulung",
+      "en": "Mek Mulung"
+    },
+    {
+      "fr": "Zapin",
+      "en": "Zapin"
+    },
+    {
+      "fr": "Ulek Mayang",
+      "en": "Ulek Mayang"
+    }
+  ],
+  "region-sabah-culture-3": [
+    {
+      "fr": "Kompang",
+      "en": "Kompang"
+    },
+    {
+      "fr": "Gamelan",
+      "en": "Gamelan"
+    },
+    {
+      "fr": "Sape",
+      "en": "Sape"
+    }
+  ],
+  "region-sabah-culture-4": [
+    {
+      "fr": "Un gâteau de riz sucré",
+      "en": "A sweet rice cake"
+    },
+    {
+      "fr": "Un ragoût de bœuf longuement mijoté",
+      "en": "A slow-cooked beef stew"
+    },
+    {
+      "fr": "Des nouilles sautées au soja",
+      "en": "Noodles stir-fried with soy sauce"
+    }
+  ],
+  "region-sabah-culture-5": [
+    {
+      "fr": "Le village culturel du Sarawak",
+      "en": "Sarawak Cultural Village"
+    },
+    {
+      "fr": "Le Central Market de Kuala Lumpur",
+      "en": "Kuala Lumpur Central Market"
+    },
+    {
+      "fr": "Le musée Kota Kayang",
+      "en": "Kota Kayang Museum"
+    }
+  ],
+  "region-sabah-states-1": [
+    {
+      "fr": "Kuantan",
+      "en": "Kuantan"
+    },
+    {
+      "fr": "Pekan",
+      "en": "Pekan"
+    },
+    {
+      "fr": "Shah Alam",
+      "en": "Shah Alam"
+    }
+  ],
+  "region-sabah-states-2": [
+    {
+      "fr": "Un territoire fédéral",
+      "en": "A federal territory"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province de Thaïlande",
+      "en": "A province of Thailand"
+    }
+  ],
+  "region-sabah-states-3": [
+    {
+      "fr": "Sultan",
+      "en": "Sultan"
+    },
+    {
+      "fr": "Raja",
+      "en": "Raja"
+    },
+    {
+      "fr": "Yang di-Pertuan Besar",
+      "en": "Yang di-Pertuan Besar"
+    }
+  ],
+  "region-sabah-states-4": [
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    },
+    {
+      "fr": "Sabah",
+      "en": "Sabah"
+    },
+    {
+      "fr": "Perlis",
+      "en": "Perlis"
+    }
+  ],
+  "region-sabah-states-5": [
+    {
+      "fr": "Seremban",
+      "en": "Seremban"
+    },
+    {
+      "fr": "Seri Menanti",
+      "en": "Seri Menanti"
+    },
+    {
+      "fr": "Melaka",
+      "en": "Melaka"
+    }
+  ],
+  "region-sabah-figures-1": [
+    {
+      "fr": "Un gouverneur britannique de Penang",
+      "en": "A British governor of Penang"
+    },
+    {
+      "fr": "Un commandant portugais de Melaka",
+      "en": "A Portuguese commander in Melaka"
+    },
+    {
+      "fr": "Un sultan du Johor",
+      "en": "A sultan of Johor"
+    }
+  ],
+  "region-sabah-figures-2": [
+    {
+      "fr": "Donald Stephens",
+      "en": "Donald Stephens"
+    },
+    {
+      "fr": "Albert Kwok",
+      "en": "Albert Kwok"
+    },
+    {
+      "fr": "César Pelli",
+      "en": "César Pelli"
+    }
+  ],
+  "region-sabah-figures-3": [
+    {
+      "fr": "Albert Kwok",
+      "en": "Albert Kwok"
+    },
+    {
+      "fr": "César Pelli",
+      "en": "César Pelli"
+    },
+    {
+      "fr": "Frank Swettenham",
+      "en": "Frank Swettenham"
+    }
+  ],
+  "region-sabah-figures-4": [
+    {
+      "fr": "César Pelli",
+      "en": "César Pelli"
+    },
+    {
+      "fr": "Frank Swettenham",
+      "en": "Frank Swettenham"
+    },
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    }
+  ],
+  "region-sabah-figures-5": [
+    {
+      "fr": "Frank Swettenham",
+      "en": "Frank Swettenham"
+    },
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    },
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    }
+  ],
+  "region-kuala-lumpur-history-1": [
+    {
+      "fr": "La culture du thé en montagne",
+      "en": "Highland tea growing"
+    },
+    {
+      "fr": "L’extraction du pétrole en mer",
+      "en": "Offshore oil extraction"
+    },
+    {
+      "fr": "La pêche à la baleine",
+      "en": "Whaling"
+    }
+  ],
+  "region-kuala-lumpur-history-2": [
+    {
+      "fr": "1511",
+      "en": "1511"
+    },
+    {
+      "fr": "1641",
+      "en": "1641"
+    },
+    {
+      "fr": "1786",
+      "en": "1786"
+    }
+  ],
+  "region-kuala-lumpur-history-3": [
+    {
+      "fr": "1641",
+      "en": "1641"
+    },
+    {
+      "fr": "1786",
+      "en": "1786"
+    },
+    {
+      "fr": "1843",
+      "en": "1843"
+    }
+  ],
+  "region-kuala-lumpur-history-4": [
+    {
+      "fr": "Dataran Putra",
+      "en": "Dataran Putra"
+    },
+    {
+      "fr": "Padang Kota Lama",
+      "en": "Padang Kota Lama"
+    },
+    {
+      "fr": "Dataran Lang",
+      "en": "Dataran Lang"
+    }
+  ],
+  "region-kuala-lumpur-history-5": [
+    {
+      "fr": "Masjid Putra",
+      "en": "Masjid Putra"
+    },
+    {
+      "fr": "Masjid Tuanku Mizan Zainal Abidin",
+      "en": "Masjid Tuanku Mizan Zainal Abidin"
+    },
+    {
+      "fr": "Masjid Sultan Salahuddin Abdul Aziz Shah",
+      "en": "Masjid Sultan Salahuddin Abdul Aziz Shah"
+    }
+  ],
+  "region-kuala-lumpur-nature-1": [
+    {
+      "fr": "Gunung Mulu National Park",
+      "en": "Gunung Mulu National Park"
+    },
+    {
+      "fr": "Tunku Abdul Rahman Park",
+      "en": "Tunku Abdul Rahman Park"
+    },
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    }
+  ],
+  "region-kuala-lumpur-nature-2": [
+    {
+      "fr": "Penang Botanic Gardens",
+      "en": "Penang Botanic Gardens"
+    },
+    {
+      "fr": "Taman Botani Putrajaya",
+      "en": "Taman Botani Putrajaya"
+    },
+    {
+      "fr": "Taman Warisan Pertanian",
+      "en": "Taman Warisan Pertanian"
+    }
+  ],
+  "region-kuala-lumpur-nature-3": [
+    {
+      "fr": "KL Forest Eco Park",
+      "en": "KL Forest Eco Park"
+    },
+    {
+      "fr": "Kepong Metropolitan Park",
+      "en": "Kepong Metropolitan Park"
+    },
+    {
+      "fr": "Taman Cabaran",
+      "en": "Taman Cabaran"
+    }
+  ],
+  "region-kuala-lumpur-nature-4": [
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    },
+    {
+      "fr": "Taman Cabaran",
+      "en": "Taman Cabaran"
+    },
+    {
+      "fr": "Taman Negara",
+      "en": "Taman Negara"
+    }
+  ],
+  "region-kuala-lumpur-nature-5": [
+    {
+      "fr": "Une forêt boréale",
+      "en": "Boreal forest"
+    },
+    {
+      "fr": "Un désert chaud",
+      "en": "Hot desert"
+    },
+    {
+      "fr": "Une toundra arctique",
+      "en": "Arctic tundra"
+    }
+  ],
+  "region-kuala-lumpur-geography-1": [
+    {
+      "fr": "Montagne sacrée",
+      "en": "Sacred mountain"
+    },
+    {
+      "fr": "Île aux perles",
+      "en": "Island of pearls"
+    },
+    {
+      "fr": "Port du sud",
+      "en": "Southern port"
+    }
+  ],
+  "region-kuala-lumpur-geography-2": [
+    {
+      "fr": "Les rivières Perak et Kinta",
+      "en": "The Perak and Kinta rivers"
+    },
+    {
+      "fr": "Les rivières Pahang et Tembeling",
+      "en": "The Pahang and Tembeling rivers"
+    },
+    {
+      "fr": "Les rivières Rajang et Baleh",
+      "en": "The Rajang and Baleh rivers"
+    }
+  ],
+  "region-kuala-lumpur-geography-3": [
+    {
+      "fr": "Vallée de Lenggong",
+      "en": "Lenggong Valley"
+    },
+    {
+      "fr": "Vallée de Kinta",
+      "en": "Kinta Valley"
+    },
+    {
+      "fr": "Vallée de Bujang",
+      "en": "Bujang Valley"
+    }
+  ],
+  "region-kuala-lumpur-geography-4": [
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    },
+    {
+      "fr": "Sarawak",
+      "en": "Sarawak"
+    },
+    {
+      "fr": "Sabah",
+      "en": "Sabah"
+    }
+  ],
+  "region-kuala-lumpur-geography-5": [
+    {
+      "fr": "Sur Bornéo",
+      "en": "On Borneo"
+    },
+    {
+      "fr": "Sur Sumatra",
+      "en": "On Sumatra"
+    },
+    {
+      "fr": "Sur Java",
+      "en": "On Java"
+    }
+  ],
+  "region-kuala-lumpur-culture-1": [
+    {
+      "fr": "Brickfields",
+      "en": "Brickfields"
+    },
+    {
+      "fr": "Kampung Baru",
+      "en": "Kampung Baru"
+    },
+    {
+      "fr": "Bukit Bintang",
+      "en": "Bukit Bintang"
+    }
+  ],
+  "region-kuala-lumpur-culture-2": [
+    {
+      "fr": "Petaling Street",
+      "en": "Petaling Street"
+    },
+    {
+      "fr": "Kampung Baru",
+      "en": "Kampung Baru"
+    },
+    {
+      "fr": "Bukit Bintang",
+      "en": "Bukit Bintang"
+    }
+  ],
+  "region-kuala-lumpur-culture-3": [
+    {
+      "fr": "Pasar Payang",
+      "en": "Pasar Payang"
+    },
+    {
+      "fr": "Pekan Rabu",
+      "en": "Pekan Rabu"
+    },
+    {
+      "fr": "Chowrasta Market",
+      "en": "Chowrasta Market"
+    }
+  ],
+  "region-kuala-lumpur-culture-4": [
+    {
+      "fr": "Bujang Valley Archaeological Museum",
+      "en": "Bujang Valley Archaeological Museum"
+    },
+    {
+      "fr": "Perak Museum",
+      "en": "Perak Museum"
+    },
+    {
+      "fr": "Paddy Museum",
+      "en": "Paddy Museum"
+    }
+  ],
+  "region-kuala-lumpur-culture-5": [
+    {
+      "fr": "Khoo Kongsi",
+      "en": "Khoo Kongsi"
+    },
+    {
+      "fr": "Johor Bahru Old Chinese Temple",
+      "en": "Johor Bahru Old Chinese Temple"
+    },
+    {
+      "fr": "Han Jiang Temple",
+      "en": "Han Jiang Temple"
+    }
+  ],
+  "region-kuala-lumpur-states-1": [
+    {
+      "fr": "Un État avec un sultan",
+      "en": "A state with a sultan"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province indonésienne",
+      "en": "An Indonesian province"
+    }
+  ],
+  "region-kuala-lumpur-states-2": [
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    },
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    }
+  ],
+  "region-kuala-lumpur-states-3": [
+    {
+      "fr": "Kuala Terengganu",
+      "en": "Kuala Terengganu"
+    },
+    {
+      "fr": "Chukai",
+      "en": "Chukai"
+    },
+    {
+      "fr": "Kuantan",
+      "en": "Kuantan"
+    }
+  ],
+  "region-kuala-lumpur-states-4": [
+    {
+      "fr": "Perbadanan Putrajaya",
+      "en": "Perbadanan Putrajaya"
+    },
+    {
+      "fr": "Perbadanan Labuan",
+      "en": "Perbadanan Labuan"
+    },
+    {
+      "fr": "Majlis Bandaraya Shah Alam",
+      "en": "Majlis Bandaraya Shah Alam"
+    }
+  ],
+  "region-kuala-lumpur-states-5": [
+    {
+      "fr": "George Town",
+      "en": "George Town"
+    },
+    {
+      "fr": "Kuching",
+      "en": "Kuching"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    }
+  ],
+  "region-kuala-lumpur-figures-1": [
+    {
+      "fr": "Le premier Rajah blanc du Sarawak",
+      "en": "The first White Rajah of Sarawak"
+    },
+    {
+      "fr": "Un commandant portugais de Melaka",
+      "en": "A Portuguese commander in Melaka"
+    },
+    {
+      "fr": "Un gouverneur britannique de Labuan",
+      "en": "A British governor of Labuan"
+    }
+  ],
+  "region-kuala-lumpur-figures-2": [
+    {
+      "fr": "Albert Kwok",
+      "en": "Albert Kwok"
+    },
+    {
+      "fr": "Frank Swettenham",
+      "en": "Frank Swettenham"
+    },
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    }
+  ],
+  "region-kuala-lumpur-figures-3": [
+    {
+      "fr": "Frank Swettenham",
+      "en": "Frank Swettenham"
+    },
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    },
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    }
+  ],
+  "region-kuala-lumpur-figures-4": [
+    {
+      "fr": "Abdullah Ahmad Badawi",
+      "en": "Abdullah Ahmad Badawi"
+    },
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    },
+    {
+      "fr": "George Wootten",
+      "en": "George Wootten"
+    }
+  ],
+  "region-kuala-lumpur-figures-5": [
+    {
+      "fr": "Hugh Low",
+      "en": "Hugh Low"
+    },
+    {
+      "fr": "George Wootten",
+      "en": "George Wootten"
+    },
+    {
+      "fr": "Masao Baba",
+      "en": "Masao Baba"
+    }
+  ],
+  "region-putrajaya-history-1": [
+    {
+      "fr": "Jesselton",
+      "en": "Jesselton"
+    },
+    {
+      "fr": "Port Swettenham",
+      "en": "Port Swettenham"
+    },
+    {
+      "fr": "Victoria",
+      "en": "Victoria"
+    }
+  ],
+  "region-putrajaya-history-2": [
+    {
+      "fr": "1303",
+      "en": "1303"
+    },
+    {
+      "fr": "1511",
+      "en": "1511"
+    },
+    {
+      "fr": "1641",
+      "en": "1641"
+    }
+  ],
+  "region-putrajaya-history-3": [
+    {
+      "fr": "1511",
+      "en": "1511"
+    },
+    {
+      "fr": "1641",
+      "en": "1641"
+    },
+    {
+      "fr": "1786",
+      "en": "1786"
+    }
+  ],
+  "region-putrajaya-history-4": [
+    {
+      "fr": "Penang",
+      "en": "Penang"
+    },
+    {
+      "fr": "Perak",
+      "en": "Perak"
+    },
+    {
+      "fr": "Kelantan",
+      "en": "Kelantan"
+    }
+  ],
+  "region-putrajaya-history-5": [
+    {
+      "fr": "Pour remplacer George Town comme port marchand",
+      "en": "To replace George Town as a trading port"
+    },
+    {
+      "fr": "Pour devenir une station de montagne",
+      "en": "To become a hill resort"
+    },
+    {
+      "fr": "Pour établir une capitale sur Bornéo",
+      "en": "To establish a capital on Borneo"
+    }
+  ],
+  "region-putrajaya-nature-1": [
+    {
+      "fr": "Un lac glaciaire naturel",
+      "en": "A natural glacial lake"
+    },
+    {
+      "fr": "Un lac de cratère volcanique",
+      "en": "A volcanic crater lake"
+    },
+    {
+      "fr": "Une lagune naturelle isolée par le sable",
+      "en": "A natural lagoon enclosed by sand"
+    }
+  ],
+  "region-putrajaya-nature-2": [
+    {
+      "fr": "À produire de l’électricité marémotrice",
+      "en": "Generating tidal electricity"
+    },
+    {
+      "fr": "À stocker de l’eau de mer pour le dessalement",
+      "en": "Storing seawater for desalination"
+    },
+    {
+      "fr": "À remplacer le réseau ferroviaire",
+      "en": "Replacing the railway network"
+    }
+  ],
+  "region-putrajaya-nature-3": [
+    {
+      "fr": "Taman Warisan Pertanian",
+      "en": "Taman Warisan Pertanian"
+    },
+    {
+      "fr": "Taman Cabaran",
+      "en": "Taman Cabaran"
+    },
+    {
+      "fr": "Penang Botanic Gardens",
+      "en": "Penang Botanic Gardens"
+    }
+  ],
+  "region-putrajaya-nature-4": [
+    {
+      "fr": "Taman Cabaran",
+      "en": "Taman Cabaran"
+    },
+    {
+      "fr": "Penang Botanic Gardens",
+      "en": "Penang Botanic Gardens"
+    },
+    {
+      "fr": "Perdana Botanical Gardens",
+      "en": "Perdana Botanical Gardens"
+    }
+  ],
+  "region-putrajaya-nature-5": [
+    {
+      "fr": "KLCC Park",
+      "en": "KLCC Park"
+    },
+    {
+      "fr": "Kepong Metropolitan Park",
+      "en": "Kepong Metropolitan Park"
+    },
+    {
+      "fr": "Taman Negara",
+      "en": "Taman Negara"
+    }
+  ],
+  "region-putrajaya-geography-1": [
+    {
+      "fr": "À l’ouest",
+      "en": "West"
+    },
+    {
+      "fr": "Au nord",
+      "en": "North"
+    },
+    {
+      "fr": "À l’est",
+      "en": "East"
+    }
+  ],
+  "region-putrajaya-geography-2": [
+    {
+      "fr": "Perlis",
+      "en": "Perlis"
+    },
+    {
+      "fr": "Kedah",
+      "en": "Kedah"
+    },
+    {
+      "fr": "Penang",
+      "en": "Penang"
+    }
+  ],
+  "region-putrajaya-geography-3": [
+    {
+      "fr": "Lac Putrajaya",
+      "en": "Lake Putrajaya"
+    },
+    {
+      "fr": "Lac Kenyir",
+      "en": "Lake Kenyir"
+    },
+    {
+      "fr": "Lac Timah Tasoh",
+      "en": "Lake Timah Tasoh"
+    }
+  ],
+  "region-putrajaya-geography-4": [
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Kuala Kangsar",
+      "en": "Kuala Kangsar"
+    },
+    {
+      "fr": "Kota Bharu",
+      "en": "Kota Bharu"
+    }
+  ],
+  "region-putrajaya-geography-5": [
+    {
+      "fr": "Les sultanats",
+      "en": "Sultanates"
+    },
+    {
+      "fr": "Les colonies",
+      "en": "Colonies"
+    },
+    {
+      "fr": "Les provinces",
+      "en": "Provinces"
+    }
+  ],
+  "region-putrajaya-culture-1": [
+    {
+      "fr": "Masjid Sultan Salahuddin Abdul Aziz Shah",
+      "en": "Masjid Sultan Salahuddin Abdul Aziz Shah"
+    },
+    {
+      "fr": "Masjid Jamek",
+      "en": "Masjid Jamek"
+    },
+    {
+      "fr": "Masjid Alwi",
+      "en": "Masjid Alwi"
+    }
+  ],
+  "region-putrajaya-culture-2": [
+    {
+      "fr": "Masjid Jamek",
+      "en": "Masjid Jamek"
+    },
+    {
+      "fr": "Masjid Alwi",
+      "en": "Masjid Alwi"
+    },
+    {
+      "fr": "Masjid Ubudiah",
+      "en": "Masjid Ubudiah"
+    }
+  ],
+  "region-putrajaya-culture-3": [
+    {
+      "fr": "Deepavali",
+      "en": "Deepavali"
+    },
+    {
+      "fr": "Thaipusam",
+      "en": "Thaipusam"
+    },
+    {
+      "fr": "Gawai Dayak",
+      "en": "Gawai Dayak"
+    }
+  ],
+  "region-putrajaya-culture-4": [
+    {
+      "fr": "Penang Bridge",
+      "en": "Penang Bridge"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah Bridge",
+      "en": "Sultan Abdul Halim Mu’adzam Shah Bridge"
+    },
+    {
+      "fr": "Johor–Singapore Causeway",
+      "en": "Johor–Singapore Causeway"
+    }
+  ],
+  "region-putrajaya-culture-5": [
+    {
+      "fr": "Dataran Merdeka",
+      "en": "Dataran Merdeka"
+    },
+    {
+      "fr": "Dataran Lang",
+      "en": "Dataran Lang"
+    },
+    {
+      "fr": "Padang Kota Lama",
+      "en": "Padang Kota Lama"
+    }
+  ],
+  "region-putrajaya-states-1": [
+    {
+      "fr": "Un État avec un sultan",
+      "en": "A state with a sultan"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province indonésienne",
+      "en": "An Indonesian province"
+    }
+  ],
+  "region-putrajaya-states-2": [
+    {
+      "fr": "Le principal port marchand du pays",
+      "en": "The country’s main trading port"
+    },
+    {
+      "fr": "La capitale du Sabah",
+      "en": "The capital of Sabah"
+    },
+    {
+      "fr": "Le centre royal du Perlis",
+      "en": "The royal centre of Perlis"
+    }
+  ],
+  "region-putrajaya-states-3": [
+    {
+      "fr": "Le Stadthuys",
+      "en": "The Stadthuys"
+    },
+    {
+      "fr": "Le fort Cornwallis",
+      "en": "Fort Cornwallis"
+    },
+    {
+      "fr": "L’Istana Kenangan",
+      "en": "Istana Kenangan"
+    }
+  ],
+  "region-putrajaya-states-4": [
+    {
+      "fr": "Le Central Market",
+      "en": "Central Market"
+    },
+    {
+      "fr": "Le Muzium Negara",
+      "en": "Muzium Negara"
+    },
+    {
+      "fr": "La tour KL",
+      "en": "KL Tower"
+    }
+  ],
+  "region-putrajaya-states-5": [
+    {
+      "fr": "Dewan Bandaraya Kuala Lumpur",
+      "en": "Dewan Bandaraya Kuala Lumpur"
+    },
+    {
+      "fr": "Perbadanan Labuan",
+      "en": "Perbadanan Labuan"
+    },
+    {
+      "fr": "Majlis Bandaraya Shah Alam",
+      "en": "Majlis Bandaraya Shah Alam"
+    }
+  ],
+  "region-putrajaya-figures-1": [
+    {
+      "fr": "Raja Syed Alwi Jamalullail",
+      "en": "Raja Syed Alwi Jamalullail"
+    },
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    },
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    }
+  ],
+  "region-putrajaya-figures-2": [
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    },
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    }
+  ],
+  "region-putrajaya-figures-3": [
+    {
+      "fr": "Tuanku Syed Putra",
+      "en": "Tuanku Syed Putra"
+    },
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    }
+  ],
+  "region-putrajaya-figures-4": [
+    {
+      "fr": "Tuanku Syed Sirajuddin",
+      "en": "Tuanku Syed Sirajuddin"
+    },
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    },
+    {
+      "fr": "Sultan Abdul Hamid Halim Shah",
+      "en": "Sultan Abdul Hamid Halim Shah"
+    }
+  ],
+  "region-putrajaya-figures-5": [
+    {
+      "fr": "Sultan Abdul Halim Mu’adzam Shah",
+      "en": "Sultan Abdul Halim Mu’adzam Shah"
+    },
+    {
+      "fr": "Sultan Abdul Hamid Halim Shah",
+      "en": "Sultan Abdul Hamid Halim Shah"
+    },
+    {
+      "fr": "Sultan Muhammad IV",
+      "en": "Sultan Muhammad IV"
+    }
+  ],
+  "region-labuan-history-1": [
+    {
+      "fr": "Du sultanat de Johor",
+      "en": "The Johor Sultanate"
+    },
+    {
+      "fr": "Du sultanat de Melaka",
+      "en": "The Melaka Sultanate"
+    },
+    {
+      "fr": "Du royaume de Siam",
+      "en": "The Kingdom of Siam"
+    }
+  ],
+  "region-labuan-history-2": [
+    {
+      "fr": "1945",
+      "en": "1945"
+    },
+    {
+      "fr": "1955",
+      "en": "1955"
+    },
+    {
+      "fr": "1963",
+      "en": "1963"
+    }
+  ],
+  "region-labuan-history-3": [
+    {
+      "fr": "La signature du traité de Pangkor",
+      "en": "The signing of the Pangkor Treaty"
+    },
+    {
+      "fr": "La création du territoire fédéral",
+      "en": "The creation of the federal territory"
+    },
+    {
+      "fr": "La fondation du sultanat de Melaka",
+      "en": "The founding of the Melaka Sultanate"
+    }
+  ],
+  "region-labuan-history-4": [
+    {
+      "fr": "1955",
+      "en": "1955"
+    },
+    {
+      "fr": "1963",
+      "en": "1963"
+    },
+    {
+      "fr": "1974",
+      "en": "1974"
+    }
+  ],
+  "region-labuan-history-5": [
+    {
+      "fr": "L’exploitation de l’étain",
+      "en": "Tin mining"
+    },
+    {
+      "fr": "La culture du thé",
+      "en": "Tea growing"
+    },
+    {
+      "fr": "L’extraction du diamant",
+      "en": "Diamond mining"
+    }
+  ],
+  "region-labuan-nature-1": [
+    {
+      "fr": "Sapi, Manukan et Mamutik",
+      "en": "Sapi, Manukan and Mamutik"
+    },
+    {
+      "fr": "Redang, Perhentian Besar et Perhentian Kecil",
+      "en": "Redang, Perhentian Besar and Perhentian Kecil"
+    },
+    {
+      "fr": "Sibu, Tinggi et Rawa",
+      "en": "Sibu, Tinggi and Rawa"
+    }
+  ],
+  "region-labuan-nature-2": [
+    {
+      "fr": "Des glaciers sous-marins",
+      "en": "Underwater glaciers"
+    },
+    {
+      "fr": "Des forêts de conifères",
+      "en": "Conifer forests"
+    },
+    {
+      "fr": "Des prairies alpines",
+      "en": "Alpine meadows"
+    }
+  ],
+  "region-labuan-nature-3": [
+    {
+      "fr": "Le parapente",
+      "en": "Paragliding"
+    },
+    {
+      "fr": "L’escalade",
+      "en": "Rock climbing"
+    },
+    {
+      "fr": "La spéléologie terrestre",
+      "en": "Land-based caving"
+    }
+  ],
+  "region-labuan-nature-4": [
+    {
+      "fr": "Une forêt alpine",
+      "en": "Alpine forest"
+    },
+    {
+      "fr": "Une steppe aride",
+      "en": "Arid steppe"
+    },
+    {
+      "fr": "Une toundra",
+      "en": "Tundra"
+    }
+  ],
+  "region-labuan-nature-5": [
+    {
+      "fr": "Le parc des oiseaux de Kuala Lumpur",
+      "en": "Kuala Lumpur Bird Park"
+    },
+    {
+      "fr": "Le parc national de Bako",
+      "en": "Bako National Park"
+    },
+    {
+      "fr": "Le jardin botanique de Penang",
+      "en": "Penang Botanic Gardens"
+    }
+  ],
+  "region-labuan-geography-1": [
+    {
+      "fr": "Sumatra",
+      "en": "Sumatra"
+    },
+    {
+      "fr": "Java",
+      "en": "Java"
+    },
+    {
+      "fr": "La péninsule malaise",
+      "en": "The Malay Peninsula"
+    }
+  ],
+  "region-labuan-geography-2": [
+    {
+      "fr": "Johor",
+      "en": "Johor"
+    },
+    {
+      "fr": "Sarawak",
+      "en": "Sarawak"
+    },
+    {
+      "fr": "Perlis",
+      "en": "Perlis"
+    }
+  ],
+  "region-labuan-geography-3": [
+    {
+      "fr": "Chine",
+      "en": "China"
+    },
+    {
+      "fr": "Thaïlande",
+      "en": "Thailand"
+    },
+    {
+      "fr": "Indonésie",
+      "en": "Indonesia"
+    }
+  ],
+  "region-labuan-geography-4": [
+    {
+      "fr": "Trois : l’île principale et deux petites îles",
+      "en": "Three: the main island and two smaller islands"
+    },
+    {
+      "fr": "Cinq : l’île principale et quatre petites îles",
+      "en": "Five: the main island and four smaller islands"
+    },
+    {
+      "fr": "Neuf : l’île principale et huit petites îles",
+      "en": "Nine: the main island and eight smaller islands"
+    }
+  ],
+  "region-labuan-geography-5": [
+    {
+      "fr": "Un territoire enclavé au centre de la péninsule",
+      "en": "A landlocked territory in the central peninsula"
+    },
+    {
+      "fr": "Une région montagneuse du Pahang",
+      "en": "A mountainous region of Pahang"
+    },
+    {
+      "fr": "Une péninsule du Johor",
+      "en": "A peninsula in Johor"
+    }
+  ],
+  "region-labuan-culture-1": [
+    {
+      "fr": "Des villages de montagne",
+      "en": "Mountain villages"
+    },
+    {
+      "fr": "Des marchés souterrains",
+      "en": "Underground markets"
+    },
+    {
+      "fr": "Des palais royaux fortifiés",
+      "en": "Fortified royal palaces"
+    }
+  ],
+  "region-labuan-culture-2": [
+    {
+      "fr": "Kampung Baru",
+      "en": "Kampung Baru"
+    },
+    {
+      "fr": "Mari Mari Cultural Village",
+      "en": "Mari Mari Cultural Village"
+    },
+    {
+      "fr": "Sarawak Cultural Village",
+      "en": "Sarawak Cultural Village"
+    }
+  ],
+  "region-labuan-culture-3": [
+    {
+      "fr": "Une influence portugaise",
+      "en": "Portuguese influence"
+    },
+    {
+      "fr": "Une influence japonaise",
+      "en": "Japanese influence"
+    },
+    {
+      "fr": "Une influence néerlandaise",
+      "en": "Dutch influence"
+    }
+  ],
+  "region-labuan-culture-4": [
+    {
+      "fr": "Le kek lapis",
+      "en": "Kek lapis"
+    },
+    {
+      "fr": "Le dodol",
+      "en": "Dodol"
+    },
+    {
+      "fr": "Le kuih bahulu",
+      "en": "Kuih bahulu"
+    }
+  ],
+  "region-labuan-culture-5": [
+    {
+      "fr": "Uniquement l’histoire du sultanat de Melaka",
+      "en": "Only the history of the Melaka Sultanate"
+    },
+    {
+      "fr": "Uniquement les collections royales du Perlis",
+      "en": "Only Perlis’s royal collections"
+    },
+    {
+      "fr": "Uniquement l’histoire des mines du Perak",
+      "en": "Only Perak’s mining history"
+    }
+  ],
+  "region-labuan-states-1": [
+    {
+      "fr": "Un État avec un sultan",
+      "en": "A state with a sultan"
+    },
+    {
+      "fr": "Un pays indépendant",
+      "en": "An independent country"
+    },
+    {
+      "fr": "Une province indonésienne",
+      "en": "An Indonesian province"
+    }
+  ],
+  "region-labuan-states-2": [
+    {
+      "fr": "Kangar",
+      "en": "Kangar"
+    },
+    {
+      "fr": "Ipoh",
+      "en": "Ipoh"
+    },
+    {
+      "fr": "Seremban",
+      "en": "Seremban"
+    }
+  ],
+  "region-labuan-states-3": [
+    {
+      "fr": "Perbadanan Putrajaya",
+      "en": "Perbadanan Putrajaya"
+    },
+    {
+      "fr": "Dewan Bandaraya Kuala Lumpur",
+      "en": "Dewan Bandaraya Kuala Lumpur"
+    },
+    {
+      "fr": "Majlis Bandaraya Kota Kinabalu",
+      "en": "Majlis Bandaraya Kota Kinabalu"
+    }
+  ],
+  "region-labuan-states-4": [
+    {
+      "fr": "Une zone exclusivement agricole sans port",
+      "en": "An exclusively agricultural area without a port"
+    },
+    {
+      "fr": "Une enclave sans accès à la mer",
+      "en": "A landlocked enclave"
+    },
+    {
+      "fr": "Un territoire indépendant de la Malaisie",
+      "en": "A territory independent of Malaysia"
+    }
+  ],
+  "region-labuan-states-5": [
+    {
+      "fr": "Oui, elle reste un district du Sabah",
+      "en": "Yes, it remains a district of Sabah"
+    },
+    {
+      "fr": "Non, elle est devenue un pays indépendant",
+      "en": "No, it became an independent country"
+    },
+    {
+      "fr": "Non, elle fait partie de Penang",
+      "en": "No, it is part of Penang"
+    }
+  ],
+  "region-labuan-figures-1": [
+    {
+      "fr": "Tunku Abdul Rahman",
+      "en": "Tunku Abdul Rahman"
+    },
+    {
+      "fr": "Tuanku Abdul Rahman",
+      "en": "Tuanku Abdul Rahman"
+    },
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    }
+  ],
+  "region-labuan-figures-2": [
+    {
+      "fr": "Tunku Abdul Rahman",
+      "en": "Tunku Abdul Rahman"
+    },
+    {
+      "fr": "Tuanku Abdul Rahman",
+      "en": "Tuanku Abdul Rahman"
+    },
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    }
+  ],
+  "region-labuan-figures-3": [
+    {
+      "fr": "Tuanku Abdul Rahman",
+      "en": "Tuanku Abdul Rahman"
+    },
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    },
+    {
+      "fr": "Sultan Abu Bakar",
+      "en": "Sultan Abu Bakar"
+    }
+  ],
+  "region-labuan-figures-4": [
+    {
+      "fr": "Raja Melewar",
+      "en": "Raja Melewar"
+    },
+    {
+      "fr": "Sultan Abu Bakar",
+      "en": "Sultan Abu Bakar"
+    },
+    {
+      "fr": "Sultan Abdullah",
+      "en": "Sultan Abdullah"
+    }
+  ],
+  "region-labuan-figures-5": [
+    {
+      "fr": "Sultan Abu Bakar",
+      "en": "Sultan Abu Bakar"
+    },
+    {
+      "fr": "Sultan Abdullah",
+      "en": "Sultan Abdullah"
+    },
+    {
+      "fr": "Sultan Azlan Shah",
+      "en": "Sultan Azlan Shah"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+.auth-page {
+  max-width: 620px;
+  margin: 24px auto;
+}
+
+.auth-eyebrow {
+  font-size: 12px !important;
+  letter-spacing: 0.14em;
+  color: var(--gold) !important;
+}
+
+.auth-card {
+  padding: clamp(20px, 4vw, 36px);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.auth-card label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.auth-card input {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  color: var(--ink);
+  border: 1px solid #bdcbbf;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #fff;
+}
+
+.auth-hint {
+  margin: -12px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.auth-error {
+  padding: 12px;
+  margin: 0;
+  color: #8b2727;
+  background: #fff1ed;
+  border-radius: 8px;
+}
+
+.auth-switch {
+  text-align: center;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.profile-details {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.profile-details dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.profile-details dd {
+  margin: 4px 0 20px;
+  font-weight: 600;
+}
+
+.logout-button {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+}
