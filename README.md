@@ -1,222 +1,124 @@
 # GeoLearn — Discover Malaysia
 
-Application d’apprentissage de la Malaisie réalisée pour le projet
-Advanced Web Programming d’Asia Pacific University.
+GeoLearn is a learning website about Malaysia. Users can explore its 13 states and 3 federal territories, study flashcards and test their knowledge through quizzes.
 
-Technologies : Vue 3, Vue Router, Vite, Node.js, Express et MySQL.
+The interface is available in English and French.
 
-## Fonctionnalités
+## Main Features
 
-- Carte interactive des États et territoires fédéraux.
-- Flashcards classées par région et par thème.
-- Quiz aléatoires avec un nombre de questions personnalisable.
-- Scores, historique, statistiques par thème et graphique des résultats.
-- Passeport : un quiz réussi sur un État débloque son tampon.
-- Profil personnalisable et changement de mot de passe.
-- Espace administrateur : statistiques générales et liste des comptes.
-- Interface disponible en français et en anglais.
+- Interactive map of Malaysia.
+- Flashcards covering six learning topics.
+- Random quizzes with a choice of question count.
+- Saved scores, quiz history and XP.
+- Passport stamps unlocked by passing state quizzes.
+- Profile customisation and password management.
+- Administrator dashboard showing accounts and quiz activity.
 
-Un quiz est réussi à partir de 70 % de bonnes réponses.
-Les quiz « Tous les États », « Péninsule » et « Malaisie orientale »
-ne débloquent pas de tampon pour un État précis.
+Visitors can explore the learning activities without an account. Registered users can save their results and track their progress.
 
-## Organisation
+## Technologies
 
-- `client/src/views` : pages de l’application.
-- `client/src/components` : composants visuels réutilisables.
-- `client/src/composables` : logique partagée de sélection des thèmes et régions.
-- `client/src/data` : contenus pédagogiques et contours de la carte.
-- `client/src/assets` : styles et images.
-- `client/src/router` : navigation entre les pages.
-- `server/auth` : authentification et contrôle des rôles.
-- `server/player` : profils, résultats et passeport.
-- `server/admin` : accès aux statistiques et comptes pour les administrateurs.
-- `server/routes` : API des États.
-- `server/scripts` : migrations et attribution du rôle administrateur.
-- `database` : scripts SQL.
+- **Frontend:** Vue 3, Vue Router and Vite.
+- **Backend:** Node.js and Express.
+- **Database:** MySQL.
 
-Les comptes, sessions, préférences et résultats sont enregistrés dans MySQL.
-Les contenus pédagogiques sont fournis dans les fichiers du projet.
+## Project Structure
 
-## Prérequis
+- `client/` — Vue application and learning content.
+- `server/` — API, authentication and result management.
+- `database/` — SQL scripts.
+- `docs/` — Project documentation.
 
-- Node.js avec npm et la prise en charge de `node --watch`.
-- Un serveur MySQL démarré.
-- MySQL Workbench, ou un autre outil permettant d’exécuter les scripts SQL.
+## Installation
 
-MySQL est nécessaire pour l’authentification, les profils, les résultats
-et les fonctionnalités liées aux comptes.
+### 1. Requirements
 
-## Première installation
+Install Node.js, npm and MySQL before starting.
 
-Les commandes suivantes sont à exécuter depuis la racine du projet,
-sauf indication contraire.
+Download the repository or clone it, then open a terminal in the project folder.
 
-### 1. Installer les dépendances
+### 2. Install Dependencies
 
-```powershell
-npm --prefix server install
-npm --prefix client install
+```bash
+npm install --prefix server
+npm install --prefix client
 ```
 
-### 2. Configurer le serveur
+The `node_modules` folders are created automatically during installation.
 
-Créer un fichier `.env` dans le dossier `server` :
+### 3. Configure the Database
 
-```dotenv
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=VOTRE_MOT_DE_PASSE_MYSQL
-DB_NAME=geolearn
-PORT=3001
-APP_ORIGINS=http://localhost:5173,http://localhost:3001
-NODE_ENV=development
+Create `server/.env` using `server/.env.example` as a template. Enter your MySQL connection details.
+
+Using MySQL Workbench, run:
+
+```text
+database/schema.sql
 ```
 
-Adapter les identifiants à l’installation MySQL locale.
-Le fichier `.env` contient la configuration personnelle et ne doit pas
-être ajouté au dépôt Git.
+Then, from the `server` folder, run:
 
-### 3. Créer la base
-
-Dans MySQL Workbench :
-
-1. Se connecter au serveur MySQL.
-2. Ouvrir `database/schema.sql`.
-3. Exécuter le script pour créer la base `geolearn` et la table des États.
-
-### 4. Créer les tables des comptes et des résultats
-
-Exécuter dans cet ordre :
-
-```powershell
-npm run migrate:auth
-npm run migrate:player
-```
-
-### 5. Ajouter les États et territoires
-
-```powershell
+```bash
+cd server
+node scripts/migrate-auth.js
+node scripts/migrate-player.js
 npm run seed
 ```
 
-## Lancer le projet en développement
+### 4. Start the Server
 
-Ouvrir deux terminaux à la racine du projet.
+From the `server` folder:
 
-Dans le premier, lancer le serveur :
-
-```powershell
-npm run server
-```
-
-Dans le second, lancer l’interface :
-
-```powershell
+```bash
 npm run dev
 ```
 
-Adresses :
+The API runs at http://localhost:3001.
 
-- Application : http://localhost:5173
-- API : http://localhost:3001
+### 5. Start the Client
 
-Les deux processus doivent rester actifs.
+In a second terminal, from the project root:
 
-`npm run dev` à la racine lance uniquement le client.
-`npm run server` lance le serveur.
-
-## Comptes et rôles
-
-Créer un compte depuis la page d’inscription.
-
-Un joueur peut consulter et modifier son profil, utiliser les activités
-et consulter ou réinitialiser sa propre progression.
-
-Un administrateur dispose également de la page `/admin`, qui affiche
-les statistiques générales et une liste paginée des comptes.
-Cette page est en lecture seule.
-
-Pour attribuer le rôle administrateur à un compte existant, exécuter
-dans MySQL Workbench en remplaçant l’adresse :
-
-```sql
-USE geolearn;
-
-UPDATE users
-SET role = 'admin'
-WHERE email = 'adresse-du-compte@example.com';
+```bash
+cd client
+npm run dev
 ```
 
-Se déconnecter puis se reconnecter pour actualiser l’interface.
+Open http://localhost:5173 in your browser.
 
-Les permissions sont vérifiées par le serveur à chaque accès aux routes
-administratives. Masquer le lien dans le menu ne constitue pas
-la protection de l’API.
+Keep MySQL, the server and the client running while using the application.
 
-## Principales routes API
+## Using GeoLearn
 
-| Méthode | Route | Fonction |
-|---|---|---|
-| GET | `/api/states` | Liste des États et territoires |
-| GET | `/api/states/:slug` | Détails d’un État |
-| POST | `/api/auth/register` | Inscription |
-| POST | `/api/auth/login` | Connexion |
-| POST | `/api/auth/logout` | Déconnexion |
-| GET | `/api/auth/me` | Compte connecté |
-| GET | `/api/account/profile` | Lecture du profil |
-| PUT | `/api/account/profile` | Modification du profil |
-| POST | `/api/account/password` | Changement du mot de passe |
-| GET | `/api/account/progress` | Statistiques et derniers résultats |
-| POST | `/api/account/attempts` | Enregistrement d’un quiz |
-| DELETE | `/api/account/progress` | Réinitialisation de la progression |
-| GET | `/api/account/passport` | Tampons débloqués |
-| GET | `/api/admin/overview?page=1` | Statistiques générales et comptes |
+1. Select a location on the Home map.
+2. Open Discover and choose a topic to study.
+3. Open Quiz, select a topic and choose the number of questions.
+4. Answer and validate each question to receive feedback.
+5. Sign in before starting a quiz to save its result.
+6. Open Scores to review your progress.
+7. Pass a quiz for a specific state or federal territory with at least 70% correct answers to unlock its passport stamp.
 
-Les routes `/api/account` nécessitent une connexion.
-Les routes `/api/admin` nécessitent également le rôle administrateur.
+Each correct answer in a saved quiz gives 10 XP. Profile changes are saved automatically.
 
-## Vérifications manuelles
+## Administrator Access
 
-- Créer un compte et se connecter.
-- Consulter une catégorie de Discover et retourner les cartes.
-- Terminer un quiz puis vérifier son enregistrement dans Scores.
-- Réussir un quiz sur un État et vérifier son tampon dans Passeport.
-- Modifier le profil puis recharger la page.
-- Changer le mot de passe et tester la connexion.
-- Vérifier qu’un joueur ne peut pas accéder à l’espace administrateur.
-- Vérifier le menu, les cartes et les tableaux sur un petit écran.
-- Vérifier le changement de langue.
-- Réinitialiser la progression avec un compte de test.
+Register a normal account first. Then run this command from the `server` folder, using the account’s email address:
 
-La réinitialisation supprime les résultats, les XP et les tampons associés.
-Elle conserve le compte et les préférences du profil.
-
-## Version compilée — facultatif
-
-Pour générer une version prête à être servie par Express :
-
-```powershell
-npm run build
-npm start
+```bash
+npm run make-admin -- demo@example.com
 ```
 
-Ouvrir ensuite http://localhost:3001.
+Sign out and sign in again. The Administration link will appear in the sidebar.
 
-La compilation crée le dossier `client/dist`.
-Ce dossier est généré automatiquement et ne doit pas être modifié à la main.
-Il n’est pas nécessaire pour travailler avec `npm run dev`.
+## Notes
 
-## Problèmes courants
+- Learning content is stored in project files.
+- Accounts, sessions, preferences and quiz results are stored in MySQL.
+- Do not upload `.env` or `node_modules` to GitHub.
+- Keep `.env.example`, `package.json` and `package-lock.json` in the repository.
 
-- **Erreur de proxy ou serveur inaccessible** : vérifier que le serveur
-  est lancé dans le deuxième terminal.
-- **Connexion MySQL refusée** : vérifier que MySQL fonctionne et que
-  les paramètres de `server/.env` sont corrects.
-- **Table inexistante** : vérifier l’exécution du script de création
-  de la base et des deux migrations.
-- **États absents** : vérifier l’exécution de `npm run seed`.
-- **Administration absente du menu** : vérifier le rôle du compte
-  et se reconnecter.
-- **Le client utilise un autre port que 5173** : libérer le port attendu
-  ou adapter la configuration des origines autorisées.
+## Authors
+
+Axel Juret-Rafin, Mathias Dufour and Lohan Demestrier.
+
+Developed for the Advanced Web Programming group assignment at Asia Pacific University.

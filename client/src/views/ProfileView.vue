@@ -13,83 +13,163 @@ import {
   playerError,
 } from '../player';
 
-const loading = ref(true), loaded = ref(false), saving = ref(false);
-const error = ref(''), saveState = ref('idle'), saveError = ref('');
-const progress = ref(null), statsLoading = ref(false), statsError = ref('');
-const changing = ref(false), showPassword = ref(false);
-const passwordError = ref(''), passwordNotice = ref(''), adminMessage = ref('');
+const loading = ref(true);
+const loaded = ref(false);
+const saving = ref(false);
+const error = ref('');
+const saveState = ref('idle');
+const saveError = ref('');
+
+const progress = ref(null);
+const statsLoading = ref(false);
+const statsError = ref('');
+
+const changing = ref(false);
+const showPassword = ref(false);
+const passwordError = ref('');
+const passwordNotice = ref('');
+const adminMessage = ref('');
 
 const avatars = ['hibiscus', 'hornbill', 'tiger', 'turtle'];
+
 const form = reactive({
-  name: '', avatar: 'hibiscus', favoriteCategory: 'history',
+  name: '',
+  avatar: 'hibiscus',
+  favoriteCategory: 'history',
 });
+
 const passwords = reactive({
-  currentPassword: '', newPassword: '', confirmation: '',
+  currentPassword: '',
+  newPassword: '',
+  confirmation: '',
 });
+
 const passwordFields = [
-  { key: 'currentPassword', label: 'current', autocomplete: 'current-password', min: 1 },
-  { key: 'newPassword', label: 'password', autocomplete: 'new-password', min: 10 },
-  { key: 'confirmation', label: 'confirmation', autocomplete: 'new-password', min: 10 },
+  {
+    key: 'currentPassword',
+    label: 'current',
+    autocomplete: 'current-password',
+    min: 1,
+  },
+  {
+    key: 'newPassword',
+    label: 'password',
+    autocomplete: 'new-password',
+    min: 10,
+  },
+  {
+    key: 'confirmation',
+    label: 'confirmation',
+    autocomplete: 'new-password',
+    min: 10,
+  },
 ];
 
-let ready = false, disposed = false, ownerId = null;
-let generation = 0, statsGeneration = 0, lastSaved = '';
-let saveTimer = null, inFlight = null;
+let ready = false;
+let disposed = false;
+let ownerId = null;
+let generation = 0;
+let statsGeneration = 0;
+let lastSaved = '';
+let saveTimer = null;
+let inFlight = null;
 
 const texts = {
   fr: {
     title: 'Profil',
-    card: 'Carte d’explorateur', level: 'Niveau',
-    beginner: 'Curieux', explorer: 'Explorateur', mapper: 'Cartographe',
-    nextLevel: 'XP avant le prochain niveau', customize: 'Ton identité',
-    name: 'Surnom', avatar: 'Choisis ton compagnon',
-    hibiscus: 'Hibiscus', hornbill: 'Calao', tiger: 'Tigre', turtle: 'Tortue',
+    card: 'Carte d’explorateur',
+    level: 'Niveau',
+    beginner: 'Curieux',
+    explorer: 'Explorateur',
+    mapper: 'Cartographe',
+    nextLevel: 'XP avant le prochain niveau',
+    customize: 'Ton identité',
+    name: 'Surnom',
+    avatar: 'Choisis ton compagnon',
+    hibiscus: 'Hibiscus',
+    hornbill: 'Calao',
+    tiger: 'Tigre',
+    turtle: 'Tortue',
     favorite: 'Ton prochain terrain d’exploration',
-    pending: 'Modifications en attente…', saving: 'Enregistrement…',
-    saved: 'Modifications enregistrées.', loading: 'Chargement…',
+    pending: 'Modifications en attente…',
+    saving: 'Enregistrement…',
+    saved: 'Modifications enregistrées.',
+    loading: 'Chargement…',
     invalidName: 'Le surnom doit contenir entre 2 et 80 caractères, sans caractères de contrôle.',
     accountChanged: 'La session a changé. Reconnecte-toi ou recharge le profil.',
-    security: 'Changer mon mot de passe', current: 'Mot de passe actuel',
-    password: 'Nouveau mot de passe', confirmation: 'Confirmer le nouveau mot de passe',
-    hint: 'Entre 10 et 128 caractères.', show: 'Afficher les mots de passe',
-    change: 'Modifier mon mot de passe', changing: 'Modification…',
+    security: 'Changer mon mot de passe',
+    current: 'Mot de passe actuel',
+    password: 'Nouveau mot de passe',
+    confirmation: 'Confirmer le nouveau mot de passe',
+    hint: 'Entre 10 et 128 caractères.',
+    show: 'Afficher les mots de passe',
+    change: 'Modifier mon mot de passe',
+    changing: 'Modification…',
     mismatch: 'Les nouveaux mots de passe ne correspondent pas.',
     changed: 'Mot de passe modifié. Tes autres sessions ont été fermées.',
-    account: 'Ton compte', email: 'Adresse e-mail', role: 'Rôle',
-    admin: 'Administrateur', user: 'Joueur',
+    account: 'Ton compte',
+    email: 'Adresse e-mail',
+    role: 'Rôle',
+    admin: 'Administrateur',
+    user: 'Joueur',
     adminCheck: 'Vérifier mon accès administrateur',
     adminOk: 'Accès administrateur confirmé.',
-    play: 'Explorer ce thème', scores: 'Voir mes scores',
+    play: 'Explorer ce thème',
+    scores: 'Voir mes scores',
     points: 'Chaque bonne réponse dans un quiz enregistré rapporte 10 XP.',
-    retry: 'Réessayer', signin: 'Se connecter',
+    retry: 'Réessayer',
+    signin: 'Se connecter',
     statsUnavailable: 'Les statistiques sont momentanément indisponibles.',
+    google: 'Connexion Google',
+    googleInfo: 'Ce compte utilise Google. Ton mot de passe se gère depuis ton compte Google.',
   },
   en: {
     title: 'Profile',
-    card: 'Explorer card', level: 'Level',
-    beginner: 'Curious', explorer: 'Explorer', mapper: 'Mapmaker',
-    nextLevel: 'XP to the next level', customize: 'Your identity',
-    name: 'Nickname', avatar: 'Choose your companion',
-    hibiscus: 'Hibiscus', hornbill: 'Hornbill', tiger: 'Tiger', turtle: 'Turtle',
+    card: 'Explorer card',
+    level: 'Level',
+    beginner: 'Curious',
+    explorer: 'Explorer',
+    mapper: 'Mapmaker',
+    nextLevel: 'XP to the next level',
+    customize: 'Your identity',
+    name: 'Nickname',
+    avatar: 'Choose your companion',
+    hibiscus: 'Hibiscus',
+    hornbill: 'Hornbill',
+    tiger: 'Tiger',
+    turtle: 'Turtle',
     favorite: 'Your next field of exploration',
-    pending: 'Changes pending…', saving: 'Saving…',
-    saved: 'Changes saved.', loading: 'Loading…',
+    pending: 'Changes pending…',
+    saving: 'Saving…',
+    saved: 'Changes saved.',
+    loading: 'Loading…',
     invalidName: 'Your nickname must contain 2 to 80 characters, without control characters.',
     accountChanged: 'Your session changed. Sign in again or reload your profile.',
-    security: 'Change my password', current: 'Current password',
-    password: 'New password', confirmation: 'Confirm new password',
-    hint: 'Between 10 and 128 characters.', show: 'Show passwords',
-    change: 'Change my password', changing: 'Changing…',
+    security: 'Change my password',
+    current: 'Current password',
+    password: 'New password',
+    confirmation: 'Confirm new password',
+    hint: 'Between 10 and 128 characters.',
+    show: 'Show passwords',
+    change: 'Change my password',
+    changing: 'Changing…',
     mismatch: 'The new passwords do not match.',
     changed: 'Password changed. Your other sessions were signed out.',
-    account: 'Your account', email: 'Email address', role: 'Role',
-    admin: 'Administrator', user: 'Player',
+    account: 'Your account',
+    email: 'Email address',
+    role: 'Role',
+    admin: 'Administrator',
+    user: 'Player',
     adminCheck: 'Check my administrator access',
     adminOk: 'Administrator access confirmed.',
-    play: 'Explore this topic', scores: 'See my scores',
+    play: 'Explore this topic',
+    scores: 'See my scores',
     points: 'Each correct answer in a saved quiz earns 10 XP.',
-    retry: 'Try again', signin: 'Sign in',
+    retry: 'Try again',
+    signin: 'Sign in',
     statsUnavailable: 'Statistics are temporarily unavailable.',
+    google: 'Google sign-in',
+    googleInfo: 'This account uses Google. Manage your password through your Google account.',
   },
 };
 
@@ -97,18 +177,26 @@ const copy = computed(() => texts[locale.value] || texts.en);
 const hasStats = computed(() => Boolean(progress.value?.summary));
 const xp = computed(() => Number(progress.value?.summary.xp) || 0);
 const level = computed(() => Number(progress.value?.summary.level) || 1);
+const canChangePassword = ref(true);
+
 const rank = computed(() =>
   xp.value < 100 ? copy.value.beginner
     : xp.value < 500 ? copy.value.explorer : copy.value.mapper
 );
-const saveFailed = computed(() => ['invalid', 'error'].includes(saveState.value));
+
+const saveFailed = computed(() =>
+  ['invalid', 'error'].includes(saveState.value)
+);
+
 const saveMessage = computed(() => {
   if (saveState.value === 'invalid') return copy.value.invalidName;
   if (saveState.value === 'error') return saveError.value;
   return copy.value[saveState.value] || '';
 });
 
-const categoryName = key => key === 'nature' ? 'Nature' : t(`tab.${key}`);
+const categoryName = key =>
+  key === 'nature' ? 'Nature' : t(`tab.${key}`);
+
 const isCurrent = (run, owner) =>
   !disposed && run === generation && owner === auth.user?.id;
 
@@ -122,18 +210,26 @@ function snapshot() {
 
 function nameIsValid() {
   const name = form.name.trim();
-  return name.length >= 2 && name.length <= 80
-    && !/[\u0000-\u001f\u007f]/.test(form.name);
+
+  return name.length >= 2 &&
+    name.length <= 80 &&
+    !/[\u0000-\u001f\u007f]/.test(form.name);
 }
 
 async function loadStats() {
-  const run = generation, owner = ownerId, statsRun = ++statsGeneration;
+  const run = generation;
+  const owner = ownerId;
+  const statsRun = ++statsGeneration;
+
   statsLoading.value = true;
   statsError.value = '';
 
   try {
     const data = await getPlayerProgress();
-    if (isCurrent(run, owner) && statsRun === statsGeneration) progress.value = data;
+
+    if (isCurrent(run, owner) && statsRun === statsGeneration) {
+      progress.value = data;
+    }
   } catch (err) {
     if (isCurrent(run, owner) && statsRun === statsGeneration) {
       statsError.value = playerError(err);
@@ -146,7 +242,9 @@ async function loadStats() {
 }
 
 async function load() {
-  const run = ++generation, owner = auth.user?.id;
+  const run = ++generation;
+  const owner = auth.user?.id;
+
   clearTimeout(saveTimer);
   ownerId = owner;
   ready = false;
@@ -174,10 +272,15 @@ async function load() {
 
     Object.assign(form, {
       name: account.user.name,
-      avatar: avatars.includes(account.profile.avatar) ? account.profile.avatar : 'hibiscus',
-      favoriteCategory: studyCategories.includes(account.profile.favorite_category)
-        ? account.profile.favorite_category : 'history',
+      avatar: avatars.includes(account.profile.avatar)
+        ? account.profile.avatar : 'hibiscus',
+      favoriteCategory: studyCategories.includes(
+        account.profile.favorite_category
+      ) ? account.profile.favorite_category : 'history',
     });
+
+    canChangePassword.value = account.user.has_password !== false &&
+      account.user.has_password !== 0;
 
     lastSaved = JSON.stringify(snapshot());
     loaded.value = true;
@@ -189,7 +292,6 @@ async function load() {
   }
 }
 
-// Une seule sauvegarde à la fois, avec reprise des modifications suivantes.
 async function drainSaves(run, owner) {
   saving.value = true;
 
@@ -200,7 +302,9 @@ async function drainSaves(run, owner) {
         return false;
       }
 
-      const value = snapshot(), serialized = JSON.stringify(value);
+      const value = snapshot();
+      const serialized = JSON.stringify(value);
+
       if (serialized === lastSaved) {
         if (saveState.value !== 'idle') saveState.value = 'saved';
         return true;
@@ -208,19 +312,26 @@ async function drainSaves(run, owner) {
 
       saveState.value = 'saving';
       saveError.value = '';
+
       await updatePlayerProfile(value);
       if (!isCurrent(run, owner)) return false;
+
       lastSaved = serialized;
 
-      // L’écriture est déjà réussie : cette actualisation reste facultative.
-      try { await loadSession(true); } catch {}
+      try {
+        await loadSession(true);
+      } catch {
+        // Le profil est déjà enregistré ; l'actualisation peut être réessayée.
+      }
     }
+
     return false;
   } catch (err) {
     if (isCurrent(run, owner)) {
       saveState.value = 'error';
       saveError.value = playerError(err);
     }
+
     return false;
   } finally {
     if (isCurrent(run, owner)) saving.value = false;
@@ -229,14 +340,20 @@ async function drainSaves(run, owner) {
 
 function save() {
   clearTimeout(saveTimer);
-  if (!ready || disposed || ownerId !== auth.user?.id) return Promise.resolve(false);
+
+  if (!ready || disposed || ownerId !== auth.user?.id) {
+    return Promise.resolve(false);
+  }
+
   if (inFlight?.run === generation) return inFlight.promise;
 
   const job = { run: generation, promise: null };
   inFlight = job;
+
   job.promise = drainSaves(job.run, ownerId).finally(() => {
     if (inFlight === job) inFlight = null;
   });
+
   return job.promise;
 }
 
@@ -250,11 +367,15 @@ function scheduleSave() {
   }
 
   saveState.value = nameIsValid() ? 'pending' : 'invalid';
-  if (nameIsValid()) saveTimer = setTimeout(save, 600);
+
+  if (nameIsValid()) {
+    saveTimer = setTimeout(save, 600);
+  }
 }
 
 async function changePassword() {
-  if (changing.value) return;
+  if (changing.value || !canChangePassword.value) return;
+
   passwordError.value = '';
   passwordNotice.value = '';
 
@@ -263,7 +384,8 @@ async function changePassword() {
     return;
   }
 
-  const run = generation, owner = ownerId;
+  const run = generation;
+  const owner = ownerId;
   changing.value = true;
 
   try {
@@ -271,46 +393,66 @@ async function changePassword() {
       currentPassword: passwords.currentPassword,
       newPassword: passwords.newPassword,
     });
+
     if (!isCurrent(run, owner)) return;
 
     Object.assign(passwords, {
-      currentPassword: '', newPassword: '', confirmation: '',
+      currentPassword: '',
+      newPassword: '',
+      confirmation: '',
     });
+
     showPassword.value = false;
     passwordNotice.value = copy.value.changed;
   } catch (err) {
-    if (isCurrent(run, owner)) passwordError.value = playerError(err);
+    if (isCurrent(run, owner)) {
+      passwordError.value = playerError(err);
+    }
   } finally {
     if (isCurrent(run, owner)) changing.value = false;
   }
 }
 
 async function checkAdmin() {
-  const run = generation, owner = ownerId;
+  const run = generation;
+  const owner = ownerId;
   adminMessage.value = '';
 
   try {
     await request('/api/admin/overview');
-    if (isCurrent(run, owner)) adminMessage.value = copy.value.adminOk;
+
+    if (isCurrent(run, owner)) {
+      adminMessage.value = copy.value.adminOk;
+    }
   } catch (err) {
-    if (isCurrent(run, owner)) adminMessage.value = playerError(err);
+    if (isCurrent(run, owner)) {
+      adminMessage.value = playerError(err);
+    }
   }
 }
 
 watch(() => auth.user?.id, () => {
   Object.assign(passwords, {
-    currentPassword: '', newPassword: '', confirmation: '',
+    currentPassword: '',
+    newPassword: '',
+    confirmation: '',
   });
+
   passwordError.value = '';
   passwordNotice.value = '';
   showPassword.value = false;
   changing.value = false;
+
   load();
 }, { immediate: true });
 
 onBeforeRouteLeave(async () => {
   clearTimeout(saveTimer);
-  if (ready && ownerId === auth.user?.id && nameIsValid()) await save();
+
+  if (ready && ownerId === auth.user?.id && nameIsValid()) {
+    await save();
+  }
+
   return true;
 });
 
@@ -333,38 +475,74 @@ onBeforeUnmount(() => {
 
     <div v-if="error" class="profile-message" role="alert">
       <p>{{ error }}</p>
-      <button v-if="auth.user" type="button" class="btn" @click="load">{{ copy.retry }}</button>
-      <router-link v-else to="/login?redirect=/profile" class="btn">{{ copy.signin }}</router-link>
+      <button
+        v-if="auth.user"
+        type="button"
+        class="btn"
+        @click="load"
+      >
+        {{ copy.retry }}
+      </button>
+      <router-link
+        v-else
+        to="/login?redirect=/profile"
+        class="btn"
+      >
+        {{ copy.signin }}
+      </router-link>
     </div>
 
     <div v-if="!loading && loaded" class="profile-grid">
       <aside class="explorer-card">
         <span class="card-label">{{ copy.card }}</span>
-        <PlayerAvatar :kind="form.avatar" :size="130"/>
+        <PlayerAvatar :kind="form.avatar" :size="130" />
         <h2>{{ form.name || auth.user?.name }}</h2>
 
         <template v-if="hasStats">
-          <span class="card-rank">{{ rank }} · {{ copy.level }} {{ level }}</span>
+          <span class="card-rank">
+            {{ rank }} · {{ copy.level }} {{ level }}
+          </span>
           <p>{{ xp }} XP</p>
-          <progress :value="xp % 100" max="100" :aria-label="copy.level"/>
+          <progress
+            :value="xp % 100"
+            max="100"
+            :aria-label="copy.level"
+          />
           <small>{{ 100 - xp % 100 }} {{ copy.nextLevel }}</small>
           <p class="card-note">{{ copy.points }}</p>
         </template>
 
-        <p v-if="statsLoading" class="card-note" role="status">{{ copy.loading }}</p>
-        <div v-else-if="statsError" class="card-note" role="status">
+        <p
+          v-if="statsLoading"
+          class="card-note"
+          role="status"
+        >
+          {{ copy.loading }}
+        </p>
+
+        <div
+          v-else-if="statsError"
+          class="card-note"
+          role="status"
+        >
           <p>{{ copy.statsUnavailable }}</p>
-          <button type="button" class="text-button" @click="loadStats">{{ copy.retry }}</button>
+          <button
+            type="button"
+            class="text-button"
+            @click="loadStats"
+          >
+            {{ copy.retry }}
+          </button>
         </div>
 
-        <router-link to="/scores" class="card-link">{{ copy.scores }} →</router-link>
+        <router-link to="/scores" class="card-link">
+          {{ copy.scores }} →
+        </router-link>
       </aside>
 
       <div class="profile-forms">
         <section class="profile-panel">
-          <div>
-            <h2>{{ copy.customize }}</h2>
-          </div>
+          <h2>{{ copy.customize }}</h2>
 
           <label>
             {{ copy.name }}
@@ -384,6 +562,7 @@ onBeforeUnmount(() => {
 
           <fieldset>
             <legend>{{ copy.avatar }}</legend>
+
             <div class="avatar-picker">
               <button
                 v-for="avatar in avatars"
@@ -392,7 +571,7 @@ onBeforeUnmount(() => {
                 :aria-pressed="form.avatar === avatar"
                 @click="form.avatar = avatar; save()"
               >
-                <PlayerAvatar :kind="avatar" :size="58"/>
+                <PlayerAvatar :kind="avatar" :size="58" />
                 <span>{{ copy[avatar] }}</span>
               </button>
             </div>
@@ -402,12 +581,23 @@ onBeforeUnmount(() => {
             <label>
               {{ copy.favorite }}
               <select v-model="form.favoriteCategory" @change="save">
-                <option v-for="category in studyCategories" :key="category" :value="category">
+                <option
+                  v-for="category in studyCategories"
+                  :key="category"
+                  :value="category"
+                >
                   {{ categoryName(category) }}
                 </option>
               </select>
             </label>
-            <router-link :to="{ path: '/discover', query: { theme: form.favoriteCategory } }" class="btn">
+
+            <router-link
+              :to="{
+                path: '/discover',
+                query: { theme: form.favoriteCategory },
+              }"
+              class="btn"
+            >
               {{ copy.play }} ↗
             </router-link>
           </div>
@@ -419,12 +609,22 @@ onBeforeUnmount(() => {
             :role="saveFailed ? 'alert' : 'status'"
           >{{ saveMessage }}</p>
 
-          <button v-if="saveState === 'error'" type="button" class="btn" :disabled="saving" @click="save">
+          <button
+            v-if="saveState === 'error'"
+            type="button"
+            class="btn"
+            :disabled="saving"
+            @click="save"
+          >
             {{ copy.retry }}
           </button>
         </section>
 
-        <form class="profile-panel" @submit.prevent="changePassword">
+        <form
+          v-if="canChangePassword"
+          class="profile-panel"
+          @submit.prevent="changePassword"
+        >
           <h2>{{ copy.security }}</h2>
 
           <fieldset class="password-fields" :disabled="changing">
@@ -438,32 +638,59 @@ onBeforeUnmount(() => {
                 maxlength="128"
                 required
               />
-              <small v-if="field.key === 'newPassword'">{{ copy.hint }}</small>
+              <small v-if="field.key === 'newPassword'">
+                {{ copy.hint }}
+              </small>
             </label>
 
             <label class="show-password">
-              <input v-model="showPassword" type="checkbox"/>
+              <input v-model="showPassword" type="checkbox" />
               {{ copy.show }}
             </label>
           </fieldset>
 
-          <p v-if="passwordError" class="profile-message" role="alert">{{ passwordError }}</p>
-          <p v-if="passwordNotice" class="profile-success" role="status">{{ passwordNotice }}</p>
+          <p
+            v-if="passwordError"
+            class="profile-message"
+            role="alert"
+          >
+            {{ passwordError }}
+          </p>
+
+          <p
+            v-if="passwordNotice"
+            class="profile-success"
+            role="status"
+          >
+            {{ passwordNotice }}
+          </p>
+
           <button type="submit" class="btn" :disabled="changing">
             {{ changing ? copy.changing : copy.change }}
           </button>
         </form>
 
+        <section v-else class="profile-panel">
+          <h2>{{ copy.google }}</h2>
+          <p>{{ copy.googleInfo }}</p>
+        </section>
+
         <section class="profile-panel">
           <h2>{{ copy.account }}</h2>
+
           <dl>
-            <dt>{{ copy.email }}</dt><dd>{{ auth.user?.email }}</dd>
+            <dt>{{ copy.email }}</dt>
+            <dd>{{ auth.user?.email }}</dd>
             <dt>{{ copy.role }}</dt>
-            <dd>{{ auth.user?.role === 'admin' ? copy.admin : copy.user }}</dd>
+            <dd>
+              {{ auth.user?.role === 'admin' ? copy.admin : copy.user }}
+            </dd>
           </dl>
 
           <template v-if="auth.user?.role === 'admin'">
-            <button type="button" class="btn" @click="checkAdmin">{{ copy.adminCheck }}</button>
+            <button type="button" class="btn" @click="checkAdmin">
+              {{ copy.adminCheck }}
+            </button>
             <p v-if="adminMessage" role="status">{{ adminMessage }}</p>
           </template>
         </section>

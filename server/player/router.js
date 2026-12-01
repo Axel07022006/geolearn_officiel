@@ -1,11 +1,14 @@
 const express = require('express');
 const { randomBytes } = require('node:crypto');
-const { hashPassword, verifyPassword, tokenHash } = require('../auth/security');
+const {
+  hashPassword, verifyPassword, tokenHash,
+} = require('../auth/security');
 const {
   defaults, fail, validateProfile, transaction,
   saveAttempt, resetProgress, readProgress,
 } = require('./service');
 const { readPassport } = require('./passport');
+const { createCustomQuizRouter } = require('./custom-quizzes');
 
 const asyncRoute = handler => (req, res, next) =>
   Promise.resolve(handler(req, res, next)).catch(next);
@@ -17,11 +20,19 @@ function createPlayerRouter(db, auth, { origins, secure = false }) {
 
   router.use((req, res, next) => {
     res.set('Cache-Control', 'no-store');
-    if (!['GET', 'HEAD'].includes(req.method) && !allowed.has(req.get('Origin'))) {
+
+    if (
+      !['GET', 'HEAD'].includes(req.method) &&
+      !allowed.has(req.get('Origin'))
+    ) {
       return res.status(403).json({ code: 'ORIGIN_REJECTED' });
     }
+
     next();
   });
+
+  router.use('/quizzes', createCustomQuizRouter(db, auth));
+
   router.use(auth.requireUser);
 
   router.get('/profile', asyncRoute(async (req, res) => {
@@ -30,7 +41,11 @@ function createPlayerRouter(db, auth, { origins, secure = false }) {
        FROM player_profiles WHERE user_id = ?`,
       [req.user.id]
     );
-    res.json({ user: req.user, profile: { ...defaults, ...rows[0] } });
+
+    res.json({
+      user: req.user,
+      profile: { ...defaults, ...rows[0] },
+    });
   }));
 
   router.put('/profile', asyncRoute(async (req, res) => {
@@ -41,11 +56,14 @@ function createPlayerRouter(db, auth, { origins, secure = false }) {
         'UPDATE users SET name = ? WHERE id = ?',
         [profile.name, req.user.id]
       );
+
       await connection.execute(
-        `INSERT INTO player_profiles (user_id, avatar, favorite_category)
+        `INSERT INTO player_profiles
+         (user_id, avatar, favorite_category)
          VALUES (?, ?, ?)
          ON DUPLICATE KEY UPDATE
-         avatar = VALUES(avatar), favorite_category = VALUES(favorite_category)`,
+         avatar = VALUES(avatar),
+         favorite_category = VALUES(favorite_category)`,
         [req.user.id, profile.avatar, profile.favoriteCategory]
       );
     });
@@ -55,51 +73,77 @@ function createPlayerRouter(db, auth, { origins, secure = false }) {
 
   router.post('/password', asyncRoute(async (req, res) => {
     const now = Date.now();
+
     for (const [key, entry] of attempts) {
       if (entry.until <= now) attempts.delete(key);
     }
 
     const key = `${req.user.id}:${req.ip}`;
-    const entry = attempts.get(key) || { count: 0, until: now + 15 * 60 * 1000 };
+    const entry = attempts.get(key) || {
+      count: 0,
+      until: now + 15 * 60 * 1000,
+    };
+
     entry.count++;
 
-    if (entry.count > 10 || (!attempts.has(key) && attempts.size >= 10000)) {
+    if (
+      entry.count > 10 ||
+      (!attempts.has(key) && attempts.size >= 10000)
+    ) {
       res.set('Retry-After', '900');
       throw fail('RATE_LIMIT', 429);
     }
+
     attempts.set(key, entry);
 
     const { currentPassword, newPassword } = req.body || {};
+
     if (
-      typeof currentPassword !== 'string'
-      || currentPassword.length < 1 || currentPassword.length > 128
-      || typeof newPassword !== 'string'
-      || newPassword.length < 10 || newPassword.length > 128
+      typeof currentPassword !== 'string' ||
+      currentPassword.length < 1 ||
+      currentPassword.length > 128 ||
+      typeof newPassword !== 'string' ||
+      newPassword.length < 10 ||
+      newPassword.length > 128
     ) {
       throw fail('VALIDATION');
     }
+
     if (newPassword === currentPassword) throw fail('SAME_PASSWORD');
 
     const token = randomBytes(32).toString('hex');
-    const expires = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
+    const duration = 7 * 24 * 60 * 60 * 1000;
+    const expires = new Date(Date.now() + duration);
 
     await transaction(db, async connection => {
       const [rows] = await connection.execute(
         'SELECT password_hash FROM users WHERE id = ? FOR UPDATE',
         [req.user.id]
       );
-      if (!rows.length || !await verifyPassword(currentPassword, rows[0].password_hash)) {
+
+      if (
+        !rows.length ||
+        !rows[0].password_hash ||
+        !await verifyPassword(currentPassword, rows[0].password_hash)
+      ) {
         throw fail('WRONG_PASSWORD', 400);
       }
 
       const hash = await hashPassword(newPassword);
+
       await connection.execute(
         'UPDATE users SET password_hash = ? WHERE id = ?',
         [hash, req.user.id]
       );
-      await connection.execute('DELETE FROM sessions WHERE user_id = ?', [req.user.id]);
+
       await connection.execute(
-        'INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)',
+        'DELETE FROM sessions WHERE user_id = ?',
+        [req.user.id]
+      );
+
+      await connection.execute(
+        `INSERT INTO sessions (token_hash, user_id, expires_at)
+         VALUES (?, ?, ?)`,
         [tokenHash(token), req.user.id, expires]
       );
     });
@@ -109,8 +153,9 @@ function createPlayerRouter(db, auth, { origins, secure = false }) {
       sameSite: 'lax',
       secure,
       path: '/',
-      maxAge: 7 * 24 * 60 * 60 * 1000,
+      maxAge: duration,
     });
+
     res.json({ ok: true });
   }));
 

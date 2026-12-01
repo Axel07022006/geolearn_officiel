@@ -1,29 +1,26 @@
 const express = require('express');
 const { randomBytes } = require('node:crypto');
-
 const {
   hashPassword,
   verifyPassword,
   tokenHash,
   validate,
 } = require('./security');
+const { createGoogleRouter } = require('./google');
 
 const COOKIE = 'geolearn_session';
 const SESSION_DURATION = 7 * 24 * 60 * 60 * 1000;
 
-const asyncRoute = (fn) => (req, res, next) => {
-  Promise.resolve(fn(req, res, next)).catch(next);
-};
+const asyncRoute = handler => (req, res, next) =>
+  Promise.resolve(handler(req, res, next)).catch(next);
 
 function createAuth(db, { origins, secure = false } = {}) {
   const router = express.Router();
 
-  const allowedOrigins = new Set(
-    origins || [
-      'http://localhost:5173',
-      'http://localhost:3001',
-    ]
-  );
+  const allowedOrigins = new Set(origins || [
+    'http://localhost:5173',
+    'http://localhost:3001',
+  ]);
 
   const cookieOptions = {
     httpOnly: true,
@@ -34,52 +31,40 @@ function createAuth(db, { origins, secure = false } = {}) {
 
   const attempts = new Map();
 
-  // Protection contre les requêtes provenant d'un autre site.
   router.use((req, res, next) => {
     res.set('Cache-Control', 'no-store');
 
-    const isRead = ['GET', 'HEAD'].includes(req.method);
-
     if (
-      !isRead &&
+      !['GET', 'HEAD'].includes(req.method) &&
       !allowedOrigins.has(req.get('Origin'))
     ) {
-      return res.status(403).json({
-        code: 'ORIGIN_REJECTED',
-      });
+      return res.status(403).json({ code: 'ORIGIN_REJECTED' });
     }
 
     next();
   });
 
-  // Limite les tentatives de connexion et d'inscription.
   function limit(req, res, next) {
     const now = Date.now();
 
     for (const [key, value] of attempts) {
-      if (value.until <= now) {
-        attempts.delete(key);
-      }
+      if (value.until <= now) attempts.delete(key);
     }
 
     const key = req.ip;
-
     const entry = attempts.get(key) || {
       count: 0,
       until: now + 15 * 60 * 1000,
     };
 
-    entry.count += 1;
+    entry.count++;
 
     if (
       entry.count > 30 ||
       (!attempts.has(key) && attempts.size >= 10000)
     ) {
       res.set('Retry-After', '900');
-
-      return res.status(429).json({
-        code: 'RATE_LIMIT',
-      });
+      return res.status(429).json({ code: 'RATE_LIMIT' });
     }
 
     attempts.set(key, entry);
@@ -89,14 +74,11 @@ function createAuth(db, { origins, secure = false } = {}) {
   function getToken(req) {
     const cookie = (req.headers.cookie || '')
       .split(';')
-      .map((value) => value.trim())
-      .find((value) => value.startsWith(`${COOKIE}=`));
+      .map(value => value.trim())
+      .find(value => value.startsWith(`${COOKIE}=`));
 
     const value = cookie?.slice(COOKIE.length + 1);
-
-    return /^[a-f0-9]{64}$/.test(value || '')
-      ? value
-      : null;
+    return /^[a-f0-9]{64}$/.test(value || '') ? value : null;
   }
 
   async function removeSession(req) {
@@ -120,8 +102,7 @@ function createAuth(db, { origins, secure = false } = {}) {
     const token = randomBytes(32).toString('hex');
 
     await db.execute(
-      `INSERT INTO sessions
-        (token_hash, user_id, expires_at)
+      `INSERT INTO sessions (token_hash, user_id, expires_at)
        VALUES (?, ?, ?)`,
       [
         tokenHash(token),
@@ -136,187 +117,136 @@ function createAuth(db, { origins, secure = false } = {}) {
     });
   }
 
-  const requireUser = asyncRoute(
-    async (req, res, next) => {
-      const token = getToken(req);
+  const requireUser = asyncRoute(async (req, res, next) => {
+    const token = getToken(req);
 
-      if (!token) {
-        return res.status(401).json({
-          code: 'UNAUTHENTICATED',
-        });
-      }
-
-      const [rows] = await db.execute(
-        `SELECT
-          u.id,
-          u.name,
-          u.email,
-          u.role,
-          u.created_at
-         FROM sessions s
-         JOIN users u ON u.id = s.user_id
-         WHERE s.token_hash = ?
-           AND s.expires_at > UTC_TIMESTAMP()`,
-        [tokenHash(token)]
-      );
-
-      if (!rows.length) {
-        return res.status(401).json({
-          code: 'UNAUTHENTICATED',
-        });
-      }
-
-      req.user = rows[0];
-      next();
+    if (!token) {
+      return res.status(401).json({ code: 'UNAUTHENTICATED' });
     }
-  );
+
+    const [rows] = await db.execute(
+      `SELECT u.id, u.name, u.email, u.role, u.created_at,
+       (u.password_hash IS NOT NULL) AS has_password
+       FROM sessions s
+       JOIN users u ON u.id = s.user_id
+       WHERE s.token_hash = ?
+       AND s.expires_at > UTC_TIMESTAMP()`,
+      [tokenHash(token)]
+    );
+
+    if (!rows.length) {
+      return res.status(401).json({ code: 'UNAUTHENTICATED' });
+    }
+
+    req.user = {
+      ...rows[0],
+      has_password: Boolean(rows[0].has_password),
+    };
+
+    next();
+  });
 
   function requireAdmin(req, res, next) {
     if (req.user?.role !== 'admin') {
-      return res.status(403).json({
-        code: 'FORBIDDEN',
-      });
+      return res.status(403).json({ code: 'FORBIDDEN' });
     }
 
     next();
   }
 
-  router.post(
-    '/register',
-    limit,
-    asyncRoute(async (req, res) => {
-      const {
-        errors,
+  router.use(
+    '/google',
+    createGoogleRouter(db, { issueSession, limit, secure })
+  );
+
+  router.post('/register', limit, asyncRoute(async (req, res) => {
+    const { errors, name, email, password } = validate(req.body, true);
+
+    if (Object.keys(errors).length) {
+      return res.status(400).json({
+        code: 'VALIDATION',
+        fields: errors,
+      });
+    }
+
+    const passwordHash = await hashPassword(password);
+    let result;
+
+    try {
+      [result] = await db.execute(
+        `INSERT INTO users (name, email, password_hash)
+         VALUES (?, ?, ?)`,
+        [name, email, passwordHash]
+      );
+    } catch (error) {
+      if (error.code === 'ER_DUP_ENTRY') {
+        return res.status(409).json({ code: 'EMAIL_EXISTS' });
+      }
+      throw error;
+    }
+
+    await issueSession(req, res, result.insertId);
+
+    res.status(201).json({
+      user: {
+        id: result.insertId,
         name,
         email,
-        password,
-      } = validate(req.body, true);
+        role: 'user',
+        has_password: true,
+      },
+    });
+  }));
 
-      if (Object.keys(errors).length) {
-        return res.status(400).json({
-          code: 'VALIDATION',
-          fields: errors,
-        });
-      }
+  const dummyHash = hashPassword(randomBytes(32).toString('hex'));
 
-      const passwordHash = await hashPassword(password);
+  router.post('/login', limit, asyncRoute(async (req, res) => {
+    const { errors, email, password } = validate(req.body);
 
-      let result;
-
-      try {
-        [result] = await db.execute(
-          `INSERT INTO users
-            (name, email, password_hash)
-           VALUES (?, ?, ?)`,
-          [name, email, passwordHash]
-        );
-      } catch (error) {
-        if (error.code === 'ER_DUP_ENTRY') {
-          return res.status(409).json({
-            code: 'EMAIL_EXISTS',
-          });
-        }
-
-        throw error;
-      }
-
-      await issueSession(req, res, result.insertId);
-
-      res.status(201).json({
-        user: {
-          id: result.insertId,
-          name,
-          email,
-          role: 'user',
-        },
+    if (Object.keys(errors).length) {
+      return res.status(400).json({
+        code: 'VALIDATION',
+        fields: errors,
       });
-    })
-  );
+    }
 
-  // Effectue aussi une vérification scrypt si l'adresse est inconnue.
-  const dummyHash = hashPassword(
-    randomBytes(32).toString('hex')
-  );
+    const [rows] = await db.execute(
+      `SELECT id, name, email, role, password_hash
+       FROM users WHERE email = ?`,
+      [email]
+    );
 
-  router.post(
-    '/login',
-    limit,
-    asyncRoute(async (req, res) => {
-      const {
-        errors,
-        email,
-        password,
-      } = validate(req.body);
+    const user = rows[0];
 
-      if (Object.keys(errors).length) {
-        return res.status(400).json({
-          code: 'VALIDATION',
-          fields: errors,
-        });
-      }
+    const valid = await verifyPassword(
+      password,
+      user?.password_hash || await dummyHash
+    );
 
-      const [rows] = await db.execute(
-        `SELECT
-          id,
-          name,
-          email,
-          role,
-          password_hash
-         FROM users
-         WHERE email = ?`,
-        [email]
-      );
+    if (!valid || !user?.password_hash) {
+      return res.status(401).json({ code: 'INVALID_CREDENTIALS' });
+    }
 
-      const user = rows[0];
+    await issueSession(req, res, user.id);
 
-      const valid = await verifyPassword(
-        password,
-        user?.password_hash || await dummyHash
-      );
+    const { password_hash, ...publicUser } = user;
 
-      if (!valid || !user) {
-        return res.status(401).json({
-          code: 'INVALID_CREDENTIALS',
-        });
-      }
-
-      await issueSession(req, res, user.id);
-
-      const {
-        password_hash,
-        ...publicUser
-      } = user;
-
-      res.json({
-        user: publicUser,
-      });
-    })
-  );
-
+    res.json({
+      user: { ...publicUser, has_password: true },
+    });
+  }));
 
   router.get('/me', requireUser, (req, res) => {
-    res.json({
-      user: req.user,
-    });
+    res.json({ user: req.user });
   });
 
-  router.post(
-    '/logout',
-    asyncRoute(async (req, res) => {
-      await removeSession(req);
+  router.post('/logout', asyncRoute(async (req, res) => {
+    await removeSession(req);
+    res.clearCookie(COOKIE, cookieOptions);
+    res.status(204).end();
+  }));
 
-      res.clearCookie(COOKIE, cookieOptions);
-      res.status(204).end();
-    })
-  );
-
-  return {
-    router,
-    requireUser,
-    requireAdmin,
-  };
+  return { router, requireUser, requireAdmin };
 }
 
-module.exports = {
-  createAuth,
-};
+module.exports = { createAuth };

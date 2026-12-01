@@ -3,12 +3,17 @@ import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { auth, request } from '../auth';
 import { locale } from '../i18n';
 import { playerError } from '../player';
+import QuizCreator from '../components/QuizCreator.vue';
 
-const data = ref(null), loading = ref(false), error = ref('');
+const data = ref(null);
+const loading = ref(false);
+const error = ref('');
 const page = ref(1);
-let version = 0, disposed = false;
+let version = 0;
+let disposed = false;
 
 const isAdmin = computed(() => auth.user?.role === 'admin');
+
 const texts = {
   fr: {
     title: 'Administration',
@@ -39,16 +44,23 @@ const texts = {
     home: 'Back to home',
   },
 };
+
 const copy = computed(() => texts[locale.value] || texts.en);
+
 const cards = computed(() => data.value ? [
   { key: 'users', value: data.value.summary.users },
   { key: 'admins', value: data.value.summary.admins },
   { key: 'attempts', value: data.value.summary.attempts },
-  { key: 'successRate', value: data.value.summary.successRate, suffix: '%' },
+  {
+    key: 'successRate',
+    value: data.value.summary.successRate,
+    suffix: '%',
+  },
 ] : []);
 
 function date(value) {
   const parsed = new Date(value);
+
   return Number.isNaN(parsed.getTime()) ? '—' : parsed.toLocaleDateString(
     locale.value === 'fr' ? 'fr-FR' : 'en-GB'
   );
@@ -56,19 +68,32 @@ function date(value) {
 
 async function load(requestedPage = page.value) {
   if (!isAdmin.value) return;
-  const run = ++version, owner = auth.user.id;
+
+  const run = ++version;
+  const owner = auth.user.id;
   loading.value = true;
   error.value = '';
   data.value = null;
 
   try {
-    const result = await request(`/api/admin/overview?page=${requestedPage}`);
-    if (disposed || run !== version || auth.user?.id !== owner || !isAdmin.value) return;
+    const result = await request(
+      `/api/admin/overview?page=${requestedPage}`
+    );
+
+    if (
+      disposed || run !== version ||
+      auth.user?.id !== owner || !isAdmin.value
+    ) return;
+
     data.value = result;
     page.value = result.pagination.page;
   } catch (err) {
-    if (!disposed && run === version && auth.user?.id === owner && isAdmin.value) {
-      error.value = err.status === 403 ? copy.value.forbidden : playerError(err);
+    if (
+      !disposed && run === version &&
+      auth.user?.id === owner && isAdmin.value
+    ) {
+      error.value = err.status === 403
+        ? copy.value.forbidden : playerError(err);
     }
   } finally {
     if (!disposed && run === version) loading.value = false;
@@ -94,7 +119,13 @@ onBeforeUnmount(() => {
   <div class="admin-page">
     <header class="admin-heading">
       <h1>{{ copy.title }}</h1>
-      <button v-if="isAdmin" type="button" class="btn" :disabled="loading" @click="load()">
+      <button
+        v-if="isAdmin"
+        type="button"
+        class="btn"
+        :disabled="loading"
+        @click="load()"
+      >
         {{ copy.refresh }} ↻
       </button>
     </header>
@@ -109,7 +140,9 @@ onBeforeUnmount(() => {
 
       <div v-if="error" class="admin-error" role="alert">
         <p>{{ error }}</p>
-        <button type="button" class="btn" @click="load()">{{ copy.retry }}</button>
+        <button type="button" class="btn" @click="load()">
+          {{ copy.retry }}
+        </button>
       </div>
 
       <template v-if="data && !loading">
@@ -124,7 +157,6 @@ onBeforeUnmount(() => {
 
         <section class="admin-panel">
           <h2>{{ copy.accounts }}</h2>
-
           <p v-if="!data.users.length">{{ copy.empty }}</p>
 
           <div v-else class="admin-table">
@@ -143,13 +175,19 @@ onBeforeUnmount(() => {
                 <tr v-for="user in data.users" :key="user.id">
                   <td>
                     <strong>{{ user.name }}</strong>
-                    <small v-if="user.id === auth.user?.id" class="admin-you">
+                    <small
+                      v-if="user.id === auth.user?.id"
+                      class="admin-you"
+                    >
                       {{ copy.you }}
                     </small>
                   </td>
                   <td>{{ user.email }}</td>
                   <td>
-                    <span class="role-badge" :class="{ 'is-admin': user.role === 'admin' }">
+                    <span
+                      class="role-badge"
+                      :class="{ 'is-admin': user.role === 'admin' }"
+                    >
                       {{ user.role === 'admin' ? copy.admin : copy.user }}
                     </span>
                   </td>
@@ -160,17 +198,36 @@ onBeforeUnmount(() => {
             </table>
           </div>
 
-          <nav v-if="data.pagination.totalPages > 1" class="admin-pagination" :aria-label="copy.accounts">
-            <button type="button" class="btn" :disabled="page <= 1 || loading" @click="load(page - 1)">
+          <nav
+            v-if="data.pagination.totalPages > 1"
+            class="admin-pagination"
+            :aria-label="copy.accounts"
+          >
+            <button
+              type="button"
+              class="btn"
+              :disabled="page <= 1 || loading"
+              @click="load(page - 1)"
+            >
               ← {{ copy.previous }}
             </button>
-            <span>{{ copy.page }} {{ page }} {{ copy.of }} {{ data.pagination.totalPages }}</span>
-            <button type="button" class="btn" :disabled="page >= data.pagination.totalPages || loading" @click="load(page + 1)">
+            <span>
+              {{ copy.page }} {{ page }} {{ copy.of }}
+              {{ data.pagination.totalPages }}
+            </span>
+            <button
+              type="button"
+              class="btn"
+              :disabled="page >= data.pagination.totalPages || loading"
+              @click="load(page + 1)"
+            >
               {{ copy.next }} →
             </button>
           </nav>
         </section>
       </template>
+
+      <QuizCreator :key="auth.user.id" />
     </template>
   </div>
 </template>
